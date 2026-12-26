@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>SVNServer Studio · Support</title>
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../studio.css">
+  <script defer src="../language.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img alt="" width="46" height="46" src="../icon.png">SVNServer Studio</div>
+    <div class="languages" role="group" aria-label="Language">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="zh-Hans" lang="zh-Hans" aria-pressed="false">简体中文</button>
+      <button type="button" data-lang="zh-Hant" lang="zh-Hant" aria-pressed="false">繁體中文</button>
+    </div>
+  </header>
+  <main>
+    <div data-panel="en" lang="en">
+      <article>
+        <div class="intro"><p>MAC APP STORE EDITION · 1.1</p><h1>Support</h1><p>Get a private Subversion repository running on macOS 14 or later. The Mac App Store edition includes its own Subversion tools.</p></div>
+        <div class="content">
+          <section><h2>Start your first repository</h2><ol><li>Choose New Repository and enter a name. Keep the standard layout to create trunk, branches and tags.</li><li>Choose Create User to set up a local SVN account with a dedicated password. Assign read or write access. Keeping a repository private denies SVN client access until you grant it.</li><li>Start the service and choose Check Connection. Copy the URL to check out the project with an SVN client.</li></ol></section>
+          <section><h2>Connect from another computer</h2><p>Stop the service before changing its address. In Settings, open Connection and select an address on your trusted network. Save, restart and copy the new URL. A 127.0.0.1 address works only on this Mac. The svn:// protocol does not encrypt repository traffic. Use a protected tunnel on untrusted networks.</p></section>
+          <section><h2>Troubleshoot a connection</h2><p>Check the port and the local network and firewall permissions in macOS. If the port is busy, choose a free port in Settings. For access errors, inspect the path’s effective permissions, group membership, server limits and password status. After moving to another Mac, reset missing passwords and re-enable the affected users.</p></section>
+          <section><h2>Edit or restore a commit message</h2><p>In Commit History, select a revision and choose Edit Commit Message. To recover earlier text, open Previous Messages, preview a copy and choose Use as Draft. Save and confirm to update svn:log. This leaves the revision number and files unchanged. Earlier messages are kept locally.</p></section>
+          <section><h2>Protect your work</h2><p>Closing the last window leaves a running server active. Quitting the app stops it. Scheduled backups require the app to stay open. Export a dump to a separate volume regularly and before removing the app. A dump preserves revision history. Accounts and server settings stay on the original Mac.</p></section>
+          <section><h2>Updating from 1.0</h2><p>Back up the original repository before updating. Version 1.1 includes the server tools. Repositories with executable hooks prevent the managed service from starting. If your workflow uses hooks, keep the original repository and test an SVN dump import under a new name. Check the history, recreate permissions and confirm read and write access before switching clients. A dump does not transfer hooks, accounts or access rules.</p></section>
+          <aside>Include your macOS version, app version and steps to reproduce. Omit passwords, private URLs, source files and sensitive log entries. <a href="mailto:kibernet@sina.com">Contact support · kibernet@sina.com</a></aside>
+        </div>
+      </article>
+      <footer><nav><a href="../Support/index.html#en" aria-current="page">Support</a> <a href="../Privacy/index.html#en">Privacy</a> <a href="../AgeRating/index.html#en">Age information</a></nav><span>SVNServer Studio · macOS</span></footer>
+    </div>
+    <div data-panel="zh-Hans" lang="zh-Hans" hidden>
+      <article>
+        <div class="intro"><p>MAC APP STORE 版 · 1.1</p><h1>使用支持</h1><p>适用于 macOS 14 或更高版本。Mac App Store 版已包含 Subversion 工具。</p></div>
+        <div class="content">
+          <section><h2>创建第一个仓库</h2><ol><li>点“新建仓库”，输入名称。保留标准目录选项会同时创建 trunk、branches 和 tags。</li><li>点“创建用户”，设置本地 SVN 账号和专用密码，再授予只读或读写权限。选择默认私有时，授权前 SVN 客户端无法访问。</li><li>启动服务，点“检查连接”。复制地址后即可用 SVN 客户端检出项目。</li></ol></section>
+          <section><h2>从其他电脑连接</h2><p>先停服，再打开“设置”中的“连接”，选择可信网络上的本机地址。保存后重新启动服务并复制新地址。127.0.0.1 仅在本机可用。svn:// 不加密仓库流量，在不可信网络中请使用受保护的隧道。</p></section>
+          <section><h2>连接失败时</h2><p>检查端口、macOS 的本地网络和防火墙权限。端口冲突时可在设置中改用空闲端口。遇到权限错误，请核对指定路径的实际权限、组成员、全局访问上限和密码状态。迁移到另一台 Mac 后，缺少密码的账号需要重设密码并重新启用。</p></section>
+          <section><h2>修改或恢复提交说明</h2><p>在“提交历史”里选中版本，点“编辑提交说明”。要找回原文，请打开“历史说明”，预览本机副本并点“用作草稿”。保存并确认后才会更新 svn:log，文件和版本号保持不变。</p></section>
+          <section><h2>保护仓库数据</h2><p>关闭最后一个窗口时，已启动的服务会继续运行。退出应用会停服。计划备份需要应用保持运行。请定期将转储导出到独立磁盘，卸载应用前也请先导出。转储保留仓库历史，不包含账号和服务器设置。</p></section>
+          <section><h2>从 1.0 升级</h2><p>升级前请先备份原仓库。1.1 已内置服务工具。仓库中有可执行钩子时，内置服务不会启动。如果工作流程依赖钩子，请保留原仓库，将 SVN 转储文件导入另一名称的仓库进行测试。核对历史、重建权限、验证读写后再切换客户端。转储不会迁移钩子、账号和权限规则。</p></section>
+          <aside>联系时请附上 macOS 版本、应用版本和复现步骤。请勿发送密码、内部地址、源代码或敏感日志。 <a href="mailto:kibernet@sina.com">联系支持 · kibernet@sina.com</a></aside>
+        </div>
+      </article>
+      <footer><nav><a href="../Support/index.html#zh-Hans" aria-current="page">支持</a> <a href="../Privacy/index.html#zh-Hans">隐私政策</a> <a href="../AgeRating/index.html#zh-Hans">适龄说明</a></nav><span>SVNServer Studio · macOS</span></footer>
+    </div>
+    <div data-panel="zh-Hant" lang="zh-Hant" hidden>
+      <article>
+        <div class="intro"><p>MAC APP STORE 版 · 1.1</p><h1>使用支援</h1><p>適用於 macOS 14 或以上版本。Mac App Store 版已包含 Subversion 工具。</p></div>
+        <div class="content">
+          <section><h2>建立第一個儲存庫</h2><ol><li>按一下「新增儲存庫」，輸入名稱。保留標準目錄選項即可一併建立 trunk、branches 和 tags。</li><li>選擇「建立使用者」，設定本機 SVN 帳號和專用密碼，再授予唯讀或讀寫權限。選擇預設私人設定時，授權前 SVN 用戶端無法存取。</li><li>啟動服務，按一下「檢查連線」。複製位址後即可用 SVN 用戶端取出專案。</li></ol></section>
+          <section><h2>從其他電腦連線</h2><p>先停止服務，再開啟「設定」中的「連線」，選取可信任網路上的本機位址。儲存後重新啟動服務並複製新位址。127.0.0.1 僅適用於本機。svn:// 不會加密儲存庫流量，在不受信任的網路中請使用受保護的通道。</p></section>
+          <section><h2>無法連線時</h2><p>檢查連接埠、macOS 的區域網路和防火牆權限。連接埠衝突時可在設定中改用其他連接埠。若發生權限錯誤，請檢查指定路徑的實際權限、群組成員、全域存取上限和密碼狀態。移轉至另一台 Mac 後，缺少密碼的帳號需要重設密碼並重新啟用。</p></section>
+          <section><h2>修改或還原提交說明</h2><p>在「提交歷程」中選取版本，按一下「編輯提交說明」。若要還原原文，請開啟「先前的提交說明」，預覽本機副本並按一下「作為草稿」。儲存並確認後才會更新 svn:log，檔案與版本號碼不變。</p></section>
+          <section><h2>保護儲存庫資料</h2><p>關閉最後一個視窗時，已啟動的服務會繼續執行。結束應用程式會停止服務。排程備份需要應用程式持續執行。請定期將傾印檔匯出到獨立磁碟，移除應用程式前也請先匯出。傾印檔保留儲存庫記錄，不含帳號或伺服器設定。</p></section>
+          <section><h2>從 1.0 升級</h2><p>升級前請先備份原儲存庫。1.1 已內建伺服器工具。儲存庫內有可執行掛鉤時，內建伺服器將無法啟動。若工作流程依賴掛鉤，請保留原儲存庫，將 SVN 傾印檔匯入另一個名稱的儲存庫測試。核對記錄、重建權限、確認讀寫後，再切換用戶端。傾印檔不會移轉掛鉤、帳號和權限規則。</p></section>
+          <aside>聯絡時請附上 macOS 版本、應用程式版本和重現步驟。請勿寄送密碼、內部位址、原始碼或敏感記錄。 <a href="mailto:kibernet@sina.com">聯絡支援 · kibernet@sina.com</a></aside>
+        </div>
+      </article>
+      <footer><nav><a href="../Support/index.html#zh-Hant" aria-current="page">支援</a> <a href="../Privacy/index.html#zh-Hant">隱私權政策</a> <a href="../AgeRating/index.html#zh-Hant">年齡資訊</a></nav><span>SVNServer Studio · macOS</span></footer>
+    </div>
+  </main>
+</body>
+</html>
