@@ -3,459 +3,1065 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ScanAce Support</title>
-  <meta name="description" content="Support page for ScanAce, including scanning, OCR, PDF export, permissions, paid App Store download, and contact information.">
-  <link rel="stylesheet" href="../assets/page.css">
+  <meta name="description" content="Set up scanning, correct text, organize pages and review PDFs on another screen.">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="https://kibernet.github.io/HomePage/AppPages/ScanAce/Support/">
+  <title>ScanAce support</title>
+  <style>
+    :root { color-scheme: light dark; --paper:#fff; --text:#15243c; --muted:#516078; --rule:#dde4ee; --accent:#164ad5; --tint:#eef4ff; --blue:#1550d7; }
+    @media (prefers-color-scheme:dark) {
+      :root { --paper:#10151e; --text:#eff4fd; --muted:#b0bdd1; --rule:#2a374b; --accent:#99bdff; --tint:#1a2942; --blue:#639bff; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--text); background:var(--paper); font:1rem/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif; overflow-wrap:anywhere; -webkit-text-size-adjust:100%; }
+    .wrap { max-width:1112px; margin:auto; padding-inline:clamp(20px,4vw,58px); }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; }
+    a:focus-visible, select:focus-visible { outline:3px solid var(--blue); outline-offset:4px; border-radius:4px; }
+    header { border-bottom:1px solid var(--rule); }
+    header .wrap { min-height:82px; display:flex; gap:24px; align-items:center; justify-content:space-between; }
+    .brand { display:flex; gap:11px; align-items:center; font-size:1.31rem; font-weight:740; letter-spacing:-.025em; color:var(--text); text-decoration:none; white-space:nowrap; }
+    .brand svg { width:38px; height:38px; flex-shrink:0; }
+    header nav { margin-inline-start:auto; display:flex; gap:8px; font-size:.92rem; }
+    header nav a { font-weight:560; text-decoration:none; color:var(--muted); padding:8px 14px; border-radius:10px; }
+    header nav a[aria-current] { background:var(--tint); color:var(--accent); }
+    header nav a:hover, aside a:hover, footer a:hover { color:var(--accent); text-decoration:underline; }
+    select { padding:9px 12px; min-height:42px; font:inherit; font-size:.93rem; color:var(--text); background:var(--paper); border:1px solid var(--rule); border-radius:10px; }
+    main { display:grid; grid-template-columns:minmax(0,1fr) 236px; gap:clamp(42px,6vw,84px); align-items:start; padding-block:56px 70px; }
+    h1,h2,p { margin:0; }
+    .meta { color:var(--muted); font-size:.92rem; line-height:1.55; }
+    .meta span { font-weight:640; color:var(--accent); }
+    h1 { font-size:clamp(2rem,4.3vw,2.85rem); line-height:1.17; font-weight:730; letter-spacing:-.035em; margin:12px 0 20px; text-wrap:balance; }
+    .intro { color:var(--text); font-size:1.11rem; line-height:1.7; margin-bottom:18px; }
+    .contact { display:inline-flex; flex-wrap:wrap; align-items:baseline; gap:3px 10px; font-size:.94rem; margin-bottom:32px; color:var(--muted); }
+    .contact a { font-weight:600; }
+    section { padding-block:24px; border-top:1px solid var(--rule); scroll-margin-top:18px; }
+    section h2 { font-size:1.29rem; font-weight:665; letter-spacing:-.016em; line-height:1.37; margin-bottom:9px; }
+    section p { color:var(--muted); font-size:1.04rem; line-height:1.75; text-wrap:pretty; }
+    aside { position:sticky; top:30px; padding-inline:22px 6px; border-left:1px solid var(--rule); max-height:calc(100vh - 60px); overflow-y:auto; }
+    aside h2 { font-size:.88rem; font-weight:700; margin-bottom:12px; }
+    aside a { display:block; font-size:.9rem; padding:6px 0; line-height:1.43; text-decoration:none; color:var(--muted); }
+    footer { border-top:1px solid var(--rule); }
+    footer .wrap { min-height:94px; padding-block:22px; display:flex; align-items:center; flex-wrap:wrap; gap:22px; font-size:.9rem; color:var(--muted); }
+    footer .top { margin-left:auto; }
+    @media (max-width:930px) {
+      header .wrap { flex-wrap:wrap; padding-block:17px 12px; gap:12px; }
+      header nav { order:3; width:100%; margin-inline-start:0; flex-wrap:wrap; gap:3px; }
+      header nav a { padding:8px 10px; }
+      main { grid-template-columns:minmax(0,1fr); padding-block:34px 46px; }
+      aside { display:none; }
+    }
+    @media (max-width:470px) {
+      .brand { font-size:1.18rem; gap:8px; }
+      .brand svg { width:32px; height:32px; }
+      header nav { font-size:.87rem; }
+      header nav a { padding-inline:7px; }
+      .intro { font-size:1.04rem; }
+      section h2 { font-size:1.19rem; }
+      section p { font-size:1rem; }
+      .contact { margin-bottom:23px; }
+      footer .wrap { gap:12px; }
+    }
+    @media (max-height:740px) { aside { position:static; max-height:none; } }
+    @media print { header nav,header select,aside,.top { display:none; } main { display:block; padding-block:20px; } section { break-inside:avoid; } }
+  </style>
 </head>
-<body>
-  <div class="page">
-    <div class="shell">
-      <header class="topbar">
-        <a class="brand" href="../Support/index.html"><span class="mark">SA</span><span>ScanAce</span></a>
-        <nav class="nav" aria-label="ScanAce pages">
-          <a data-nav="privacy" href="../Privacy/index.html">Privacy</a>
-          <a data-nav="support" aria-current="page" href="../Support/index.html">Support</a>
-          <a data-nav="age" href="../AgeRating/index.html">Age Rating</a>
-          <span class="language-control"><label id="language-label" for="language-select">Language</label><select id="language-select"></select></span>
-        </nav>
-      </header>
-      <main id="localized-content" class="content" role="main"></main>
-    </div>
-  </div>
+<body id="top">
+  <header><div class="wrap">
+    <a class="brand" href="../Support/index.html">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <defs><linearGradient id="a" x1="0" y1="0" x2="39" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#338fff"/><stop offset="1" stop-color="#0a33c7"/></linearGradient></defs>
+        <rect width="40" height="40" rx="10" fill="url(#a)"/>
+        <path d="M12 8H9a1 1 0 0 0-1 1v3m20-4h3a1 1 0 0 1 1 1v3M8 28v3a1 1 0 0 0 1 1h3m16 0h3a1 1 0 0 0 1-1v-3" stroke="white" stroke-width="2.1" stroke-linecap="round"/>
+        <rect x="12" y="10" width="16" height="20" rx="2.5" fill="#e8f2ff"/>
+        <path d="M15 14h10m-10 3h7" stroke="#1852df" stroke-width="1.4" stroke-linecap="round"/>
+        <path d="M6 21h28" stroke="#30edd4" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <span id="brand">ScanAce</span>
+    </a>
+    <nav id="pages"><a data-page="Privacy" href="../Privacy/index.html">Privacy</a><a data-page="Support" href="../Support/index.html" aria-current="page">Support</a><a data-page="AgeRating" href="../AgeRating/index.html">Age rating</a></nav>
+    <select id="language" aria-label="Language" hidden></select>
+  </div></header>
+  <main class="wrap">
+    <article>
+      <div class="meta"><span>ScanAce 2.2</span> &nbsp;·&nbsp; <time datetime="2026-12-28">Updated December 28, 2026</time></div>
+      <h1>ScanAce support</h1>
+      <p class="intro">Start with Open sample document to try a three-page PDF without using personal files. For help, email your device model, OS and app versions, and steps to reproduce the issue. Leave out confidential files, private text, passwords and pairing codes.</p>
+      <p class="contact"><span>Contact the developer</span><a href="mailto:kibernet@sina.com">kibernet@sina.com</a></p>
+      <div id="sections"><section id="setup"><h2>How do I get started?</h2><p>On iPhone and iPad, choose Scan document or select photos and files. On Mac, use the camera, a compatible scanner, or drag in a PDF, image or multipage TIFF. Apple Vision Pro opens files, selected photos and nearby PDFs. The app does not use the headset’s main camera.</p></section>
+<section id="scanner"><h2>Why is a camera or scanner missing?</h2><p>Check camera permission in system settings. On Mac, connect a compatible scanner, check its driver and refresh the device list. Enable network discovery only when needed. Feeders and duplex scanning depend on the device.</p></section>
+<section id="pages"><h2>How do I fix page order or edges?</h2><p>Drag page thumbnails to reorder them. Use Organize pages to rotate several pages or extract copies. If automatic edge detection misses a corner, move the four handles manually. Select documents in the order you want when merging.</p></section>
+<section id="quality"><h2>Which pages need a second look?</h2><p>Open Scan quality and filter to pages flagged for review. Look for possible blank, dark, blurry, unevenly lit or low-resolution pages. Check the original before enhancing or replacing it. Replacement also changes that page’s annotations and text.</p></section>
+<section id="tools"><h2>How do I split a book, lay out an ID or sign a form?</h2><p>In Page layouts, drag the divider to the spine and choose the reading order. For an ID, crop the front and back to their edges on two pages of the same document. Select ID card to create a new A4 sheet. In Fill &amp; Sign, choose a point on the page, then add text, a date, a check mark or a handwritten signature.</p></section>
+<section id="ocr"><h2>Why is text missing or incorrect?</h2><p>ScanAce uses existing PDF text when available. For photos, try even light, sharp focus and a page held flat. Run OCR again after rotating or cropping and check the result against the page. Language support varies by system. Correcting text does not change the page image.</p></section>
+<section id="export"><h2>How do I prepare a copy?</h2><p>Choose PDF or text for a page range such as 3,1-2. JPEG saves the current page. For sensitive content use the dedicated redaction tool on the exported copy, check the result and keep the original secure. Ordinary drawing and cropping are unsuitable for hiding private data. Keep an optional PDF opening password separately.</p></section>
+<section id="watermark"><h2>Purpose watermark</h2><p>When exporting PDF or JPEG, enter a short purpose, choose a diagonal or tiled layout and inspect the preview. The watermark is baked into each exported page. The original stays unchanged. It states the intended use but cannot verify authenticity or prevent copying. In a searchable PDF, text on pages without redactions can still be copied.</p></section>
+<section id="password"><h2>How do I use a password-protected PDF?</h2><p>Use 8–32 ASCII letters, numbers or symbols without spaces. Keep the password safe. The app won’t save it. Open the export in a compatible PDF reader and share the password separately. PDFs that require an opening password cannot be imported into ScanAce or sent with nearby transfer.</p></section>
+<section id="editable"><h2>How do I continue on another device?</h2><p>Save a .scanace copy in Files or iCloud Drive, or use AirDrop. Open it on another device with editing support. This is a snapshot. Later edits do not sync automatically. To share a redacted document, export and check the redacted PDF. Never send the unencrypted .scanace copy containing the originals for that purpose.</p></section>
+<section id="nearby"><h2>Why is a transfer failing?</h2><p>On the receiver choose Receive document. Connect both devices to the same local network and allow local access. Export a PDF on the sender, choose Send to nearby device, enter or scan the code within three minutes, then confirm the size on the receiver. Use an unlocked, copyable PDF of at most 64 MiB and 1,000 pages. Guest networks may isolate devices.</p></section>
+<section id="watch"><h2>How do I use Apple Watch?</h2><p>On the paired iPhone choose the Watch remote under +, allow camera access and keep ScanAce in front. Take shots on the watch, then tap Done to import on iPhone. Open a document on the phone for page controls. Swipe on the watch for the local checklist and settings.</p></section>
+<section id="tv"><h2>How do the Apple TV controls work?</h2><p>Use left and right to change pages, up for a two-page spread and down for an overview. Select cycles through 1×, 2× and 3×. Pan with the arrows while zoomed. Play/Pause toggles controls. Back exits zoom or overview first, then closes the PDF.</p></section>
+<section id="tvphotos"><h2>How do I review photos directly on Apple TV?</h2><p>Choose Review photos. Check who can see the screen before selecting Show recent photos and granting access. Pick up to 8 of the 24 most recent images in page order, then press Play/Pause. Load from iCloud is optional and applies only to this session. If no images appear, check Photos on Apple TV, permissions and connectivity. You can always return to the sample or receive a PDF.</p></section>
+<section id="storage"><h2>Where are my files?</h2><p>Each library stays on its device. Use folders and tags, search recognized text, and check Trash for removed items. Nearby transfer sends an exported copy and does not sync edits. Save important exports elsewhere before deleting app data.</p></section>
+<section id="legacy"><h2>How do I recover an older library?</h2><p>If Import previous library appears in Settings, use it to copy documents outside Trash. An older library with app lock requires system authentication. Originals stay in place. Missing files or older annotations can prevent import. If the old app is still available, export important PDFs and keep a separate backup first.</p></section>
+<section id="purchase"><h2>How is the app sold?</h2><p>ScanAce is a paid App Store download with no subscriptions or in-app purchases. See the listing for local pricing and device compatibility. For billing or redownload questions, check the Apple Account used for the purchase.</p></section></div>
+    </article>
+    <aside><h2 id="toc">On this page</h2><nav aria-labelledby="toc" id="anchors"><a href="#setup">How do I get started?</a>
+<a href="#scanner">Why is a camera or scanner missing?</a>
+<a href="#pages">How do I fix page order or edges?</a>
+<a href="#quality">Which pages need a second look?</a>
+<a href="#tools">How do I split a book, lay out an ID or sign a form?</a>
+<a href="#ocr">Why is text missing or incorrect?</a>
+<a href="#export">How do I prepare a copy?</a>
+<a href="#watermark">Purpose watermark</a>
+<a href="#password">How do I use a password-protected PDF?</a>
+<a href="#editable">How do I continue on another device?</a>
+<a href="#nearby">Why is a transfer failing?</a>
+<a href="#watch">How do I use Apple Watch?</a>
+<a href="#tv">How do the Apple TV controls work?</a>
+<a href="#tvphotos">How do I review photos directly on Apple TV?</a>
+<a href="#storage">Where are my files?</a>
+<a href="#legacy">How do I recover an older library?</a>
+<a href="#purchase">How is the app sold?</a></nav></aside>
+  </main>
+  <footer><div class="wrap"><span>© 2026 kibernet</span><a class="top" href="#top">Back to top</a></div></footer>
+  <script type="application/json" id="page-data">
+{
+  "defaultLanguage": "en",
+  "languages": [
+    {
+      "code": "zh-Hans",
+      "label": "简体中文"
+    },
+    {
+      "code": "zh-Hant",
+      "label": "繁體中文"
+    },
+    {
+      "code": "en",
+      "label": "English"
+    },
+    {
+      "code": "ja",
+      "label": "日本語"
+    },
+    {
+      "code": "ko",
+      "label": "한국어"
+    },
+    {
+      "code": "es",
+      "label": "Español"
+    },
+    {
+      "code": "fr",
+      "label": "Français"
+    },
+    {
+      "code": "de",
+      "label": "Deutsch"
+    }
+  ],
+  "ui": {
+    "zh-Hans": {
+      "brand": "扫描匠",
+      "Privacy": "隐私",
+      "Support": "支持",
+      "AgeRating": "年龄分级",
+      "language": "语言",
+      "contents": "本页目录",
+      "contact": "联系开发者",
+      "date": "更新于 2026 年 12 月 28 日",
+      "top": "返回顶部"
+    },
+    "zh-Hant": {
+      "brand": "掃描匠",
+      "Privacy": "隱私權",
+      "Support": "支援",
+      "AgeRating": "年齡分級",
+      "language": "語言",
+      "contents": "本頁目錄",
+      "contact": "聯絡開發者",
+      "date": "更新於 2026 年 12 月 28 日",
+      "top": "回到頂端"
+    },
+    "en": {
+      "brand": "ScanAce",
+      "Privacy": "Privacy",
+      "Support": "Support",
+      "AgeRating": "Age rating",
+      "language": "Language",
+      "contents": "On this page",
+      "contact": "Contact the developer",
+      "date": "Updated December 28, 2026",
+      "top": "Back to top"
+    },
+    "ja": {
+      "brand": "ScanAce",
+      "Privacy": "プライバシー",
+      "Support": "サポート",
+      "AgeRating": "年齢制限",
+      "language": "言語",
+      "contents": "目次",
+      "contact": "開発者に連絡",
+      "date": "2026年12月28日更新",
+      "top": "ページ上部へ"
+    },
+    "ko": {
+      "brand": "ScanAce",
+      "Privacy": "개인정보",
+      "Support": "지원",
+      "AgeRating": "연령 등급",
+      "language": "언어",
+      "contents": "이 페이지의 목차",
+      "contact": "개발자에게 문의",
+      "date": "2026년 12월 28일 업데이트",
+      "top": "맨 위로"
+    },
+    "es": {
+      "brand": "ScanAce",
+      "Privacy": "Privacidad",
+      "Support": "Soporte",
+      "AgeRating": "Clasificación por edad",
+      "language": "Idioma",
+      "contents": "En esta página",
+      "contact": "Contactar con el desarrollador",
+      "date": "Actualización del 28 de diciembre de 2026",
+      "top": "Volver arriba"
+    },
+    "fr": {
+      "brand": "ScanAce",
+      "Privacy": "Confidentialité",
+      "Support": "Assistance",
+      "AgeRating": "Classement par âge",
+      "language": "Langue",
+      "contents": "Sur cette page",
+      "contact": "Contacter le développeur",
+      "date": "Mise à jour du 28 décembre 2026",
+      "top": "Retour en haut"
+    },
+    "de": {
+      "brand": "ScanAce",
+      "Privacy": "Datenschutz",
+      "Support": "Support",
+      "AgeRating": "Altersfreigabe",
+      "language": "Sprache",
+      "contents": "Auf dieser Seite",
+      "contact": "Entwickler kontaktieren",
+      "date": "Aktualisiert am 28. Dezember 2026",
+      "top": "Nach oben"
+    }
+  },
+  "content": {
+    "zh-Hans": {
+      "title": "扫描匠使用支持",
+      "description": "了解如何开始扫描、校对文本、整理页面，以及在另一块屏幕上审阅 PDF。",
+      "summary": "先点「打开示例文档」，用内置的三页 PDF 体验主要操作。需要帮助时，请在邮件中写明设备型号、系统和应用版本及复现步骤。请勿附上机密文件、隐私正文、密码或配对码。",
+      "sections": [
+        {
+          "id": "setup",
+          "heading": "如何开始扫描或导入？",
+          "body": "在 iPhone 或 iPad 上选择「扫描文档」，也可选取照片和文件。Mac 支持相机、兼容扫描仪，也可拖入 PDF、图片或多页 TIFF。Apple Vision Pro 可打开文件和所选照片，或从附近设备接收 PDF，不调用头显主摄像头。"
+        },
+        {
+          "id": "scanner",
+          "heading": "找不到相机或扫描仪怎么办？",
+          "body": "在系统设置中检查相机权限。使用 Mac 时，连接兼容扫描仪，检查驱动并刷新设备列表。用到网络扫描仪时再开启查找。自动送纸和双面扫描取决于设备本身。"
+        },
+        {
+          "id": "pages",
+          "heading": "如何调整页序和边缘？",
+          "body": "拖动缩略图调整顺序。在「整理页面」中可同时旋转多页或提取副本。自动寻边不准时，手动拖动四角校正。合并文档时，请按期望的顺序依次选取。"
+        },
+        {
+          "id": "quality",
+          "heading": "如何找出重拍页？",
+          "body": "打开「扫描质量」，只看待检查页面。提示会标出可能空白、偏暗、模糊、光照不均或分辨率较低的页面。请先查看原稿，再决定是否增强或替换。替换页面也会替换该页的批注和文字。"
+        },
+        {
+          "id": "tools",
+          "heading": "如何拆书页、拼证件或填表？",
+          "body": "在「拆页与拼版」中拖动中缝，选择阅读顺序后拆成两页。拼证件时，先将同一文档内的正反两页分别裁到卡边，再选「双面证件」生成新的 A4 文档。使用「填写与签名」时，先点填写位置，再添加文字、日期、对勾或手写签名。"
+        },
+        {
+          "id": "ocr",
+          "heading": "为什么有漏字或错字？",
+          "body": "扫描匠优先读取 PDF 现有文字。拍照时请保持光线均匀、对焦清楚、纸张平整。旋转或裁切后可重新识别并对照原稿校对。可识别的语言取决于系统。修改识别文字不会改变页面图像。"
+        },
+        {
+          "id": "export",
+          "heading": "如何准备一份可分享的副本？",
+          "body": "导出 PDF 或文本时可输入「3,1-2」等页码，JPEG 只保存当前页。涉及敏感内容时，请用专用遮盖工具处理导出副本，复查结果并妥善保存原件。普通涂画和裁切不适合隐藏隐私。若设置 PDF 打开密码，请另行妥善保管。"
+        },
+        {
+          "id": "watermark",
+          "heading": "用途水印",
+          "body": "在 PDF 或 JPEG 导出界面添加简短用途，选择斜向或平铺并检查预览。 水印会写入每个导出页面的图像，原稿不变。它仅用于标明用途，不能验证真伪或阻止复制。 开启可搜索 PDF 时，未遮盖页面的文字仍可复制。"
+        },
+        {
+          "id": "password",
+          "heading": "设置了打开密码的 PDF 如何使用？",
+          "body": "使用 8–32 个半角英文字母、数字或符号，不含空格。请妥善保存密码，应用不会保留密码。 请用兼容的 PDF 阅读器打开，以其他方式单独发送密码。需要输入密码的 PDF 无法直接导入扫描匠或用附近传输发送。"
+        },
+        {
+          "id": "editable",
+          "heading": "如何换设备继续编辑？",
+          "body": "将 .scanace 副本存到「文件」或 iCloud 云盘，或用隔空投送发送，在另一台支持编辑的设备上打开。这是手动保存的快照，后续修改不会自动同步。对外发送脱敏资料时，请导出并复查已遮盖的 PDF。切勿发送未加密且包含原件的 .scanace 副本。"
+        },
+        {
+          "id": "nearby",
+          "heading": "为什么无法传输？",
+          "body": "在接收端选择「接收文档」。两台设备需连接同一局域网并允许本地网络访问。在发送端导出 PDF，选择「发送到附近设备」，三分钟内输入或扫描配对码，再由接收方核对大小并确认。请选择无需密码即可打开且允许复制的 PDF，文件不超过 64 MiB 和 1000 页。部分访客网络会隔离设备。"
+        },
+        {
+          "id": "watch",
+          "heading": "如何使用 Apple Watch？",
+          "body": "在已配对的 iPhone 的「＋」菜单里选「手表遥控扫描」，允许相机访问并保持扫描匠在前台。用手表拍摄后点「完成」，页面会导入手机。在手机打开文档即可用手表翻页。左右轻扫手表可查看本机待扫清单和设置。"
+        },
+        {
+          "id": "tv",
+          "heading": "如何用 Apple TV 遥控器审阅？",
+          "body": "左右翻页，向上切换单双页，向下打开总览。按选择键在 1×、2×、3× 之间切换，放大后用方向键平移。播放或暂停键切换工具栏。返回键先退出放大或总览，再关闭文档。"
+        },
+        {
+          "id": "tvphotos",
+          "heading": "如何直接在 Apple TV 上审阅照片？",
+          "body": "选择「从相册审阅」，确认周围的人可以看到后，选「显示近期照片」并授权。从最近的 24 张中按顺序选择最多 8 张，按播放或暂停键开始。需要时可单独选「从 iCloud 载入」，仅本次有效。如没有图片，请检查电视的「照片」、权限和网络。也可随时返回打开示例或接收 PDF。"
+        },
+        {
+          "id": "storage",
+          "heading": "我的文件在哪里？",
+          "body": "资料库保存在各自设备上。可按文件夹和标签归档，搜索识别正文，也可在回收站查找移除的文档。附近传输发送导出副本，不会同步后续修改。清除应用数据前请将重要文件另存。"
+        },
+        {
+          "id": "legacy",
+          "heading": "如何找回旧版资料？",
+          "body": "如果设置中显示「导入旧版文档」，可复制未移入回收站的文档。旧库启用应用锁时需要系统验证。原件仍留在旧库。缺失文件或旧批注可能导致导入失败。如仍能打开旧版，请先导出重要资料的 PDF 并单独备份。"
+        },
+        {
+          "id": "purchase",
+          "heading": "如何购买？",
+          "body": "扫描匠在 App Store 付费下载，没有订阅或 App 内购买。当地价格和设备兼容性请查看商店页面。账单和重新下载问题请核对购买时使用的 Apple 账户。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "掃描匠使用支援",
+      "description": "瞭解如何開始掃描、校對文字、整理頁面及在另一個螢幕上檢閱 PDF。",
+      "summary": "先點「開啟範例文件」，用內建的三頁 PDF 體驗主要操作。需要協助時，請在信中說明裝置型號、系統與 App 版本及重現問題的步驟。請勿附上機密檔案、私人內文、密碼或配對碼。",
+      "sections": [
+        {
+          "id": "setup",
+          "heading": "如何開始掃描或輸入？",
+          "body": "在 iPhone 或 iPad 上選擇「掃描文件」，也能選取照片與檔案。Mac 支援相機與相容的掃描器，也可拖入 PDF、影像或多頁 TIFF。Apple Vision Pro 可開啟檔案與所選照片，或接收鄰近裝置的 PDF，不使用頭戴裝置的主相機。"
+        },
+        {
+          "id": "scanner",
+          "heading": "找不到相機或掃描器？",
+          "body": "在系統設定中檢查相機權限。使用 Mac 時，連接相容的掃描器、檢查驅動程式並重新整理裝置列表。需要網路掃描器時再開啟搜尋。自動送紙和雙面掃描取決於裝置。"
+        },
+        {
+          "id": "pages",
+          "heading": "如何調整頁序及邊緣？",
+          "body": "拖移縮圖來調整順序。在「整理頁面」中可同時旋轉多頁或擷取拷貝。自動偵測邊界不準確時，請手動拖移四角校正。合併文件時，請依想要的順序選取。"
+        },
+        {
+          "id": "quality",
+          "heading": "如何找出需重拍的頁面？",
+          "body": "開啟「掃描品質」，只看待檢查頁面。提示會標出可能空白、偏暗、模糊、光線不均或解析度偏低的頁面。請先查看原稿，再決定是否增強或替換。替換頁面時也會替換該頁的註記和文字。"
+        },
+        {
+          "id": "tools",
+          "heading": "如何拆書頁、拼證件或填表？",
+          "body": "在「拆頁與拼版」中拖移中縫，選擇閱讀順序後拆成兩頁。拼證件時，先將同一份文件內的正反兩頁分別裁切到卡片邊緣，再選「雙面證件」產生新的 A4 文件。使用「填寫與簽名」時，先點選填寫位置，再加入文字、日期、勾號或手寫簽名。"
+        },
+        {
+          "id": "ocr",
+          "heading": "為什麼有漏字或錯字？",
+          "body": "掃描匠優先讀取 PDF 的現有文字。拍照時請保持光線均勻、對焦清楚、紙張平整。旋轉或裁切後可重新辨識並對照原稿校對。可辨識的語言取決於系統。修改辨識文字不會改變頁面影像。"
+        },
+        {
+          "id": "export",
+          "heading": "如何準備要分享的拷貝？",
+          "body": "輸出 PDF 或文字時可輸入「3,1-2」等頁碼，JPEG 只儲存目前頁面。有敏感內容時，請使用「永久遮蔽」工具處理輸出拷貝，檢查結果並妥善保存原件。一般塗畫和裁切不適合隱藏個人資料。若有設定 PDF 開啟密碼，請另外妥善保管。"
+        },
+        {
+          "id": "watermark",
+          "heading": "用途浮水印",
+          "body": "在輸出 PDF 或 JPEG 時輸入簡短用途，選擇斜向或重複排列並檢查預覽。 浮水印會寫入每個輸出頁面的影像，原稿不變。它僅用於標明用途，無法驗證真偽或防止複製。 開啟可搜尋 PDF 時，未遮蔽頁面的文字仍可複製。"
+        },
+        {
+          "id": "password",
+          "heading": "設定開啟密碼的 PDF 如何使用？",
+          "body": "使用 8–32 個半形英文字母、數字或符號，不含空格。請妥善保存密碼，App 不會保留密碼。 請用相容的 PDF 閱讀器開啟，並透過其他管道另行傳送密碼。需要輸入密碼的 PDF 無法直接匯入掃描匠或透過鄰近傳輸傳送。"
+        },
+        {
+          "id": "editable",
+          "heading": "如何換裝置繼續編輯？",
+          "body": "將 .scanace 拷貝存到「檔案」或 iCloud 雲碟，或用 AirDrop 傳送，再於另一台支援編輯的裝置上開啟。這是手動儲存的版本，後續修改不會自動同步。對外傳送去識別化資料時，請輸出並檢查已遮蔽的 PDF。切勿傳送未加密且含原件的 .scanace 拷貝。"
+        },
+        {
+          "id": "nearby",
+          "heading": "為什麼無法傳輸？",
+          "body": "在接收端選「接收文件」。兩台裝置須連上同一個區域網路，並允許取用本機網路。在傳送端輸出 PDF，選「傳送到鄰近裝置」，三分鐘內輸入或掃描配對碼，再由接收方確認檔案大小。PDF 須可免密碼開啟、允許複製、大小不超過 64 MiB 且不超過 1000 頁。部分訪客網路會隔離裝置。"
+        },
+        {
+          "id": "watch",
+          "heading": "如何使用 Apple Watch？",
+          "body": "在已配對 iPhone 的「＋」選單中選取「手錶遙控掃描」，允許相機存取並保持掃描匠在前景。用手錶拍攝後點「完成」，頁面會輸入手機。在手機開啟文件即可用手錶翻頁。在手錶上左右滑動可查看本機待掃清單和設定。"
+        },
+        {
+          "id": "tv",
+          "heading": "如何用 Apple TV 遙控器檢閱？",
+          "body": "左右翻頁，向上切換單雙頁，向下開啟總覽。按選取鍵可在 1×、2×、3× 之間切換，放大後用方向鍵平移。播放或暫停鍵切換工具列。返回鍵先離開放大或總覽，再關閉文件。"
+        },
+        {
+          "id": "tvphotos",
+          "heading": "如何直接在 Apple TV 檢閱照片？",
+          "body": "選擇「從相簿檢閱」，確認周圍的人可以查看後，選「顯示近期照片」並授權。從最近的 24 張中依序選取最多 8 張，按播放或暫停鍵開始。需要時可另選「從 iCloud 載入」，僅限本次。若沒有影像，請檢查電視的「照片」、權限和網路。也可隨時返回開啟範例或接收 PDF。"
+        },
+        {
+          "id": "storage",
+          "heading": "我的檔案在哪裡？",
+          "body": "資料庫儲存在各自的裝置上。可依檔案夾及標籤歸檔，搜尋辨識內文，或在垃圾桶尋找移除的文件。鄰近傳輸會傳送輸出拷貝，不會同步後續修改。清除 App 資料前請將重要檔案另存。"
+        },
+        {
+          "id": "legacy",
+          "heading": "如何找回舊版資料？",
+          "body": "若設定中顯示「輸入舊版文件」，可複製未移到垃圾桶的文件。舊資料庫啟用 App 鎖定時需通過系統驗證。原件仍留在舊資料庫。遺失檔案或舊註解可能導致輸入失敗。若仍能開啟舊版，請先將重要資料輸出為 PDF 並另外備份。"
+        },
+        {
+          "id": "purchase",
+          "heading": "如何購買？",
+          "body": "掃描匠在 App Store 付費下載，沒有訂閱或 App 內購買。當地價格及裝置相容性請查看商店頁面。帳單或重新下載問題請核對購買時使用的 Apple 帳號。"
+        }
+      ]
+    },
+    "en": {
+      "title": "ScanAce support",
+      "description": "Set up scanning, correct text, organize pages and review PDFs on another screen.",
+      "summary": "Start with Open sample document to try a three-page PDF without using personal files. For help, email your device model, OS and app versions, and steps to reproduce the issue. Leave out confidential files, private text, passwords and pairing codes.",
+      "sections": [
+        {
+          "id": "setup",
+          "heading": "How do I get started?",
+          "body": "On iPhone and iPad, choose Scan document or select photos and files. On Mac, use the camera, a compatible scanner, or drag in a PDF, image or multipage TIFF. Apple Vision Pro opens files, selected photos and nearby PDFs. The app does not use the headset’s main camera."
+        },
+        {
+          "id": "scanner",
+          "heading": "Why is a camera or scanner missing?",
+          "body": "Check camera permission in system settings. On Mac, connect a compatible scanner, check its driver and refresh the device list. Enable network discovery only when needed. Feeders and duplex scanning depend on the device."
+        },
+        {
+          "id": "pages",
+          "heading": "How do I fix page order or edges?",
+          "body": "Drag page thumbnails to reorder them. Use Organize pages to rotate several pages or extract copies. If automatic edge detection misses a corner, move the four handles manually. Select documents in the order you want when merging."
+        },
+        {
+          "id": "quality",
+          "heading": "Which pages need a second look?",
+          "body": "Open Scan quality and filter to pages flagged for review. Look for possible blank, dark, blurry, unevenly lit or low-resolution pages. Check the original before enhancing or replacing it. Replacement also changes that page’s annotations and text."
+        },
+        {
+          "id": "tools",
+          "heading": "How do I split a book, lay out an ID or sign a form?",
+          "body": "In Page layouts, drag the divider to the spine and choose the reading order. For an ID, crop the front and back to their edges on two pages of the same document. Select ID card to create a new A4 sheet. In Fill & Sign, choose a point on the page, then add text, a date, a check mark or a handwritten signature."
+        },
+        {
+          "id": "ocr",
+          "heading": "Why is text missing or incorrect?",
+          "body": "ScanAce uses existing PDF text when available. For photos, try even light, sharp focus and a page held flat. Run OCR again after rotating or cropping and check the result against the page. Language support varies by system. Correcting text does not change the page image."
+        },
+        {
+          "id": "export",
+          "heading": "How do I prepare a copy?",
+          "body": "Choose PDF or text for a page range such as 3,1-2. JPEG saves the current page. For sensitive content use the dedicated redaction tool on the exported copy, check the result and keep the original secure. Ordinary drawing and cropping are unsuitable for hiding private data. Keep an optional PDF opening password separately."
+        },
+        {
+          "id": "watermark",
+          "heading": "Purpose watermark",
+          "body": "When exporting PDF or JPEG, enter a short purpose, choose a diagonal or tiled layout and inspect the preview. The watermark is baked into each exported page. The original stays unchanged. It states the intended use but cannot verify authenticity or prevent copying. In a searchable PDF, text on pages without redactions can still be copied."
+        },
+        {
+          "id": "password",
+          "heading": "How do I use a password-protected PDF?",
+          "body": "Use 8–32 ASCII letters, numbers or symbols without spaces. Keep the password safe. The app won’t save it. Open the export in a compatible PDF reader and share the password separately. PDFs that require an opening password cannot be imported into ScanAce or sent with nearby transfer."
+        },
+        {
+          "id": "editable",
+          "heading": "How do I continue on another device?",
+          "body": "Save a .scanace copy in Files or iCloud Drive, or use AirDrop. Open it on another device with editing support. This is a snapshot. Later edits do not sync automatically. To share a redacted document, export and check the redacted PDF. Never send the unencrypted .scanace copy containing the originals for that purpose."
+        },
+        {
+          "id": "nearby",
+          "heading": "Why is a transfer failing?",
+          "body": "On the receiver choose Receive document. Connect both devices to the same local network and allow local access. Export a PDF on the sender, choose Send to nearby device, enter or scan the code within three minutes, then confirm the size on the receiver. Use an unlocked, copyable PDF of at most 64 MiB and 1,000 pages. Guest networks may isolate devices."
+        },
+        {
+          "id": "watch",
+          "heading": "How do I use Apple Watch?",
+          "body": "On the paired iPhone choose the Watch remote under +, allow camera access and keep ScanAce in front. Take shots on the watch, then tap Done to import on iPhone. Open a document on the phone for page controls. Swipe on the watch for the local checklist and settings."
+        },
+        {
+          "id": "tv",
+          "heading": "How do the Apple TV controls work?",
+          "body": "Use left and right to change pages, up for a two-page spread and down for an overview. Select cycles through 1×, 2× and 3×. Pan with the arrows while zoomed. Play/Pause toggles controls. Back exits zoom or overview first, then closes the PDF."
+        },
+        {
+          "id": "tvphotos",
+          "heading": "How do I review photos directly on Apple TV?",
+          "body": "Choose Review photos. Check who can see the screen before selecting Show recent photos and granting access. Pick up to 8 of the 24 most recent images in page order, then press Play/Pause. Load from iCloud is optional and applies only to this session. If no images appear, check Photos on Apple TV, permissions and connectivity. You can always return to the sample or receive a PDF."
+        },
+        {
+          "id": "storage",
+          "heading": "Where are my files?",
+          "body": "Each library stays on its device. Use folders and tags, search recognized text, and check Trash for removed items. Nearby transfer sends an exported copy and does not sync edits. Save important exports elsewhere before deleting app data."
+        },
+        {
+          "id": "legacy",
+          "heading": "How do I recover an older library?",
+          "body": "If Import previous library appears in Settings, use it to copy documents outside Trash. An older library with app lock requires system authentication. Originals stay in place. Missing files or older annotations can prevent import. If the old app is still available, export important PDFs and keep a separate backup first."
+        },
+        {
+          "id": "purchase",
+          "heading": "How is the app sold?",
+          "body": "ScanAce is a paid App Store download with no subscriptions or in-app purchases. See the listing for local pricing and device compatibility. For billing or redownload questions, check the Apple Account used for the purchase."
+        }
+      ]
+    },
+    "ja": {
+      "title": "ScanAce サポート",
+      "description": "スキャンの始め方、文字の校正、ページ整理、別の画面での PDF 閲覧について。",
+      "summary": "まず「サンプルを開く」で、個人の書類を使わずに 3 ページの PDF をお試しください。お問い合わせの際は、機種、OS とアプリのバージョン、再現手順をお知らせください。機密ファイル、個人情報、パスワード、ペアリングコードは送らないでください。",
+      "sections": [
+        {
+          "id": "setup",
+          "heading": "最初に何をすればよいですか？",
+          "body": "iPhone や iPad では書類のスキャンを選ぶか、写真やファイルを指定します。Mac ではカメラや対応スキャナを使うほか、PDF、画像、複数ページの TIFF をドラッグできます。Apple Vision Pro ではファイル、選んだ写真、近くのデバイスからの PDF を開けます。メインカメラは使いません。"
+        },
+        {
+          "id": "scanner",
+          "heading": "カメラやスキャナが見つかりません",
+          "body": "システム設定でカメラの権限を確認してください。Mac では対応スキャナを接続してドライバを確認し、デバイス一覧を更新します。必要な場合だけネットワークスキャナの検索を有効にしてください。自動給紙や両面スキャンは機種によって異なります。"
+        },
+        {
+          "id": "pages",
+          "heading": "ページの順序や端を調整するには？",
+          "body": "サムネールをドラッグすると並べ替えられます。ページ整理で複数ページを回転したり、コピーを抜き出したりできます。自動検出がずれた場合は四隅を手動で調整します。結合するときは目的の順序で書類を選んでください。"
+        },
+        {
+          "id": "quality",
+          "heading": "再撮影が必要なページを探すには？",
+          "body": "スキャン品質の画面で確認が必要なページに絞ります。白紙、暗さ、ぼけ、照明のむら、解像度不足のおそれがあるページを示します。補正や差し替えの前に原稿を確認してください。ページを差し替えると注釈とテキストも変わります。"
+        },
+        {
+          "id": "tools",
+          "heading": "本の分割、身分証の配置、記入の方法は？",
+          "body": "「ページ配置」で分割線を本のとじ目に合わせ、読む順番を選びます。身分証は同じ書類の別々のページに表と裏を用意し、それぞれカードの縁で切り抜きます。「両面の身分証」で新しい A4 書類を作成します。「記入と署名」では記入位置を選び、文字、日付、チェックマークや手書きの署名を追加します。"
+        },
+        {
+          "id": "ocr",
+          "heading": "文字の抜けや誤認識がある場合は？",
+          "body": "PDF にテキストがあれば優先して読み込みます。撮影時は用紙を平らにし、光を均等に当ててピントを合わせます。回転や切り取り後に再認識し、原稿と照らし合わせてください。対応言語は OS によって異なります。校正してもページ画像は変わりません。"
+        },
+        {
+          "id": "export",
+          "heading": "共有用のコピーを作るには？",
+          "body": "PDF とテキストは「3,1-2」のようにページを指定できます。JPEG は現在のページだけを保存します。機密情報には専用の墨消し機能を使い、書き出したコピーを確認して原本を安全に保管してください。通常の描画や切り取りでは情報を確実に隠せません。PDF を開くパスワードは別途保管してください。"
+        },
+        {
+          "id": "watermark",
+          "heading": "用途の透かし",
+          "body": "PDF または JPEG の書き出し時に用途を短く入力し、斜めまたは繰り返しの配置を選んでプレビューを確認します。 書き出す各ページの画像に透かしを入れ、原本は変更しません。用途を示すもので、真偽の確認や複製の防止はできません。 検索可能なPDFでは墨消しのないページの文字はコピーできます。"
+        },
+        {
+          "id": "password",
+          "heading": "パスワードを設定した PDF を開くには？",
+          "body": "半角英数字と記号を空白なしで8〜32文字使ってください。アプリには保存されないため、パスワードを安全に保管してください。 対応する PDF リーダーで開き、パスワードは別の方法で伝えてください。開く際にパスワードが必要な PDF は、ScanAce への読み込みや近くの端末へのアプリ内転送ができません。"
+        },
+        {
+          "id": "editable",
+          "heading": "別の端末で編集を続けるには？",
+          "body": ".scanace のコピーをファイルや iCloud Drive に保存するか AirDrop で送り、編集に対応した端末で開きます。手動保存した時点の内容で、その後の変更は自動同期されません。機密情報を隠して渡す場合は、墨消しした PDF を書き出して確認してください。原本を含む未暗号化の .scanace コピーは送らないでください。"
+        },
+        {
+          "id": "nearby",
+          "heading": "転送できないときは？",
+          "body": "受信側で「書類を受信」を開き、両方の機器を同じネットワークに接続してローカルアクセスを許可します。送信側で PDF を書き出し、近くのデバイスへの送信を選びます。3 分以内にコードを入力または読み取り、受信側でサイズを確認して承認してください。コピー可能でパスワード不要の 64 MiB、1,000 ページ以下の PDF をご利用ください。ゲスト用ネットワークでは機器間通信が制限されることがあります。"
+        },
+        {
+          "id": "watch",
+          "heading": "Apple Watch の使い方は？",
+          "body": "ペアリング済みの iPhone で「＋」から腕時計によるリモコン撮影を選び、カメラへのアクセスを許可して ScanAce を開いておきます。腕時計から撮影し「完了」で iPhone に読み込みます。開いている書類のページ送りも可能です。左右にスワイプすると予定リストや設定が開きます。"
+        },
+        {
+          "id": "tv",
+          "heading": "Apple TV のリモコン操作は？",
+          "body": "左右でページ送り、上で見開き、下で一覧を表示します。選択ボタンで 1×、2×、3× と切り替え、拡大中は矢印で移動します。再生／一時停止で操作バーを切り替えます。戻るボタンで拡大や一覧を終了し、さらに戻ると書類が閉じます。"
+        },
+        {
+          "id": "tvphotos",
+          "heading": "Apple TV だけで写真を確認するには？",
+          "body": "「写真を確認」を選び、周囲を確認してから「最近の写真を表示」を選んで許可します。最近の24枚から順番に最大8枚選び、再生／一時停止を押してください。「iCloud から読み込む」は今回のみ有効です。画像がない場合はテレビの「写真」と権限、接続を確認してください。サンプルや PDF 受信に戻ることもできます。"
+        },
+        {
+          "id": "storage",
+          "heading": "書類はどこにありますか？",
+          "body": "ライブラリは端末ごとに保存されます。フォルダやタグで整理し、認識した本文を検索できます。削除した書類はゴミ箱を確認してください。近くへの転送はコピーを送るため、その後の変更は同期されません。アプリデータの消去前に重要なファイルを別の場所に保存してください。"
+        },
+        {
+          "id": "legacy",
+          "heading": "以前の書類を取り込むには？",
+          "body": "設定に「以前の書類を読み込む」が表示されたら、ゴミ箱以外の書類をコピーできます。以前の書類にアプリロックを使っていた場合は端末の認証が必要です。原本は元の場所に残ります。ファイルの欠落や以前の注釈で読み込めない場合があります。旧版が使える場合は、先に大切な書類を PDF に書き出し、別の場所に保管してください。"
+        },
+        {
+          "id": "purchase",
+          "heading": "購入方法は？",
+          "body": "ScanAce は App Store で有料ダウンロードできます。サブスクリプションやアプリ内課金はありません。地域ごとの価格と対応機種はストアでご確認ください。請求や再ダウンロードについては、購入時の Apple Account をご確認ください。"
+        }
+      ]
+    },
+    "ko": {
+      "title": "ScanAce 지원",
+      "description": "스캔 시작, 텍스트 교정, 페이지 정리, 다른 화면에서 PDF 검토 방법을 안내합니다.",
+      "summary": "‘예제 문서 열기’를 선택하면 개인 파일 없이 세 페이지짜리 PDF로 시작할 수 있습니다. 도움이 필요하면 기기 모델, OS와 앱 버전, 문제 재현 단계를 이메일로 알려 주세요. 기밀 파일이나 개인 정보, 암호, 페어링 코드는 보내지 마세요.",
+      "sections": [
+        {
+          "id": "setup",
+          "heading": "어떻게 시작하나요?",
+          "body": "iPhone과 iPad에서는 문서를 스캔하거나 사진과 파일을 선택하세요. Mac에서는 카메라나 호환 스캐너를 사용하거나 PDF, 이미지, 여러 페이지의 TIFF를 끌어오세요. Apple Vision Pro는 파일, 선택한 사진 및 주변 기기의 PDF를 열 수 있으며 헤드셋의 메인 카메라는 사용하지 않습니다."
+        },
+        {
+          "id": "scanner",
+          "heading": "카메라나 스캐너가 안 보여요",
+          "body": "시스템 설정에서 카메라 권한을 확인하세요. Mac에서는 호환 스캐너를 연결하고 드라이버를 확인한 뒤 기기 목록을 새로 고치세요. 필요한 경우에만 네트워크 검색을 켜세요. 자동 급지와 양면 스캔 지원 여부는 기기에 따라 다릅니다."
+        },
+        {
+          "id": "pages",
+          "heading": "순서와 가장자리를 조정하려면?",
+          "body": "축소판을 드래그하여 순서를 바꾸세요. 페이지 정리에서 여러 페이지를 한 번에 회전하거나 사본을 추출할 수 있습니다. 자동 감지가 부정확하면 네 모서리를 직접 옮겨 보세요. 병합할 문서는 원하는 순서대로 선택하세요."
+        },
+        {
+          "id": "quality",
+          "heading": "다시 촬영할 페이지를 찾으려면?",
+          "body": "스캔 품질을 열고 확인이 필요한 페이지만 표시하세요. 빈 페이지, 어두움, 흐림, 불균일한 조명 또는 낮은 해상도 가능성을 표시합니다. 원본을 확인한 뒤 보정하거나 교체하세요. 페이지를 교체하면 해당 주석과 텍스트도 바뀝니다."
+        },
+        {
+          "id": "tools",
+          "heading": "책을 분할하거나 신분증을 배치하고 양식에 서명하려면 어떻게 하나요?",
+          "body": "‘페이지 배치’에서 구분선을 책 중앙에 맞추고 읽는 순서를 선택하세요. 같은 문서의 두 페이지에 신분증 앞면과 뒷면을 넣고 가장자리까지 자르세요. ‘양면 신분증’을 선택하면 새 A4 문서가 만들어집니다. ‘작성 및 서명’에서는 위치를 선택한 뒤 텍스트, 날짜, 체크 표시나 손글씨 서명을 추가하세요."
+        },
+        {
+          "id": "ocr",
+          "heading": "인식 오류나 누락이 있어요",
+          "body": "PDF에 텍스트가 있으면 먼저 사용합니다. 촬영 시 종이를 평평하게 놓고 조명을 고르게 한 다음 초점을 맞추세요. 회전하거나 자른 뒤 OCR을 다시 실행하고 원본과 대조하세요. 지원 언어는 시스템에 따라 달라집니다. 교정해도 페이지 이미지는 바뀌지 않습니다."
+        },
+        {
+          "id": "export",
+          "heading": "공유용 사본은 어떻게 만드나요?",
+          "body": "PDF나 텍스트로 내보낼 때 3,1-2처럼 범위를 지정할 수 있습니다. JPEG는 현재 페이지만 저장합니다. 민감한 내용은 전용 가리기 도구를 사용한 뒤 내보낸 사본을 검토하고 원본을 안전하게 보관하세요. 일반 그리기나 자르기만으로는 정보를 안전하게 가릴 수 없습니다. PDF 열기 암호는 별도로 보관하세요."
+        },
+        {
+          "id": "watermark",
+          "heading": "용도 워터마크",
+          "body": "PDF 또는 JPEG를 내보낼 때 간단한 용도를 입력하고 대각선 또는 반복 배치를 선택한 후 미리보기를 확인하세요. 내보내는 각 페이지의 이미지에 워터마크를 넣고 원본은 유지합니다. 용도를 표시할 뿐 진위 확인이나 복사 방지는 할 수 없습니다. 검색 가능한 PDF에서 가리지 않은 페이지의 텍스트는 복사할 수 있습니다."
+        },
+        {
+          "id": "password",
+          "heading": "열기 암호를 설정한 PDF는 어떻게 사용하나요?",
+          "body": "공백 없이 영문자, 숫자, 기호 8~32자를 사용하세요. 앱에 저장되지 않으므로 암호를 안전하게 보관하세요. 지원되는 PDF 리더로 열고 암호는 따로 전달하세요. 열기 암호가 필요한 PDF는 ScanAce로 가져오거나 앱의 근거리 전송으로 보낼 수 없습니다."
+        },
+        {
+          "id": "editable",
+          "heading": "다른 기기에서 계속 편집하려면?",
+          "body": ".scanace 사본을 파일 앱이나 iCloud Drive에 저장하거나 AirDrop으로 전송한 뒤 편집을 지원하는 기기에서 여세요. 저장 시점의 사본으로, 이후 수정 내용은 자동으로 동기화되지 않습니다. 민감한 정보를 가려 공유할 때는 가린 PDF를 내보내 확인하세요. 원본을 포함한 암호화되지 않은 .scanace 사본을 보내지 마세요."
+        },
+        {
+          "id": "nearby",
+          "heading": "전송이 안 돼요",
+          "body": "수신 기기에서 ‘문서 받기’를 선택하고 두 기기를 같은 네트워크에 연결한 뒤 로컬 네트워크 접근을 허용하세요. 송신 측에서 PDF를 내보내고 주변 기기로 보내기를 선택하세요. 3분 안에 코드를 입력하거나 스캔하고 수신 측에서 크기를 확인한 뒤 수락하세요. 복사가 가능하고 암호 없이 열리는 64 MiB 이하, 최대 1,000페이지의 PDF만 지원합니다. 게스트 네트워크는 기기 간 연결을 제한할 수 있습니다."
+        },
+        {
+          "id": "watch",
+          "heading": "Apple Watch 사용 방법",
+          "body": "페어링된 iPhone의 + 메뉴에서 시계 원격 촬영을 선택하고 카메라 접근을 허용한 뒤 앱을 열어 두세요. 시계로 촬영한 뒤 ‘완료’를 누르면 iPhone으로 가져옵니다. 휴대전화에서 문서를 열면 시계로 페이지를 넘길 수 있습니다. 시계 화면을 좌우로 쓸어 목록과 설정을 확인하세요."
+        },
+        {
+          "id": "tv",
+          "heading": "Apple TV 리모컨 사용 방법",
+          "body": "좌우로 페이지를 넘기고 위로 두 페이지 보기를 전환하며 아래로 목록을 엽니다. 선택 버튼으로 1×, 2×, 3×를 전환하고 확대 중에는 방향키로 이동하세요. 재생/일시 정지로 도구 막대를 전환합니다. 뒤로 가기로 확대나 목록을 먼저 닫고 다시 누르면 검토가 종료됩니다."
+        },
+        {
+          "id": "tvphotos",
+          "heading": "Apple TV에서 직접 사진을 검토하려면 어떻게 하나요?",
+          "body": "‘사진 검토’를 선택하고 주변을 확인한 다음 ‘최근 사진 보기’를 선택하여 접근을 허용하세요. 최근 사진 24장 중에서 최대 8장을 순서대로 선택하고 재생/일시 정지를 누르세요. ‘iCloud에서 불러오기’는 이번 검토에만 적용됩니다. 이미지가 없으면 TV의 사진 앱과 권한, 네트워크를 확인하세요. 예제나 PDF 받기로 돌아갈 수도 있습니다."
+        },
+        {
+          "id": "storage",
+          "heading": "파일은 어디에 있나요?",
+          "body": "보관함은 각 기기에 저장됩니다. 폴더와 태그로 정리하고 인식한 본문을 검색하거나 휴지통을 확인하세요. 근거리 전송은 내보낸 사본만 보내며 이후 편집은 동기화하지 않습니다. 앱 데이터를 지우기 전에 중요한 파일은 따로 보관하세요."
+        },
+        {
+          "id": "legacy",
+          "heading": "이전 보관함을 가져오려면 어떻게 하나요?",
+          "body": "설정에 ‘이전 보관함 가져오기’가 보이면 휴지통 밖의 문서를 복사할 수 있습니다. 앱 잠금을 사용했다면 시스템 인증이 필요합니다. 원본은 그대로 유지됩니다. 파일이 누락되거나 이전 주석이 있으면 가져오기가 실패할 수 있습니다. 이전 버전을 열 수 있다면 먼저 중요한 문서를 PDF로 내보내 따로 백업하세요."
+        },
+        {
+          "id": "purchase",
+          "heading": "구매 방식은 무엇인가요?",
+          "body": "ScanAce는 App Store 유료 다운로드 앱으로 구독이나 앱 내 구입이 없습니다. 현지 가격과 호환 기기는 스토어에서 확인하세요. 결제 및 재다운로드는 구매 당시의 Apple 계정을 확인하세요."
+        }
+      ]
+    },
+    "es": {
+      "title": "Soporte de ScanAce",
+      "description": "Cómo empezar a escanear, corregir texto, ordenar páginas y revisar un PDF en otra pantalla.",
+      "summary": "Pulsa «Abrir documento de ejemplo» para probar un PDF de tres páginas sin usar archivos personales. Al pedir ayuda, incluye el modelo del dispositivo, las versiones del sistema y de la app, y los pasos para reproducir el problema. Omite archivos confidenciales, textos privados, contraseñas y códigos de enlace.",
+      "sections": [
+        {
+          "id": "setup",
+          "heading": "¿Cómo empiezo?",
+          "body": "En el iPhone o el iPad, escanea documentos o elige fotos y archivos. En el Mac, usa la cámara, un escáner compatible o arrastra un PDF, una imagen o un TIFF de varias páginas. Apple Vision Pro abre archivos, fotos seleccionadas y PDF recibidos de dispositivos cercanos. La app no utiliza la cámara principal del visor."
+        },
+        {
+          "id": "scanner",
+          "heading": "¿Por qué no aparece la cámara o el escáner?",
+          "body": "Comprueba el permiso de cámara en Ajustes. En el Mac, conecta un escáner compatible, revisa el controlador y actualiza la lista. Activa la búsqueda en red solo cuando la necesites. El alimentador y el escaneo a doble cara dependen del modelo."
+        },
+        {
+          "id": "pages",
+          "heading": "¿Cómo cambio el orden y los bordes?",
+          "body": "Arrastra las miniaturas para reordenarlas. En la organización de páginas puedes girar varias a la vez o extraer copias. Si la detección automática falla, mueve las cuatro esquinas. Para combinar documentos, selecciónalos en el orden deseado."
+        },
+        {
+          "id": "quality",
+          "heading": "¿Qué páginas conviene repetir?",
+          "body": "Abre la vista de calidad y filtra las páginas que necesitan revisión. Los avisos indican posibles hojas en blanco, oscuras, borrosas, con iluminación irregular o de baja resolución. Revisa el original antes de mejorarlo o sustituirlo. Al sustituir la página cambian también sus anotaciones y su texto."
+        },
+        {
+          "id": "tools",
+          "heading": "¿Cómo separo páginas, coloco una tarjeta o firmo?",
+          "body": "En «Composición», arrastra la línea al lomo del libro y elige el orden de lectura. Recorta el anverso y el reverso de la tarjeta en dos páginas del mismo documento. Elige «Documento de identidad» para crear un nuevo A4. En «Rellenar y firmar», toca donde quieras añadir texto, una fecha, una marca o una firma a mano."
+        },
+        {
+          "id": "ocr",
+          "heading": "¿Faltan palabras o hay errores?",
+          "body": "ScanAce usa el texto del PDF si ya existe. Para las fotos, aplana el papel y procura que haya luz uniforme y un buen enfoque. Repite el OCR tras girar o recortar y compara el resultado con el original. Los idiomas disponibles dependen del sistema. Corregir el texto no modifica la imagen."
+        },
+        {
+          "id": "export",
+          "heading": "¿Cómo preparo una copia?",
+          "body": "Elige PDF o texto para exportar un intervalo como 3,1-2. JPEG solo guarda la página actual. Para datos sensibles, usa la herramienta específica de ocultación, verifica la copia exportada y protege el original. No basta con dibujar o recortar. Guarda por separado la contraseña opcional de apertura del PDF."
+        },
+        {
+          "id": "watermark",
+          "heading": "Marca de agua de uso",
+          "body": "Al exportar a PDF o JPEG, indica el uso, elige una marca diagonal o repetida y revisa la vista previa. La marca se integra en la imagen de cada página exportada. El original no cambia. Indica el uso previsto, pero no verifica la autenticidad ni impide copiar. En un PDF con búsqueda, se puede copiar texto de páginas sin censura."
+        },
+        {
+          "id": "password",
+          "heading": "¿Cómo uso un PDF con contraseña de apertura?",
+          "body": "Usa de 8 a 32 letras, números o símbolos ASCII sin espacios. Guarda la contraseña en un lugar seguro. La app no la almacena. Ábrelo en un lector de PDF compatible y envía la contraseña por separado. ScanAce no puede importar ni transferir a dispositivos cercanos un PDF que requiera una contraseña para abrirlo."
+        },
+        {
+          "id": "editable",
+          "heading": "¿Cómo continúo en otro dispositivo?",
+          "body": "Guarda una copia .scanace en Archivos o iCloud Drive, o envíala por AirDrop. Ábrela en un dispositivo compatible con la edición. Los cambios posteriores no se sincronizan automáticamente. Si debes ocultar datos antes de compartirlos, exporta y comprueba el PDF censurado. No envíes la copia .scanace sin cifrar que contiene los originales."
+        },
+        {
+          "id": "nearby",
+          "heading": "¿Por qué falla la transferencia?",
+          "body": "Elige «Recibir documento» en el receptor. Conecta ambos dispositivos a la misma red local y permite su uso. Exporta un PDF, elige enviar a un dispositivo cercano e introduce o escanea el código en tres minutos. Confirma el tamaño en el receptor. Usa un PDF que admita copias y se abra sin contraseña, de hasta 64 MiB y 1.000 páginas. Las redes de invitados pueden aislar dispositivos."
+        },
+        {
+          "id": "watch",
+          "heading": "¿Cómo uso el Apple Watch?",
+          "body": "En el iPhone enlazado, elige el mando del reloj en el menú +, permite la cámara y deja la app en primer plano. Haz las fotos desde el reloj y pulsa el botón de finalización para importarlas al iPhone. Abre un documento en el teléfono para cambiar de página. Desliza el dedo en el reloj para acceder a la lista local y los ajustes."
+        },
+        {
+          "id": "tv",
+          "heading": "¿Cómo uso el mando del Apple TV?",
+          "body": "Izquierda y derecha cambian de página, arriba alterna la vista doble y abajo abre el resumen. El botón central alterna entre 1×, 2× y 3×. Usa las flechas para desplazarte al ampliar. Reproducir/Pausa alterna los controles. Atrás sale de la ampliación o el resumen y luego cierra el PDF."
+        },
+        {
+          "id": "tvphotos",
+          "heading": "¿Cómo reviso fotos directamente en el Apple TV?",
+          "body": "Elige «Revisar fotos». Comprueba quién puede ver la pantalla antes de seleccionar «Mostrar fotos recientes» y permitir el acceso. Elige hasta 8 de las 24 imágenes recientes en orden y pulsa Reproducir/Pausa. «Cargar desde iCloud» solo se aplica a esta sesión. Si no ves imágenes, comprueba Fotos en el televisor, los permisos y la conexión. Puedes volver al ejemplo o recibir un PDF."
+        },
+        {
+          "id": "storage",
+          "heading": "¿Dónde están mis archivos?",
+          "body": "Cada biblioteca se guarda en su dispositivo. Organiza con carpetas y etiquetas, busca texto reconocido y consulta la papelera. Las transferencias cercanas envían copias sin sincronizar cambios. Guarda los archivos importantes en otro lugar antes de borrar los datos de la app."
+        },
+        {
+          "id": "legacy",
+          "heading": "¿Cómo recupero una biblioteca anterior?",
+          "body": "Si en Ajustes aparece «Importar biblioteca anterior», copia los documentos que estén fuera de la papelera. Si la app tenía bloqueo, el sistema pedirá autenticación. Los originales se conservan. Si faltan archivos o hay anotaciones antiguas, puede fallar la importación. Si aún tienes acceso a la versión anterior, exporta los documentos importantes en PDF y guarda una copia aparte antes de empezar."
+        },
+        {
+          "id": "purchase",
+          "heading": "¿Cómo se compra?",
+          "body": "ScanAce es una descarga de pago del App Store, sin suscripciones ni compras integradas. Consulta los precios locales y la compatibilidad en la tienda. Para dudas sobre cobros o descargas, verifica la cuenta de Apple que usaste al comprar."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Assistance ScanAce",
+      "description": "Premiers pas, correction de texte, organisation des pages et lecture des PDF sur un autre écran.",
+      "summary": "Choisissez « Ouvrir le document exemple » pour essayer un PDF de trois pages sans utiliser vos fichiers. Pour toute demande, précisez le modèle de l’appareil, les versions du système et de l’app, et les étapes pour reproduire le problème. N’envoyez ni document confidentiel, ni texte privé, ni mot de passe, ni code de jumelage.",
+      "sections": [
+        {
+          "id": "setup",
+          "heading": "Par où commencer ?",
+          "body": "Sur iPhone ou iPad, numérisez un document ou choisissez des photos et fichiers. Sur Mac, utilisez l’appareil photo, un scanner compatible ou déposez un PDF, une image ou un TIFF multipage. Sur Apple Vision Pro, ouvrez des fichiers, des photos sélectionnées et des PDF reçus à proximité. L’app n’utilise pas la caméra principale du casque."
+        },
+        {
+          "id": "scanner",
+          "heading": "L’appareil photo ou le scanner est introuvable",
+          "body": "Vérifiez les autorisations de l’appareil photo dans les réglages. Sur Mac, branchez un scanner compatible, vérifiez le pilote et actualisez la liste. Activez la recherche réseau au besoin. Le chargeur de feuilles et le recto verso dépendent du matériel."
+        },
+        {
+          "id": "pages",
+          "heading": "Comment régler l’ordre et les bords ?",
+          "body": "Faites glisser les vignettes pour changer l’ordre. L’organisation des pages permet d’en faire pivoter plusieurs ou d’en extraire des copies. Si la détection automatique échoue, ajustez les quatre coins. Sélectionnez les documents dans l’ordre souhaité pour les fusionner."
+        },
+        {
+          "id": "quality",
+          "heading": "Quelles pages faut-il reprendre ?",
+          "body": "Ouvrez le contrôle qualité et affichez uniquement les pages à vérifier. Les alertes signalent les pages potentiellement blanches, sombres, floues, mal éclairées ou de faible résolution. Vérifiez l’original avant de l’améliorer ou de le remplacer. Le remplacement modifie aussi les annotations et le texte de la page."
+        },
+        {
+          "id": "tools",
+          "heading": "Comment séparer des pages, disposer une carte ou signer ?",
+          "body": "Dans « Mise en page », faites glisser le trait sur la reliure et choisissez le sens de lecture. Recadrez le recto et le verso de la carte sur deux pages du même document. Choisissez « Carte d’identité » pour créer un nouveau document A4. Dans « Remplir et signer », choisissez un emplacement puis ajoutez du texte, une date, une coche ou votre signature manuscrite."
+        },
+        {
+          "id": "ocr",
+          "heading": "Pourquoi y a-t-il des erreurs ou des mots manquants ?",
+          "body": "ScanAce privilégie le texte déjà présent dans le PDF. Photographiez la feuille à plat, avec un éclairage uniforme et une mise au point nette. Relancez l’OCR après une rotation ou un recadrage et comparez le résultat à l’original. Les langues prises en charge dépendent du système. Corriger le texte ne change pas l’image."
+        },
+        {
+          "id": "export",
+          "heading": "Comment préparer une copie ?",
+          "body": "Pour un PDF ou du texte, indiquez les pages, par exemple 3,1-2. Le JPEG enregistre la page actuelle. Pour les données sensibles, utilisez l’outil de caviardage, vérifiez la copie exportée et protégez l’original. Le dessin ou le recadrage ne suffisent pas. Conservez à part le mot de passe facultatif d’ouverture du PDF."
+        },
+        {
+          "id": "watermark",
+          "heading": "Filigrane d’usage",
+          "body": "Lors de l’exportation en PDF ou JPEG, précisez l’usage, choisissez une disposition diagonale ou répétée et vérifiez l’aperçu. Le filigrane est intégré à l’image de chaque page exportée. L’original reste intact. Il indique l’usage prévu sans garantir l’authenticité ni empêcher la copie. Dans un PDF consultable, le texte des pages sans caviardage reste copiable."
+        },
+        {
+          "id": "password",
+          "heading": "Comment ouvrir un PDF protégé par mot de passe ?",
+          "body": "Utilisez de 8 à 32 lettres, chiffres ou symboles ASCII sans espaces. Conservez ce mot de passe. L’app ne l’enregistre pas. Ouvrez le fichier dans un lecteur PDF compatible et transmettez le mot de passe séparément. ScanAce ne peut ni importer un PDF exigeant un mot de passe à l’ouverture ni le transférer à proximité."
+        },
+        {
+          "id": "editable",
+          "heading": "Comment poursuivre sur un autre appareil ?",
+          "body": "Enregistrez une copie .scanace dans Fichiers ou iCloud Drive, ou envoyez-la par AirDrop. Ouvrez-la sur un appareil compatible avec l’édition. Les modifications ultérieures ne se synchronisent pas automatiquement. Pour masquer des données avant l’envoi, exportez et vérifiez le PDF caviardé. Ne transmettez pas la copie .scanace non chiffrée contenant les originaux."
+        },
+        {
+          "id": "nearby",
+          "heading": "Le transfert échoue",
+          "body": "Choisissez « Recevoir un document » sur l’appareil destinataire. Connectez les deux appareils au même réseau local et autorisez l’accès. Exportez le PDF sur l’autre appareil, choisissez l’envoi à proximité et saisissez ou scannez le code sous trois minutes. Vérifiez la taille avant d’accepter. Le PDF doit autoriser la copie, s’ouvrir sans mot de passe et ne pas dépasser 64 Mio et 1 000 pages. Un réseau invité peut isoler les appareils."
+        },
+        {
+          "id": "watch",
+          "heading": "Comment utiliser l’Apple Watch ?",
+          "body": "Sur l’iPhone jumelé, ouvrez la télécommande de la montre dans le menu +, autorisez l’appareil photo et gardez ScanAce au premier plan. Prenez les clichés depuis la montre et validez pour les importer. Ouvrez un document sur l’iPhone pour tourner les pages. Balayez l’écran de la montre pour accéder à la liste locale et aux réglages."
+        },
+        {
+          "id": "tv",
+          "heading": "Comment utiliser la télécommande de l’Apple TV ?",
+          "body": "Gauche et droite changent de page, haut active la double page et bas ouvre l’aperçu. Le bouton central alterne entre 1×, 2× et 3×. Utilisez les flèches pour déplacer la vue agrandie. Lecture/Pause affiche ou masque les commandes. Retour quitte d’abord le zoom ou l’aperçu, puis ferme le PDF."
+        },
+        {
+          "id": "tvphotos",
+          "heading": "Comment consulter mes photos sur Apple TV ?",
+          "body": "Choisissez « Consulter des photos ». Vérifiez qui voit l’écran avant de sélectionner « Afficher les photos récentes » et d’autoriser l’accès. Choisissez jusqu’à 8 des 24 images récentes dans l’ordre puis appuyez sur Lecture/Pause. « Charger depuis iCloud » s’applique à cette session uniquement. Si aucune image ne s’affiche, vérifiez Photos sur l’Apple TV, les autorisations et la connexion. Vous pouvez revenir à l’exemple ou recevoir un PDF."
+        },
+        {
+          "id": "storage",
+          "heading": "Où sont mes fichiers ?",
+          "body": "Chaque bibliothèque reste sur son appareil. Classez avec les dossiers et étiquettes, recherchez le texte reconnu et consultez la corbeille. Le transfert envoie une copie sans synchroniser les modifications ultérieures. Enregistrez ailleurs vos fichiers importants avant d’effacer les données de l’app."
+        },
+        {
+          "id": "legacy",
+          "heading": "Comment récupérer une ancienne bibliothèque ?",
+          "body": "Si les réglages proposent « Importer l’ancienne bibliothèque », vous pouvez copier les documents hors corbeille. Si l’app était verrouillée, le système demande une authentification. Les originaux restent en place. Des fichiers manquants ou d’anciennes annotations peuvent bloquer l’importation. Si vous avez encore accès à l’ancienne version, exportez d’abord les documents importants en PDF et sauvegardez-les séparément."
+        },
+        {
+          "id": "purchase",
+          "heading": "Comment acheter l’app ?",
+          "body": "ScanAce est une app payante de l’App Store, sans abonnement ni achat intégré. Consultez la fiche pour le prix local et la compatibilité. Pour toute question de facturation ou de téléchargement, vérifiez le compte Apple ayant servi à l’achat."
+        }
+      ]
+    },
+    "de": {
+      "title": "ScanAce-Support",
+      "description": "Erste Schritte, Textkorrektur, Seitenverwaltung und PDF-Ansicht auf einem weiteren Bildschirm.",
+      "summary": "Mit „Beispiel öffnen“ kannst du ein dreiseitiges PDF ohne eigene Dateien ausprobieren. Für eine Supportanfrage benötigen wir Gerätemodell, System- und App-Version sowie Schritte zum Nachstellen. Bitte keine vertraulichen Dateien, privaten Texte, Passwörter oder Kopplungscodes senden.",
+      "sections": [
+        {
+          "id": "setup",
+          "heading": "Wie fange ich an?",
+          "body": "Scanne auf dem iPhone oder iPad ein Dokument oder wähle Fotos und Dateien aus. Nutze am Mac die Kamera oder einen kompatiblen Scanner oder ziehe ein PDF, ein Bild oder ein mehrseitiges TIFF hinein. Auf der Apple Vision Pro lassen sich Dateien, ausgewählte Fotos und PDFs von Geräten in der Nähe öffnen. Die Hauptkamera wird nicht verwendet."
+        },
+        {
+          "id": "scanner",
+          "heading": "Kamera oder Scanner fehlt",
+          "body": "Prüfe die Kamerafreigabe in den Systemeinstellungen. Schließe am Mac einen kompatiblen Scanner an, prüfe den Treiber und aktualisiere die Liste. Aktiviere die Netzwerksuche nur bei Bedarf. Einzug und Duplexscan hängen vom Gerät ab."
+        },
+        {
+          "id": "pages",
+          "heading": "Wie ändere ich Reihenfolge und Ränder?",
+          "body": "Verschiebe die Miniaturen. In der Seitenübersicht kannst du mehrere Seiten drehen oder als Kopien herauslösen. Bei ungenauer Randerkennung verschiebst du die vier Ecken von Hand. Wähle Dokumente zum Zusammenführen in der gewünschten Reihenfolge aus."
+        },
+        {
+          "id": "quality",
+          "heading": "Welche Seiten sollte ich erneut scannen?",
+          "body": "Öffne die Qualitätsprüfung und filtere nach markierten Seiten. Hinweise weisen auf möglicherweise leere, dunkle, unscharfe, ungleichmäßig beleuchtete oder niedrig aufgelöste Seiten hin. Prüfe die Vorlage, bevor du sie verbesserst oder ersetzt. Beim Ersetzen ändern sich auch Anmerkungen und Text der Seite."
+        },
+        {
+          "id": "tools",
+          "heading": "Wie trenne ich Buchseiten, ordne einen Ausweis an oder unterschreibe?",
+          "body": "Ziehe unter „Seitenlayout“ die Trennlinie zum Buchfalz und wähle die Leserichtung. Schneide Vorder- und Rückseite einer Karte auf zwei Seiten desselben Dokuments bis zum Rand zu. Erstelle mit „Ausweis“ ein neues A4-Dokument. Wähle unter „Ausfüllen und signieren“ eine Stelle für Text, Datum, Häkchen oder deine handschriftliche Unterschrift."
+        },
+        {
+          "id": "ocr",
+          "heading": "Warum fehlt Text oder ist fehlerhaft?",
+          "body": "ScanAce liest vorhandenen PDF-Text zuerst. Lege Papier flach hin und achte auf gleichmäßiges Licht und Schärfe. Starte die Erkennung nach dem Drehen oder Zuschneiden erneut und vergleiche den Text mit der Vorlage. Die Sprachunterstützung hängt vom System ab. Korrekturen ändern das Seitenbild nicht."
+        },
+        {
+          "id": "export",
+          "heading": "Wie bereite ich eine Kopie vor?",
+          "body": "Wähle für PDF oder Text einen Seitenbereich wie 3,1-2. JPEG speichert die aktuelle Seite. Nutze für vertrauliche Angaben die Schwärzungsfunktion, prüfe die Exportkopie und schütze das Original. Zeichnen und Zuschneiden reichen zum Verbergen nicht aus. Bewahre ein optionales PDF-Öffnungspasswort gesondert auf."
+        },
+        {
+          "id": "watermark",
+          "heading": "Zweckgebundenes Wasserzeichen",
+          "body": "Gib beim PDF- oder JPEG-Export den Zweck an, wähle ein diagonales oder wiederholtes Wasserzeichen und prüfe die Vorschau. Das Wasserzeichen wird in jede exportierte Seite eingearbeitet. Das Original bleibt unverändert. Es nennt den Zweck, bestätigt aber weder die Echtheit noch verhindert es Kopien. In einer durchsuchbaren PDF bleibt Text auf Seiten ohne Schwärzungen kopierbar."
+        },
+        {
+          "id": "password",
+          "heading": "Wie nutze ich ein passwortgeschütztes PDF?",
+          "body": "Verwende 8–32 ASCII-Buchstaben, Zahlen oder Symbole ohne Leerzeichen. Bewahre das Passwort sicher auf. Die App speichert es nicht. Öffne die Datei mit einem kompatiblen PDF-Programm und teile das Passwort getrennt mit. Wenn eine PDF-Datei zum Öffnen ein Passwort benötigt, kann ScanAce sie weder importieren noch an Geräte in der Nähe senden."
+        },
+        {
+          "id": "editable",
+          "heading": "Wie arbeite ich auf einem anderen Gerät weiter?",
+          "body": "Speichere eine .scanace-Kopie in Dateien oder iCloud Drive oder sende sie per AirDrop an ein Gerät mit Bearbeitungsfunktion. Spätere Änderungen werden nicht automatisch synchronisiert. Wenn du Angaben verbergen musst, exportiere und prüfe das geschwärzte PDF. Versende dafür niemals die unverschlüsselte .scanace-Kopie mit den Originalen."
+        },
+        {
+          "id": "nearby",
+          "heading": "Warum klappt die Übertragung nicht?",
+          "body": "Wähle am Ziel „Dokument empfangen“. Verbinde beide Geräte mit demselben lokalen Netz und erlaube den Zugriff. Exportiere am Sender ein PDF, wähle den Versand an ein Gerät in der Nähe und gib innerhalb von drei Minuten den Code ein oder scanne ihn. Bestätige am Ziel die Dateigröße. Verwende ein kopierbares PDF ohne Öffnungspasswort mit höchstens 64 MiB und 1.000 Seiten. Gastnetze können Geräte voneinander trennen."
+        },
+        {
+          "id": "watch",
+          "heading": "Wie nutze ich die Apple Watch?",
+          "body": "Wähle auf dem gekoppelten iPhone im Menü + die Watch-Fernsteuerung. Erlaube die Kamera und lass ScanAce im Vordergrund. Löse mit der Uhr aus und tippe zum Import auf „Fertig“. Öffne ein Dokument auf dem iPhone, um per Uhr zu blättern. Wische auf der Uhr zur lokalen Liste und den Einstellungen."
+        },
+        {
+          "id": "tv",
+          "heading": "Wie funktioniert die Apple TV Remote?",
+          "body": "Links und rechts blättern, oben wechselt zur Doppelseite, unten öffnet die Übersicht. Die Auswahltaste wechselt zwischen 1×, 2× und 3×. Verschiebe die vergrößerte Seite mit den Pfeiltasten. Wiedergabe/Pause blendet die Bedienleiste um. Zurück beendet erst Zoom oder Übersicht und schließt dann das PDF."
+        },
+        {
+          "id": "tvphotos",
+          "heading": "Wie prüfe ich Fotos direkt auf dem Apple TV?",
+          "body": "Wähle „Fotos ansehen“. Prüfe, wer den Bildschirm sehen kann, bevor du „Aktuelle Fotos zeigen“ auswählst und den Zugriff erlaubst. Wähle bis zu 8 der 24 neuesten Bilder in Seitenreihenfolge und drücke Wiedergabe/Pause. „Aus iCloud laden“ gilt nur für diese Sitzung. Falls Bilder fehlen, prüfe „Fotos“ auf dem Apple TV, die Berechtigungen und die Verbindung. Du kannst jederzeit zum Beispiel zurückkehren oder ein PDF empfangen."
+        },
+        {
+          "id": "storage",
+          "heading": "Wo finde ich meine Dateien?",
+          "body": "Die Mediathek bleibt auf dem jeweiligen Gerät. Ordne Dokumente in Ordnern und mit Schlagwörtern, suche im erkannten Text und prüfe den Papierkorb. Die Übertragung schickt eine Kopie ohne spätere Änderungen zu synchronisieren. Sichere wichtige Dateien vor dem Löschen von App-Daten an einem anderen Ort."
+        },
+        {
+          "id": "legacy",
+          "heading": "Wie übernehme ich eine ältere Mediathek?",
+          "body": "Wenn „Alte Mediathek importieren“ in den Einstellungen erscheint, kannst du Dokumente außerhalb des Papierkorbs kopieren. Bei aktiver App-Sperre ist eine Systemanmeldung erforderlich. Die Originale bleiben erhalten. Fehlende Dateien oder alte Anmerkungen können den Import verhindern. Falls die alte Version noch verfügbar ist, exportiere wichtige Dokumente zuerst als PDF und sichere sie separat."
+        },
+        {
+          "id": "purchase",
+          "heading": "Wie kaufe ich die App?",
+          "body": "ScanAce ist ein kostenpflichtiger Download im App Store ohne Abo und In-App-Käufe. Preise und Kompatibilität stehen im jeweiligen Store. Prüfe bei Fragen zur Abrechnung oder zum erneuten Laden den beim Kauf verwendeten Apple Account."
+        }
+      ]
+    }
+  }
+}
+  </script>
   <script>
-    window.SCANACE_PAGE = {
-      defaultLanguage: "en",
-      fallbackTitle: "ScanAce Support",
-      fallbackDescription: "Support page for ScanAce, including scanning, OCR, PDF export, permissions, paid App Store download, and contact information.",
-      content: {
-        en: {
-          metaTitle: "ScanAce Support",
-          description: "Get help with ScanAce scanning, OCR, PDF tools, export, permissions, and paid App Store download questions.",
-          eyebrow: "ScanAce for iPhone, iPad, and Mac",
-          title: "Support",
-          updated: "Last updated: June 22, 2026",
-          intro: "Need help with ScanAce? Email us with the details below so we can reproduce the issue and respond with a useful fix or workaround.",
-          notice: "ScanAce is sold as a paid App Store download. The current version does not use subscriptions, in-app purchases, restore-purchase flows, ads, or developer-operated account servers.",
-          cards: [
-            { title: "Email", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "App", value: "ScanAce document scanner, OCR, PDF, and export workflow" },
-            { title: "Platforms", value: "iPhone, iPad, and Mac" },
-            { title: "Purchase Model", value: "Paid App Store download, no subscription" }
-          ],
-          sections: [
-            { heading: "What to Include", bullets: ["Your device model, operating system version, ScanAce app version, and app language.", "The workflow you used: camera scan, photo import, OCR, PDF editing, export, watermark camera, app lock, search, or translation.", "The export format and destination if the issue involves PDF, image, text, Word, Excel, PPT, CSV, ZIP, Files, Finder, AirDrop, Mail, or cloud storage.", "A short reproduction path, the exact error text, and optional screenshots or diagnostics. Do not send passwords, private keys, confidential documents, or files you do not want us to review."] },
-            { heading: "Troubleshooting Checklist", bullets: ["If the camera is unavailable, check Camera permission in System Settings or Settings, then fully quit and reopen ScanAce.", "If imported photos or saved images fail, check Photos permission and confirm the selected item still exists in your library.", "If file import or export fails, choose a writable folder in Files or Finder and confirm that cloud storage has finished syncing.", "If OCR quality is low, rescan with stronger light, flat page edges, higher contrast, and no motion blur. Cropping and perspective correction improve recognition.", "If PDF export is large, try black-and-white cleanup, lower image size, or page compression before exporting.", "If photo translation output looks incomplete, rerun OCR with clearer text. Photo translation uses local OCR text and the built-in glossary only."] },
-            { heading: "Frequently Asked Questions", faq: [
-              { question: "Where are my documents stored?", answer: "Documents, scans, OCR text, thumbnails, annotations, tags, signatures, watermarks, search data, and settings are stored locally in the app sandbox or in locations you choose when importing or exporting files." },
-              { question: "Does ScanAce upload my documents?", answer: "No. ScanAce is local-first and does not upload documents to developer-operated servers. Sharing through Mail, AirDrop, Files, Finder, cloud drives, or other services is controlled by you." },
-              { question: "Why does ScanAce ask for Camera, Photos, Files, Location, or Biometrics?", answer: "These permissions are used only for the features you choose: scanning, importing, exporting, optional watermark location text, and local app lock. ScanAce does not receive biometric data." },
-              { question: "Can I get a refund or restore a purchase?", answer: "ScanAce is a paid App Store download. It does not include in-app purchases or subscriptions, so there is no in-app restore flow. App Store purchase records, refunds, tax, regional pricing, and Family Sharing eligibility are handled by Apple." },
-              { question: "Can feedback, ratings, and support email remain enabled?", answer: "Yes. Feedback, App Store rating prompts, and support email can remain because they are user-initiated support and review flows, not subscriptions or tracking systems." }
-            ] },
-            { heading: "Support Scope", paragraphs: ["We can help with app behavior, scanning quality, OCR, PDF tools, export formats, permissions, and reproducible bugs. We cannot recover documents you deleted outside the app, access files that never leave your device, or change Apple App Store billing decisions."] },
-            { heading: "Privacy Reminder", paragraphs: ["Send only the minimum information needed for support. If a screenshot or sample file contains private information, redact it first or describe the problem without attaching the file."] }
-          ],
-          links: [{ label: "Privacy Policy", href: "../Privacy/index.html" }, { label: "Age Rating Information", href: "../AgeRating/index.html" }]
-        },
-        "zh-Hans": {
-          metaTitle: "扫描匠支持",
-          description: "扫描匠支持页面：扫描、OCR、PDF、导出、权限、App Store 付费下载和联系方式。",
-          eyebrow: "适用于 iPhone、iPad 和 Mac 的扫描匠",
-          title: "支持",
-          updated: "最后更新日期：2026 年 6 月 22 日",
-          intro: "如果你在使用扫描匠时遇到问题，请通过邮件联系我们，并尽量附上下面的信息。这样我们可以更快复现问题，给出有效的修复建议或临时解决方案。",
-          notice: "扫描匠采用 App Store 一次性付费下载模式。当前版本不使用订阅、App 内购买、恢复购买流程、广告或开发者运营的账号服务器。",
-          cards: [
-            { title: "邮箱", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "App", value: "扫描匠文档扫描、OCR、PDF 和导出工作流" },
-            { title: "平台", value: "iPhone、iPad 和 Mac" },
-            { title: "付费模式", value: "App Store 付费下载，无订阅" }
-          ],
-          sections: [
-            { heading: "请在邮件中包含", bullets: ["你的设备型号、系统版本、扫描匠 App 版本和 App 语言。", "你使用的流程：相机扫描、照片导入、OCR、PDF 编辑、导出、水印相机、App 锁、搜索或翻译。", "如果问题和导出有关，请说明导出格式和目标位置，例如 PDF、图片、文本、Word、Excel、PPT、CSV、ZIP、文件 App、Finder、AirDrop、邮件或云盘。", "简短的复现步骤、完整错误提示，以及可选截图或诊断信息。请不要发送密码、私钥、机密文档或你不希望我们查看的文件。"] },
-            { heading: "故障排查清单", bullets: ["如果相机无法使用，请检查系统里的相机权限，然后完全退出并重新打开扫描匠。", "如果照片导入或图片保存失败，请检查照片权限，并确认所选项目仍在图库中。", "如果文件导入或导出失败，请选择文件 App 或 Finder 中可写入的位置，并确认云盘同步已经完成。", "如果 OCR 识别效果不理想，请在光线更充足、页面更平整、对比度更高、没有运动模糊的情况下重新扫描。裁切和透视校正通常能提升识别效果。", "如果 PDF 文件过大，可以先尝试黑白增强、降低图片尺寸或压缩页面再导出。", "如果拍照翻译结果不完整，请先用更清晰的文字重新 OCR。拍照翻译仅使用本地 OCR 文本和内置词库。"] },
-            { heading: "常见问题", faq: [
-              { question: "我的文档保存在哪里？", answer: "文档、扫描页、OCR 文本、缩略图、批注、标签、签名、水印、搜索数据和设置会保存在 App 沙盒，或保存在你导入/导出时主动选择的位置。"},
-              { question: "扫描匠会上传我的文档吗？", answer: "不会。扫描匠是本地优先的工具，不会把文档上传到开发者运营的服务器。通过邮件、AirDrop、文件 App、Finder、云盘或其他服务分享文件，由你自行控制。"},
-              { question: "为什么需要相机、照片、文件、定位或生物识别权限？", answer: "这些权限只用于你主动选择的功能：扫描、导入、导出、可选水印定位文字和本地 App 锁。扫描匠不会接收你的生物识别数据。"},
-              { question: "可以退款或恢复购买吗？", answer: "扫描匠是 App Store 付费下载，不包含 App 内购买或订阅，所以 App 内没有恢复购买流程。购买记录、退款、税费、区域价格和家庭共享资格由 Apple 处理。"},
-              { question: "反馈、评分和支持邮件可以保留吗？", answer: "可以。反馈、App Store 评分提示和支持邮件属于用户主动发起的支持与评价流程，不是订阅，也不是跟踪系统。"}
-            ] },
-            { heading: "支持范围", paragraphs: ["我们可以协助处理 App 行为、扫描质量、OCR、PDF 工具、导出格式、权限和可复现 Bug。我们无法恢复你在 App 外删除的文件，无法访问没有离开你设备的文件，也无法改变 Apple 的 App Store 账单决定。"] },
-            { heading: "隐私提醒", paragraphs: ["请只发送解决问题所需的最少信息。如果截图或样例文件包含隐私内容，请先打码，或只用文字描述问题。"] }
-          ],
-          links: [{ label: "隐私政策", href: "../Privacy/index.html" }, { label: "适龄信息", href: "../AgeRating/index.html" }]
-        },
-        "zh-Hant": {
-          metaTitle: "掃描匠支援",
-          description: "掃描匠支援頁面：掃描、OCR、PDF、匯出、權限、App Store 付費下載和聯絡方式。",
-          eyebrow: "適用於 iPhone、iPad 和 Mac 的掃描匠",
-          title: "支援",
-          updated: "最後更新日期：2026 年 6 月 22 日",
-          intro: "如果你在使用掃描匠時遇到問題，請透過電子郵件聯絡我們，並盡量附上下列資訊，方便我們復現問題並提供有效建議。",
-          notice: "掃描匠採用 App Store 一次性付費下載模式。目前版本不使用訂閱、App 內購買、恢復購買流程、廣告或開發者營運的帳號伺服器。",
-          cards: [
-            { title: "信箱", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "App", value: "掃描匠文件掃描、OCR、PDF 和匯出工作流程" },
-            { title: "平台", value: "iPhone、iPad 和 Mac" },
-            { title: "付費模式", value: "App Store 付費下載，無訂閱" }
-          ],
-          sections: [
-            { heading: "請在郵件中包含", bullets: ["你的裝置型號、系統版本、掃描匠 App 版本和 App 語言。", "你使用的流程：相機掃描、照片匯入、OCR、PDF 編輯、匯出、浮水印相機、App 鎖、搜尋或翻譯。", "如果問題和匯出有關，請說明匯出格式和目標位置，例如 PDF、圖片、文字、Word、Excel、PPT、CSV、ZIP、檔案 App、Finder、AirDrop、郵件或雲端硬碟。", "簡短的重現步驟、完整錯誤提示，以及可選截圖或診斷資訊。請不要傳送密碼、私鑰、機密文件或你不希望我們查看的檔案。"] },
-            { heading: "故障排查清單", bullets: ["如果相機無法使用，請檢查系統相機權限，然後完全退出並重新開啟掃描匠。", "如果照片匯入或圖片儲存失敗，請檢查照片權限，並確認所選項目仍在相簿中。", "如果檔案匯入或匯出失敗，請選擇檔案 App 或 Finder 中可寫入的位置，並確認雲端硬碟同步已完成。", "如果 OCR 辨識效果不理想，請在光線更充足、頁面更平整、對比度更高、沒有動態模糊的情況下重新掃描。", "如果 PDF 檔案過大，可以先嘗試黑白增強、降低圖片尺寸或壓縮頁面再匯出。", "如果拍照翻譯結果不完整，請先用更清晰的文字重新 OCR。拍照翻譯僅使用本地 OCR 文字和內建詞庫。"] },
-            { heading: "常見問題", faq: [
-              { question: "我的文件儲存在哪裡？", answer: "文件、掃描頁、OCR 文字、縮圖、註解、標籤、簽名、浮水印、搜尋資料和設定會儲存在 App 沙盒，或你匯入/匯出時主動選擇的位置。"},
-              { question: "掃描匠會上傳我的文件嗎？", answer: "不會。掃描匠是本地優先工具，不會把文件上傳到開發者營運的伺服器。外部分享由你自行控制。"},
-              { question: "為什麼需要相機、照片、檔案、定位或生物辨識權限？", answer: "這些權限只用於你主動選擇的功能：掃描、匯入、匯出、可選浮水印定位文字和本地 App 鎖。掃描匠不會接收你的生物辨識資料。"},
-              { question: "可以退款或恢復購買嗎？", answer: "掃描匠是 App Store 付費下載，不包含 App 內購買或訂閱，因此 App 內沒有恢復購買流程。購買記錄、退款、稅費、區域價格和家庭共享資格由 Apple 處理。"},
-              { question: "回饋、評分和支援郵件可以保留嗎？", answer: "可以。回饋、App Store 評分提示和支援郵件屬於使用者主動發起的支援與評價流程，不是訂閱，也不是追蹤系統。"}
-            ] },
-            { heading: "支援範圍", paragraphs: ["我們可以協助處理 App 行為、掃描品質、OCR、PDF 工具、匯出格式、權限和可重現 Bug。無法恢復你在 App 外刪除的檔案，無法存取沒有離開你裝置的檔案，也無法改變 Apple 的 App Store 帳單決定。"] },
-            { heading: "隱私提醒", paragraphs: ["請只傳送解決問題所需的最少資訊。如果截圖或樣例檔案包含隱私內容，請先遮蔽，或只用文字描述問題。"] }
-          ],
-          links: [{ label: "隱私權政策", href: "../Privacy/index.html" }, { label: "適齡資訊", href: "../AgeRating/index.html" }]
-        },
-        ja: {
-          metaTitle: "ScanAce サポート",
-          description: "ScanAceのスキャン、OCR、PDF、書き出し、権限、有料App Storeダウンロードに関するサポート。",
-          eyebrow: "iPhone、iPad、Mac向けScanAce",
-          title: "サポート",
-          updated: "最終更新日：2026年6月22日",
-          intro: "ScanAceについての問題は、再現に必要な情報を添えてメールでお問い合わせください。",
-          notice: "ScanAceはApp Storeの有料ダウンロードです。現在のバージョンにサブスクリプション、アプリ内課金、購入復元、広告、開発者運営アカウントはありません。",
-          cards: [
-            { title: "メール", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "アプリ", value: "ScanAce 文書スキャン、OCR、PDF、書き出しワークフロー" },
-            { title: "プラットフォーム", value: "iPhone、iPad、Mac" },
-            { title: "購入形態", value: "有料App Storeダウンロード、サブスクリプションなし" }
-          ],
-          sections: [
-            { heading: "メールに含める情報", bullets: ["デバイス、OS、ScanAceのバージョン、アプリ言語。", "使用した機能: カメラスキャン、写真読み込み、OCR、PDF編集、書き出し、ウォーターマークカメラ、Appロック、検索、翻訳。", "書き出しの問題では形式と保存先。", "再現手順、エラー文、必要なスクリーンショット。機密文書やパスワードは送らないでください。"] },
-            { heading: "確認事項", bullets: ["カメラが使えない場合は権限を確認し、ScanAceを再起動してください。", "写真やファイルの問題では、写真権限と保存先の書き込み権限を確認してください。", "OCR品質が低い場合は、明るい場所で平らに置き、ぶれや影を減らして再スキャンしてください。", "写真翻訳の結果が不十分な場合は、より鮮明な文字でOCRを再実行してください。"] },
-            { heading: "よくある質問", faq: [
-              { question: "文書はどこに保存されますか？", answer: "文書、OCRテキスト、注釈、タグ、設定はアプリ内またはユーザーが選んだ場所にローカル保存されます。"},
-              { question: "ScanAceは文書をアップロードしますか？", answer: "いいえ。ScanAceはローカル優先で、開発者運営サーバーに文書をアップロードしません。外部共有はユーザーが操作します。"},
-              { question: "返金や購入復元はできますか？", answer: "ScanAceは有料App Storeダウンロードで、アプリ内課金やサブスクリプションはありません。購入、返金、価格、ファミリー共有はAppleが管理します。"}
-            ] },
-            { heading: "サポート範囲", paragraphs: ["アプリの動作、スキャン品質、OCR、PDF、書き出し、権限、再現可能な不具合を支援できます。App Storeの請求判断はAppleが管理します。"] }
-          ],
-          links: [{ label: "プライバシーポリシー", href: "../Privacy/index.html" }, { label: "年齢制限情報", href: "../AgeRating/index.html" }]
-        },
-        ko: {
-          metaTitle: "ScanAce 지원",
-          description: "ScanAce 스캔, OCR, PDF, 내보내기, 권한 및 유료 App Store 다운로드 지원.",
-          eyebrow: "iPhone, iPad 및 Mac용 ScanAce",
-          title: "지원",
-          updated: "최종 업데이트: 2026년 6월 22일",
-          intro: "ScanAce 사용 중 문제가 있으면 재현에 필요한 정보를 포함해 이메일로 문의해 주세요.",
-          notice: "ScanAce는 App Store 유료 다운로드 앱입니다. 현재 버전에는 구독, 앱 내 구매, 구매 복원, 광고 또는 개발자 계정 서버가 없습니다.",
-          cards: [
-            { title: "이메일", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "앱", value: "ScanAce 문서 스캔, OCR, PDF, 내보내기 워크플로" },
-            { title: "플랫폼", value: "iPhone, iPad 및 Mac" },
-            { title: "구매 모델", value: "유료 App Store 다운로드, 구독 없음" }
-          ],
-          sections: [
-            { heading: "포함할 정보", bullets: ["기기 모델, OS 버전, ScanAce 앱 버전, 앱 언어.", "사용한 기능: 카메라 스캔, 사진 가져오기, OCR, PDF 편집, 내보내기, 워터마크 카메라, 앱 잠금, 검색 또는 번역.", "내보내기 문제라면 형식과 저장 위치.", "재현 단계, 오류 문구, 선택적 스크린샷. 비밀번호나 기밀 문서는 보내지 마십시오."] },
-            { heading: "문제 해결", bullets: ["카메라가 작동하지 않으면 권한을 확인하고 ScanAce를 다시 여십시오.", "사진 또는 파일 문제가 있으면 사진 권한과 쓰기 가능한 저장 위치를 확인하십시오.", "OCR 품질이 낮으면 더 밝고 평평한 환경에서 흔들림 없이 다시 스캔하십시오.", "사진 번역 결과가 부족하면 더 선명한 텍스트로 OCR을 다시 실행하십시오."] },
-            { heading: "FAQ", faq: [
-              { question: "문서는 어디에 저장되나요?", answer: "문서, OCR 텍스트, 주석, 태그 및 설정은 앱 내부 또는 사용자가 선택한 위치에 로컬 저장됩니다."},
-              { question: "ScanAce가 문서를 업로드하나요?", answer: "아니요. 개발자 운영 서버에 문서를 업로드하지 않습니다. 외부 공유는 사용자가 제어합니다."},
-              { question: "환불 또는 구매 복원이 가능한가요?", answer: "ScanAce는 유료 App Store 다운로드이며 앱 내 구매나 구독이 없습니다. 구매, 환불, 가격 및 가족 공유는 Apple이 처리합니다."}
-            ] },
-            { heading: "지원 범위", paragraphs: ["앱 동작, 스캔 품질, OCR, PDF, 내보내기, 권한 및 재현 가능한 버그를 도울 수 있습니다. App Store 결제 결정은 Apple이 관리합니다."] }
-          ],
-          links: [{ label: "개인정보 처리방침", href: "../Privacy/index.html" }, { label: "연령 등급 정보", href: "../AgeRating/index.html" }]
-        },
-        fr: {
-          metaTitle: "Assistance ScanAce",
-          description: "Assistance ScanAce pour numérisation, OCR, PDF, export, autorisations et téléchargement App Store payant.",
-          eyebrow: "ScanAce pour iPhone, iPad et Mac",
-          title: "Assistance",
-          updated: "Dernière mise à jour : 22 juin 2026",
-          intro: "Pour obtenir de l'aide avec ScanAce, envoyez-nous un e-mail avec les informations nécessaires pour reproduire le problème.",
-          notice: "ScanAce est un téléchargement payant sur l'App Store. La version actuelle ne comporte pas d'abonnement, d'achat intégré, de restauration d'achat, de publicité ni de serveur de compte développeur.",
-          cards: [
-            { title: "Email", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "App", value: "ScanAce numérisation, OCR, PDF et export" },
-            { title: "Plateformes", value: "iPhone, iPad et Mac" },
-            { title: "Achat", value: "Téléchargement App Store payant, sans abonnement" }
-          ],
-          sections: [
-            { heading: "À inclure", bullets: ["Modèle d'appareil, version du système, version de ScanAce et langue de l'app.", "Fonction utilisée : scan caméra, import photo, OCR, PDF, export, filigrane, verrouillage, recherche ou traduction.", "Format et destination si le problème concerne l'export.", "Étapes de reproduction, message d'erreur et captures éventuelles. N'envoyez pas de mots de passe ni de documents confidentiels."] },
-            { heading: "Dépannage", bullets: ["Vérifiez les autorisations Caméra, Photos et Fichiers.", "Choisissez un dossier d'export accessible en écriture.", "Pour un meilleur OCR, rescanner avec plus de lumière, contraste et stabilité.", "Si la traduction photo est incomplète, relancez l'OCR avec un texte plus net."] },
-            { heading: "Questions fréquentes", faq: [
-              { question: "Où sont stockés mes documents ?", answer: "Ils restent localement dans l'app ou dans les emplacements que vous choisissez."},
-              { question: "ScanAce téléverse-t-il mes documents ?", answer: "Non. ScanAce ne téléverse pas les documents vers des serveurs exploités par le développeur."},
-              { question: "Comment fonctionnent les remboursements ?", answer: "ScanAce est un téléchargement App Store payant sans abonnement ni achat intégré. Les achats, remboursements et prix sont gérés par Apple."}
-            ] },
-            { heading: "Portée de l'assistance", paragraphs: ["Nous pouvons aider pour le comportement de l'app, la qualité de scan, l'OCR, les PDF, l'export, les autorisations et les bugs reproductibles."] }
-          ],
-          links: [{ label: "Confidentialité", href: "../Privacy/index.html" }, { label: "Âge", href: "../AgeRating/index.html" }]
-        },
-        de: {
-          metaTitle: "ScanAce Support",
-          description: "ScanAce Support für Scannen, OCR, PDF, Export, Berechtigungen und bezahlten App-Store-Download.",
-          eyebrow: "ScanAce für iPhone, iPad und Mac",
-          title: "Support",
-          updated: "Zuletzt aktualisiert: 22. Juni 2026",
-          intro: "Wenn Sie Hilfe mit ScanAce benötigen, senden Sie uns eine E-Mail mit den Angaben, die zur Reproduktion des Problems nötig sind.",
-          notice: "ScanAce ist ein kostenpflichtiger App-Store-Download. Die aktuelle Version enthält keine Abonnements, In-App-Käufe, Kaufwiederherstellung, Werbung oder entwicklerbetriebene Kontoserver.",
-          cards: [
-            { title: "E-Mail", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "App", value: "ScanAce Scannen, OCR, PDF und Export" },
-            { title: "Plattformen", value: "iPhone, iPad und Mac" },
-            { title: "Kaufmodell", value: "Bezahlter App-Store-Download, kein Abo" }
-          ],
-          sections: [
-            { heading: "Bitte angeben", bullets: ["Gerätemodell, Systemversion, ScanAce-Version und App-Sprache.", "Genutzte Funktion: Kamera, Fotoimport, OCR, PDF, Export, Wasserzeichen, App-Sperre, Suche oder Übersetzung.", "Format und Ziel, falls der Fehler den Export betrifft.", "Reproduktionsschritte, Fehlermeldung und optionale Screenshots. Senden Sie keine Passwörter oder vertraulichen Dokumente."] },
-            { heading: "Fehlersuche", bullets: ["Prüfen Sie Kamera-, Fotos- und Dateiberechtigungen.", "Wählen Sie einen beschreibbaren Exportordner.", "Für bessere OCR erneut mit mehr Licht, Kontrast und Stabilität scannen.", "Bei unvollständiger Fotoübersetzung OCR mit klarerem Text erneut ausführen."] },
-            { heading: "FAQ", faq: [
-              { question: "Wo werden Dokumente gespeichert?", answer: "Lokal in der App oder an den von Ihnen gewählten Speicherorten."},
-              { question: "Lädt ScanAce Dokumente hoch?", answer: "Nein. ScanAce lädt keine Dokumente auf entwicklerbetriebene Server hoch."},
-              { question: "Wie funktionieren Erstattungen?", answer: "ScanAce ist ein bezahlter App-Store-Download ohne Abo oder In-App-Kauf. Käufe, Erstattungen und Preise verwaltet Apple."}
-            ] },
-            { heading: "Supportumfang", paragraphs: ["Wir helfen bei App-Verhalten, Scanqualität, OCR, PDF, Export, Berechtigungen und reproduzierbaren Fehlern."] }
-          ],
-          links: [{ label: "Datenschutz", href: "../Privacy/index.html" }, { label: "Alterseinstufung", href: "../AgeRating/index.html" }]
-        },
-        es: {
-          metaTitle: "Soporte de ScanAce",
-          description: "Soporte de ScanAce para escaneo, OCR, PDF, exportación, permisos y descarga de pago en App Store.",
-          eyebrow: "ScanAce para iPhone, iPad y Mac",
-          title: "Soporte",
-          updated: "Última actualización: 22 de junio de 2026",
-          intro: "Si necesitas ayuda con ScanAce, envíanos un correo con la información necesaria para reproducir el problema.",
-          notice: "ScanAce es una descarga de pago en App Store. La versión actual no incluye suscripciones, compras dentro de la app, restauración de compras, anuncios ni servidores de cuentas del desarrollador.",
-          cards: [
-            { title: "Email", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "App", value: "ScanAce escaneo, OCR, PDF y exportación" },
-            { title: "Plataformas", value: "iPhone, iPad y Mac" },
-            { title: "Compra", value: "Descarga de pago en App Store, sin suscripción" }
-          ],
-          sections: [
-            { heading: "Qué incluir", bullets: ["Modelo del dispositivo, versión del sistema, versión de ScanAce e idioma de la app.", "Función usada: cámara, importación, OCR, PDF, exportación, marca de agua, bloqueo, búsqueda o traducción.", "Formato y destino si el problema es de exportación.", "Pasos para reproducir, error exacto y capturas opcionales. No envíes contraseñas ni documentos confidenciales."] },
-            { heading: "Solución de problemas", bullets: ["Revisa permisos de Cámara, Fotos y Archivos.", "Elige una carpeta de exportación con permiso de escritura.", "Para mejor OCR, vuelve a escanear con más luz, contraste y estabilidad.", "Si la traducción de fotos queda incompleta, vuelve a ejecutar OCR con texto más claro."] },
-            { heading: "Preguntas frecuentes", faq: [
-              { question: "¿Dónde se guardan mis documentos?", answer: "Localmente en la app o en las ubicaciones que eliges."},
-              { question: "¿ScanAce sube mis documentos?", answer: "No. ScanAce no sube documentos a servidores operados por el desarrollador."},
-              { question: "¿Cómo funcionan los reembolsos?", answer: "ScanAce es una descarga de pago en App Store sin suscripciones ni compras dentro de la app. Apple gestiona compras, reembolsos y precios."}
-            ] },
-            { heading: "Alcance del soporte", paragraphs: ["Podemos ayudar con comportamiento de la app, calidad de escaneo, OCR, PDF, exportación, permisos y errores reproducibles."] }
-          ],
-          links: [{ label: "Privacidad", href: "../Privacy/index.html" }, { label: "Clasificación por edad", href: "../AgeRating/index.html" }]
-        },
-        it: {
-          metaTitle: "Supporto ScanAce",
-          description: "Supporto ScanAce per scansione, OCR, PDF, esportazione, permessi e download App Store a pagamento.",
-          eyebrow: "ScanAce per iPhone, iPad e Mac",
-          title: "Supporto",
-          updated: "Ultimo aggiornamento: 22 giugno 2026",
-          intro: "Per assistenza con ScanAce, inviaci un'email con le informazioni utili a riprodurre il problema.",
-          notice: "ScanAce è un download a pagamento su App Store. La versione attuale non include abbonamenti, acquisti in-app, ripristino acquisti, annunci o server account del sviluppatore.",
-          cards: [
-            { title: "Email", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "App", value: "ScanAce scansione, OCR, PDF ed esportazione" },
-            { title: "Piattaforme", value: "iPhone, iPad e Mac" },
-            { title: "Acquisto", value: "Download App Store a pagamento, senza abbonamento" }
-          ],
-          sections: [
-            { heading: "Cosa includere", bullets: ["Modello dispositivo, versione sistema, versione ScanAce e lingua app.", "Funzione usata: scansione, import foto, OCR, PDF, esportazione, watermark, blocco app, ricerca o traduzione.", "Formato e destinazione se il problema riguarda l'esportazione.", "Passaggi, errore esatto e screenshot facoltativi. Non inviare password o documenti riservati."] },
-            { heading: "Risoluzione problemi", bullets: ["Controlla i permessi di Camera, Foto e File.", "Scegli una cartella di esportazione scrivibile.", "Per OCR migliore, scansiona con più luce, contrasto e stabilità.", "Se la traduzione foto è incompleta, riesegui OCR con testo più nitido."] },
-            { heading: "Domande frequenti", faq: [
-              { question: "Dove sono salvati i documenti?", answer: "Localmente nell'app o nelle posizioni scelte dall'utente."},
-              { question: "ScanAce carica i documenti?", answer: "No. ScanAce non carica documenti su server gestiti dallo sviluppatore."},
-              { question: "Come funzionano i rimborsi?", answer: "ScanAce è un download App Store a pagamento senza abbonamenti o acquisti in-app. Apple gestisce acquisti, rimborsi e prezzi."}
-            ] },
-            { heading: "Ambito del supporto", paragraphs: ["Possiamo aiutare con comportamento app, qualità scansione, OCR, PDF, esportazione, permessi e bug riproducibili."] }
-          ],
-          links: [{ label: "Privacy", href: "../Privacy/index.html" }, { label: "Classificazione età", href: "../AgeRating/index.html" }]
-        },
-        "pt-BR": {
-          metaTitle: "Suporte do ScanAce",
-          description: "Suporte do ScanAce para digitalização, OCR, PDF, exportação, permissões e download pago na App Store.",
-          eyebrow: "ScanAce para iPhone, iPad e Mac",
-          title: "Suporte",
-          updated: "Última atualização: 22 de junho de 2026",
-          intro: "Se precisar de ajuda com o ScanAce, envie um email com as informações necessárias para reproduzir o problema.",
-          notice: "ScanAce é um download pago na App Store. A versão atual não inclui assinaturas, compras no app, restauração de compras, anúncios ou servidores de conta do desenvolvedor.",
-          cards: [
-            { title: "Email", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "App", value: "ScanAce digitalização, OCR, PDF e exportação" },
-            { title: "Plataformas", value: "iPhone, iPad e Mac" },
-            { title: "Compra", value: "Download pago na App Store, sem assinatura" }
-          ],
-          sections: [
-            { heading: "O que incluir", bullets: ["Modelo do dispositivo, versão do sistema, versão do ScanAce e idioma do app.", "Função usada: câmera, importação, OCR, PDF, exportação, marca d'água, bloqueio, busca ou tradução.", "Formato e destino se o problema for exportação.", "Passos, erro exato e capturas opcionais. Não envie senhas ou documentos confidenciais."] },
-            { heading: "Solução de problemas", bullets: ["Verifique permissões de Câmera, Fotos e Arquivos.", "Escolha uma pasta de exportação gravável.", "Para OCR melhor, digitalize com mais luz, contraste e estabilidade.", "Se a tradução por foto ficar incompleta, refaça o OCR com texto mais claro."] },
-            { heading: "Perguntas frequentes", faq: [
-              { question: "Onde meus documentos ficam salvos?", answer: "Localmente no app ou nos locais escolhidos por você."},
-              { question: "O ScanAce envia meus documentos?", answer: "Não. ScanAce não envia documentos a servidores operados pelo desenvolvedor."},
-              { question: "Como funcionam reembolsos?", answer: "ScanAce é um download pago na App Store sem assinaturas ou compras no app. Apple gerencia compras, reembolsos e preços."}
-            ] },
-            { heading: "Escopo do suporte", paragraphs: ["Podemos ajudar com comportamento do app, qualidade de digitalização, OCR, PDF, exportação, permissões e bugs reproduzíveis."] }
-          ],
-          links: [{ label: "Privacidade", href: "../Privacy/index.html" }, { label: "Classificação etária", href: "../AgeRating/index.html" }]
-        },
-        ru: {
-          metaTitle: "Поддержка ScanAce",
-          description: "Поддержка ScanAce: сканирование, OCR, PDF, экспорт, разрешения и платная загрузка из App Store.",
-          eyebrow: "ScanAce для iPhone, iPad и Mac",
-          title: "Поддержка",
-          updated: "Последнее обновление: 22 июня 2026 г.",
-          intro: "Если нужна помощь с ScanAce, отправьте нам письмо с данными, которые помогут воспроизвести проблему.",
-          notice: "ScanAce распространяется как платная загрузка из App Store. В текущей версии нет подписок, встроенных покупок, восстановления покупок, рекламы или серверов учетных записей разработчика.",
-          cards: [
-            { title: "Email", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "Приложение", value: "ScanAce сканирование, OCR, PDF и экспорт" },
-            { title: "Платформы", value: "iPhone, iPad и Mac" },
-            { title: "Покупка", value: "Платная загрузка App Store, без подписки" }
-          ],
-          sections: [
-            { heading: "Что указать", bullets: ["Модель устройства, версия системы, версия ScanAce и язык приложения.", "Использованная функция: камера, импорт фото, OCR, PDF, экспорт, водяной знак, блокировка, поиск или перевод.", "Формат и место сохранения, если проблема связана с экспортом.", "Шаги воспроизведения, точный текст ошибки и необязательные скриншоты. Не отправляйте пароли и конфиденциальные документы."] },
-            { heading: "Проверка", bullets: ["Проверьте разрешения камеры, фото и файлов.", "Выберите папку экспорта с правом записи.", "Для лучшего OCR сканируйте при хорошем освещении, контрасте и без размытия.", "Если перевод фото неполный, повторите OCR с более четким текстом."] },
-            { heading: "FAQ", faq: [
-              { question: "Где хранятся документы?", answer: "Локально в приложении или в выбранных вами местах."},
-              { question: "ScanAce загружает документы?", answer: "Нет. ScanAce не загружает документы на серверы разработчика."},
-              { question: "Как работают возвраты?", answer: "ScanAce является платной загрузкой из App Store без подписок и встроенных покупок. Покупки, возвраты и цены обрабатывает Apple."}
-            ] },
-            { heading: "Объем поддержки", paragraphs: ["Мы помогаем с поведением приложения, качеством сканирования, OCR, PDF, экспортом, разрешениями и воспроизводимыми ошибками."] }
-          ],
-          links: [{ label: "Конфиденциальность", href: "../Privacy/index.html" }, { label: "Возрастной рейтинг", href: "../AgeRating/index.html" }]
-        },
-        ar: {
-          metaTitle: "دعم ScanAce",
-          description: "دعم ScanAce للمسح الضوئي و OCR و PDF والتصدير والأذونات والتنزيل المدفوع من App Store.",
-          eyebrow: "ScanAce لأجهزة iPhone و iPad و Mac",
-          title: "الدعم",
-          updated: "آخر تحديث: 22 يونيو 2026",
-          intro: "إذا احتجت إلى مساعدة في ScanAce، أرسل لنا بريدا إلكترونيا يتضمن المعلومات اللازمة لإعادة إنتاج المشكلة.",
-          notice: "ScanAce تنزيل مدفوع من App Store. لا يحتوي الإصدار الحالي على اشتراكات أو مشتريات داخل التطبيق أو استعادة مشتريات أو إعلانات أو خوادم حساب يديرها المطور.",
-          cards: [
-            { title: "البريد الإلكتروني", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "التطبيق", value: "ScanAce للمسح و OCR و PDF والتصدير" },
-            { title: "المنصات", value: "iPhone و iPad و Mac" },
-            { title: "نموذج الشراء", value: "تنزيل App Store مدفوع، بلا اشتراك" }
-          ],
-          sections: [
-            { heading: "ما يجب إرساله", bullets: ["طراز الجهاز وإصدار النظام وإصدار ScanAce ولغة التطبيق.", "الميزة المستخدمة: الكاميرا أو استيراد الصور أو OCR أو PDF أو التصدير أو العلامة المائية أو قفل التطبيق أو البحث أو الترجمة.", "التنسيق والوجهة إذا كانت المشكلة تتعلق بالتصدير.", "خطوات إعادة الإنتاج ونص الخطأ ولقطات شاشة اختيارية. لا ترسل كلمات مرور أو مستندات سرية."] },
-            { heading: "استكشاف الأخطاء", bullets: ["تحقق من أذونات الكاميرا والصور والملفات.", "اختر مجلدا قابلا للكتابة للتصدير.", "لتحسين OCR أعد المسح بإضاءة وتباين وثبات أفضل.", "إذا كانت ترجمة الصور غير مكتملة فأعد OCR بنص أوضح."] },
-            { heading: "الأسئلة الشائعة", faq: [
-              { question: "أين تحفظ مستنداتي؟", answer: "محليا داخل التطبيق أو في المواقع التي تختارها."},
-              { question: "هل يرفع ScanAce مستنداتي؟", answer: "لا. لا يرفع ScanAce المستندات إلى خوادم يديرها المطور."},
-              { question: "كيف تعمل المبالغ المستردة؟", answer: "ScanAce تنزيل مدفوع من App Store بلا اشتراكات أو مشتريات داخل التطبيق. تدير Apple الشراء والاسترداد والأسعار."}
-            ] },
-            { heading: "نطاق الدعم", paragraphs: ["يمكننا المساعدة في سلوك التطبيق وجودة المسح و OCR و PDF والتصدير والأذونات والأخطاء القابلة للتكرار."] }
-          ],
-          links: [{ label: "الخصوصية", href: "../Privacy/index.html" }, { label: "التصنيف العمري", href: "../AgeRating/index.html" }]
-        },
-        hi: {
-          metaTitle: "ScanAce समर्थन",
-          description: "ScanAce स्कैन, OCR, PDF, निर्यात, अनुमतियां और App Store paid download सहायता।",
-          eyebrow: "iPhone, iPad और Mac के लिए ScanAce",
-          title: "समर्थन",
-          updated: "अंतिम अपडेट: 22 जून 2026",
-          intro: "ScanAce में सहायता चाहिए तो समस्या को दोहराने के लिए जरूरी जानकारी के साथ हमें ईमेल करें।",
-          notice: "ScanAce App Store पर भुगतान करके डाउनलोड किया जाने वाला ऐप है। वर्तमान संस्करण में सदस्यता, इन-ऐप खरीद, खरीद पुनर्स्थापना, विज्ञापन या डेवलपर खाता सर्वर नहीं हैं।",
-          cards: [
-            { title: "ईमेल", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "ऐप", value: "ScanAce स्कैन, OCR, PDF और निर्यात" },
-            { title: "प्लेटफॉर्म", value: "iPhone, iPad और Mac" },
-            { title: "खरीद मॉडल", value: "Paid App Store download, सदस्यता नहीं" }
-          ],
-          sections: [
-            { heading: "क्या भेजें", bullets: ["डिवाइस मॉडल, सिस्टम संस्करण, ScanAce संस्करण और ऐप भाषा।", "उपयोग की गई सुविधा: कैमरा, फोटो आयात, OCR, PDF, निर्यात, वॉटरमार्क, ऐप लॉक, खोज या अनुवाद।", "यदि समस्या निर्यात से जुड़ी है तो प्रारूप और गंतव्य।", "दोहराने के चरण, त्रुटि संदेश और वैकल्पिक स्क्रीनशॉट। पासवर्ड या गोपनीय दस्तावेज़ न भेजें।"] },
-            { heading: "समस्या निवारण", bullets: ["Camera, Photos और Files अनुमतियां जांचें।", "निर्यात के लिए लिखने योग्य फोल्डर चुनें।", "बेहतर OCR के लिए ज्यादा रोशनी, कंट्रास्ट और स्थिरता के साथ फिर स्कैन करें।", "यदि फोटो अनुवाद अधूरा हो तो साफ टेक्स्ट के साथ OCR फिर चलाएं।"] },
-            { heading: "FAQ", faq: [
-              { question: "मेरे दस्तावेज़ कहां सहेजे जाते हैं?", answer: "ऐप में स्थानीय रूप से या आपके चुने स्थानों पर।"},
-              { question: "क्या ScanAce दस्तावेज़ अपलोड करता है?", answer: "नहीं। ScanAce दस्तावेज़ डेवलपर सर्वर पर अपलोड नहीं करता।"},
-              { question: "रिफंड कैसे होते हैं?", answer: "ScanAce App Store paid download है, इसमें सदस्यता या इन-ऐप खरीद नहीं है। खरीद, रिफंड और कीमत Apple संभालता है।"}
-            ] },
-            { heading: "समर्थन सीमा", paragraphs: ["हम ऐप व्यवहार, स्कैन गुणवत्ता, OCR, PDF, निर्यात, अनुमतियों और दोहराए जा सकने वाले बग में मदद कर सकते हैं।"] }
-          ],
-          links: [{ label: "गोपनीयता", href: "../Privacy/index.html" }, { label: "आयु रेटिंग", href: "../AgeRating/index.html" }]
-        },
-        id: {
-          metaTitle: "Dukungan ScanAce",
-          description: "Dukungan ScanAce untuk pemindaian, OCR, PDF, ekspor, izin, dan unduhan berbayar App Store.",
-          eyebrow: "ScanAce untuk iPhone, iPad, dan Mac",
-          title: "Dukungan",
-          updated: "Terakhir diperbarui: 22 Juni 2026",
-          intro: "Jika memerlukan bantuan dengan ScanAce, kirim email berisi informasi yang membantu kami mereproduksi masalah.",
-          notice: "ScanAce adalah unduhan berbayar App Store. Versi saat ini tidak memiliki langganan, pembelian dalam app, pemulihan pembelian, iklan, atau server akun pengembang.",
-          cards: [
-            { title: "Email", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "App", value: "ScanAce pemindaian, OCR, PDF, dan ekspor" },
-            { title: "Platform", value: "iPhone, iPad, dan Mac" },
-            { title: "Model Pembelian", value: "Unduhan App Store berbayar, tanpa langganan" }
-          ],
-          sections: [
-            { heading: "Yang perlu disertakan", bullets: ["Model perangkat, versi sistem, versi ScanAce, dan bahasa app.", "Fitur yang digunakan: kamera, impor foto, OCR, PDF, ekspor, watermark, kunci app, pencarian, atau terjemahan.", "Format dan tujuan jika masalah terkait ekspor.", "Langkah reproduksi, pesan error, dan screenshot opsional. Jangan kirim kata sandi atau dokumen rahasia."] },
-            { heading: "Pemecahan masalah", bullets: ["Periksa izin Kamera, Foto, dan File.", "Pilih folder ekspor yang dapat ditulis.", "Untuk OCR lebih baik, pindai lagi dengan cahaya, kontras, dan stabilitas lebih baik.", "Jika terjemahan foto belum lengkap, jalankan ulang OCR dengan teks lebih jelas."] },
-            { heading: "FAQ", faq: [
-              { question: "Di mana dokumen saya disimpan?", answer: "Secara lokal di app atau lokasi yang Anda pilih."},
-              { question: "Apakah ScanAce mengunggah dokumen?", answer: "Tidak. ScanAce tidak mengunggah dokumen ke server pengembang."},
-              { question: "Bagaimana pengembalian dana?", answer: "ScanAce adalah unduhan berbayar App Store tanpa langganan atau pembelian dalam app. Apple menangani pembelian, pengembalian dana, dan harga."}
-            ] },
-            { heading: "Cakupan dukungan", paragraphs: ["Kami dapat membantu perilaku app, kualitas pemindaian, OCR, PDF, ekspor, izin, dan bug yang dapat direproduksi."] }
-          ],
-          links: [{ label: "Privasi", href: "../Privacy/index.html" }, { label: "Peringkat Usia", href: "../AgeRating/index.html" }]
-        },
-        vi: {
-          metaTitle: "Hỗ trợ ScanAce",
-          description: "Hỗ trợ ScanAce cho quét, OCR, PDF, xuất tệp, quyền và tải trả phí trên App Store.",
-          eyebrow: "ScanAce cho iPhone, iPad và Mac",
-          title: "Hỗ trợ",
-          updated: "Cập nhật lần cuối: 22 tháng 6 năm 2026",
-          intro: "Nếu cần hỗ trợ với ScanAce, hãy gửi email kèm thông tin giúp chúng tôi tái hiện sự cố.",
-          notice: "ScanAce là ứng dụng tải trả phí trên App Store. Phiên bản hiện tại không có đăng ký, mua trong app, khôi phục mua hàng, quảng cáo hoặc máy chủ tài khoản của nhà phát triển.",
-          cards: [
-            { title: "Email", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "Ứng dụng", value: "ScanAce quét, OCR, PDF và xuất tệp" },
-            { title: "Nền tảng", value: "iPhone, iPad và Mac" },
-            { title: "Mua", value: "Tải trả phí trên App Store, không đăng ký" }
-          ],
-          sections: [
-            { heading: "Nên gửi", bullets: ["Mẫu thiết bị, phiên bản hệ thống, phiên bản ScanAce và ngôn ngữ app.", "Tính năng đã dùng: camera, nhập ảnh, OCR, PDF, xuất tệp, watermark, khóa app, tìm kiếm hoặc dịch.", "Định dạng và nơi lưu nếu lỗi liên quan đến xuất tệp.", "Các bước tái hiện, thông báo lỗi và ảnh chụp tùy chọn. Không gửi mật khẩu hoặc tài liệu bí mật."] },
-            { heading: "Khắc phục sự cố", bullets: ["Kiểm tra quyền Camera, Ảnh và Tệp.", "Chọn thư mục xuất có thể ghi.", "Để OCR tốt hơn, quét lại với ánh sáng, tương phản và độ ổn định tốt hơn.", "Nếu dịch ảnh chưa đầy đủ, chạy lại OCR với chữ rõ hơn."] },
-            { heading: "FAQ", faq: [
-              { question: "Tài liệu lưu ở đâu?", answer: "Cục bộ trong app hoặc tại vị trí bạn chọn."},
-              { question: "ScanAce có tải tài liệu lên không?", answer: "Không. ScanAce không tải tài liệu lên máy chủ của nhà phát triển."},
-              { question: "Hoàn tiền hoạt động thế nào?", answer: "ScanAce là bản tải trả phí trên App Store, không có đăng ký hoặc mua trong app. Apple xử lý mua hàng, hoàn tiền và giá."}
-            ] },
-            { heading: "Phạm vi hỗ trợ", paragraphs: ["Chúng tôi có thể hỗ trợ hành vi app, chất lượng quét, OCR, PDF, xuất tệp, quyền và lỗi có thể tái hiện."] }
-          ],
-          links: [{ label: "Quyền riêng tư", href: "../Privacy/index.html" }, { label: "Xếp hạng độ tuổi", href: "../AgeRating/index.html" }]
-        },
-        th: {
-          metaTitle: "การสนับสนุน ScanAce",
-          description: "การสนับสนุน ScanAce สำหรับการสแกน OCR PDF การส่งออก สิทธิ์ และการดาวน์โหลดแบบชำระเงินบน App Store",
-          eyebrow: "ScanAce สำหรับ iPhone, iPad และ Mac",
-          title: "การสนับสนุน",
-          updated: "อัปเดตล่าสุด: 22 มิถุนายน 2026",
-          intro: "หากต้องการความช่วยเหลือเกี่ยวกับ ScanAce โปรดส่งอีเมลพร้อมข้อมูลที่ช่วยให้เราทำซ้ำปัญหาได้",
-          notice: "ScanAce เป็นแอปดาวน์โหลดแบบชำระเงินบน App Store เวอร์ชันปัจจุบันไม่มีการสมัครสมาชิก การซื้อในแอป การกู้คืนการซื้อ โฆษณา หรือเซิร์ฟเวอร์บัญชีของผู้พัฒนา",
-          cards: [
-            { title: "อีเมล", value: "kibernet@sina.com", href: "mailto:kibernet@sina.com" },
-            { title: "แอป", value: "ScanAce สแกน OCR PDF และส่งออก" },
-            { title: "แพลตฟอร์ม", value: "iPhone, iPad และ Mac" },
-            { title: "การซื้อ", value: "ดาวน์โหลดแบบชำระเงินบน App Store ไม่มีสมัครสมาชิก" }
-          ],
-          sections: [
-            { heading: "ข้อมูลที่ควรส่ง", bullets: ["รุ่นอุปกรณ์ เวอร์ชันระบบ เวอร์ชัน ScanAce และภาษาแอป", "ฟีเจอร์ที่ใช้ เช่น กล้อง นำเข้ารูป OCR PDF ส่งออก ลายน้ำ ล็อกแอป ค้นหา หรือแปล", "รูปแบบและปลายทาง หากปัญหาเกี่ยวกับการส่งออก", "ขั้นตอนทำซ้ำ ข้อความผิดพลาด และภาพหน้าจอถ้าจำเป็น อย่าส่งรหัสผ่านหรือเอกสารลับ"] },
-            { heading: "การแก้ไขปัญหา", bullets: ["ตรวจสอบสิทธิ์ Camera, Photos และ Files", "เลือกโฟลเดอร์ส่งออกที่เขียนได้", "เพื่อ OCR ที่ดีขึ้น ให้สแกนใหม่ด้วยแสง คอนทราสต์ และความนิ่งที่ดีกว่า", "หากผลการแปลภาพไม่สมบูรณ์ ให้รัน OCR ใหม่ด้วยข้อความที่ชัดกว่า"] },
-            { heading: "FAQ", faq: [
-              { question: "เอกสารของฉันเก็บไว้ที่ไหน?", answer: "เก็บในเครื่องภายในแอปหรือในตำแหน่งที่คุณเลือก"},
-              { question: "ScanAce อัปโหลดเอกสารหรือไม่?", answer: "ไม่ ScanAce ไม่อัปโหลดเอกสารไปยังเซิร์ฟเวอร์ของผู้พัฒนา"},
-              { question: "การคืนเงินทำอย่างไร?", answer: "ScanAce เป็นแอปดาวน์โหลดแบบชำระเงินบน App Store ไม่มีการสมัครสมาชิกหรือการซื้อในแอป Apple จัดการการซื้อ การคืนเงิน และราคา"}
-            ] },
-            { heading: "ขอบเขตการสนับสนุน", paragraphs: ["เราสามารถช่วยเรื่องพฤติกรรมแอป คุณภาพการสแกน OCR PDF การส่งออก สิทธิ์ และบั๊กที่ทำซ้ำได้"] }
-          ],
-          links: [{ label: "ความเป็นส่วนตัว", href: "../Privacy/index.html" }, { label: "การจัดเรตอายุ", href: "../AgeRating/index.html" }]
+    (() => {
+      const data = JSON.parse(document.getElementById('page-data').textContent)
+      const key = 'scanace-page-language'
+      const codes = data.languages.map(item => item.code)
+      const valid = value => codes.includes(value)
+      const picker = document.getElementById('language')
+      const text = (query, value) => { document.querySelector(query).textContent = value }
+      for (const item of data.languages) picker.add(new Option(item.label, item.code))
+      function detect() {
+        const query = new URLSearchParams(location.search).get('lang')
+        if (valid(query)) return query
+        try {
+          const saved = localStorage.getItem(key)
+          if (valid(saved)) return saved
+        } catch {}
+        for (const language of navigator.languages || [navigator.language]) {
+          const parts = language.toLowerCase().split(/[-_]/)
+          if (parts[0] === 'zh') {
+            if (parts.includes('hans')) return 'zh-Hans'
+            return parts.some(p => ['tw','hk','mo','hant'].includes(p)) ? 'zh-Hant' : 'zh-Hans'
+          }
+          if (valid(parts[0])) return parts[0]
+        }
+        return data.defaultLanguage
+      }
+      function render(code) {
+        const copy = data.content[code]
+        const ui = data.ui[code]
+        document.documentElement.lang = code
+        document.documentElement.dir = 'ltr'
+        document.title = copy.title.includes(ui.brand) ? copy.title : copy.title + ' · ' + ui.brand
+        document.querySelector('meta[name=description]').content = copy.description
+        text('#brand',ui.brand)
+        text('.meta span',ui.brand + ' 2.2')
+        text('time',ui.date)
+        text('h1',copy.title)
+        text('.intro',copy.summary)
+        text('.contact span',ui.contact)
+        text('#toc',ui.contents)
+        text('.top',ui.top)
+        picker.value = code
+        picker.setAttribute('aria-label',ui.language)
+        picker.hidden = false
+        document.getElementById('pages').setAttribute('aria-label',ui.brand)
+        for (const link of document.querySelectorAll('[data-page]')) link.textContent = ui[link.dataset.page]
+        for (const link of document.querySelectorAll('header a')) {
+          const url = new URL(link.href)
+          url.searchParams.set('lang',code)
+          link.href = url.href
+        }
+        for (const section of copy.sections) {
+          text('#' + section.id + ' h2', section.heading)
+          text('#' + section.id + ' p', section.body)
+          text('#anchors [href="#' + section.id + '"]',section.heading)
         }
       }
-    };
+      picker.addEventListener('change', () => {
+        const language = picker.value
+        if (!valid(language)) return
+        try { localStorage.setItem(key,language) } catch {}
+        const url = new URL(location.href)
+        if (url.searchParams.has('lang')) {
+          url.searchParams.set('lang',language)
+          try { history.replaceState(null,'',url.href) } catch {}
+        }
+        render(language)
+      })
+      render(detect())
+    })()
   </script>
-  <script src="../assets/localized-page.js"></script>
 </body>
 </html>

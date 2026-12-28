@@ -3,338 +3,939 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ScanAce Privacy Policy</title>
-  <meta name="description" content="Privacy policy for ScanAce, a local-first document scanner, OCR, PDF, and document workflow app.">
-  <link rel="stylesheet" href="../assets/page.css">
+  <meta name="description" content="How ScanAce handles scans, OCR text, nearby transfers, permissions and support requests.">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="https://kibernet.github.io/HomePage/AppPages/ScanAce/Privacy/">
+  <title>Privacy policy · ScanAce</title>
+  <style>
+    :root { color-scheme: light dark; --paper:#fff; --text:#15243c; --muted:#516078; --rule:#dde4ee; --accent:#164ad5; --tint:#eef4ff; --blue:#1550d7; }
+    @media (prefers-color-scheme:dark) {
+      :root { --paper:#10151e; --text:#eff4fd; --muted:#b0bdd1; --rule:#2a374b; --accent:#99bdff; --tint:#1a2942; --blue:#639bff; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--text); background:var(--paper); font:1rem/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif; overflow-wrap:anywhere; -webkit-text-size-adjust:100%; }
+    .wrap { max-width:1112px; margin:auto; padding-inline:clamp(20px,4vw,58px); }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; }
+    a:focus-visible, select:focus-visible { outline:3px solid var(--blue); outline-offset:4px; border-radius:4px; }
+    header { border-bottom:1px solid var(--rule); }
+    header .wrap { min-height:82px; display:flex; gap:24px; align-items:center; justify-content:space-between; }
+    .brand { display:flex; gap:11px; align-items:center; font-size:1.31rem; font-weight:740; letter-spacing:-.025em; color:var(--text); text-decoration:none; white-space:nowrap; }
+    .brand svg { width:38px; height:38px; flex-shrink:0; }
+    header nav { margin-inline-start:auto; display:flex; gap:8px; font-size:.92rem; }
+    header nav a { font-weight:560; text-decoration:none; color:var(--muted); padding:8px 14px; border-radius:10px; }
+    header nav a[aria-current] { background:var(--tint); color:var(--accent); }
+    header nav a:hover, aside a:hover, footer a:hover { color:var(--accent); text-decoration:underline; }
+    select { padding:9px 12px; min-height:42px; font:inherit; font-size:.93rem; color:var(--text); background:var(--paper); border:1px solid var(--rule); border-radius:10px; }
+    main { display:grid; grid-template-columns:minmax(0,1fr) 236px; gap:clamp(42px,6vw,84px); align-items:start; padding-block:56px 70px; }
+    h1,h2,p { margin:0; }
+    .meta { color:var(--muted); font-size:.92rem; line-height:1.55; }
+    .meta span { font-weight:640; color:var(--accent); }
+    h1 { font-size:clamp(2rem,4.3vw,2.85rem); line-height:1.17; font-weight:730; letter-spacing:-.035em; margin:12px 0 20px; text-wrap:balance; }
+    .intro { color:var(--text); font-size:1.11rem; line-height:1.7; margin-bottom:18px; }
+    .contact { display:inline-flex; flex-wrap:wrap; align-items:baseline; gap:3px 10px; font-size:.94rem; margin-bottom:32px; color:var(--muted); }
+    .contact a { font-weight:600; }
+    section { padding-block:24px; border-top:1px solid var(--rule); scroll-margin-top:18px; }
+    section h2 { font-size:1.29rem; font-weight:665; letter-spacing:-.016em; line-height:1.37; margin-bottom:9px; }
+    section p { color:var(--muted); font-size:1.04rem; line-height:1.75; text-wrap:pretty; }
+    aside { position:sticky; top:30px; padding-inline:22px 6px; border-left:1px solid var(--rule); max-height:calc(100vh - 60px); overflow-y:auto; }
+    aside h2 { font-size:.88rem; font-weight:700; margin-bottom:12px; }
+    aside a { display:block; font-size:.9rem; padding:6px 0; line-height:1.43; text-decoration:none; color:var(--muted); }
+    footer { border-top:1px solid var(--rule); }
+    footer .wrap { min-height:94px; padding-block:22px; display:flex; align-items:center; flex-wrap:wrap; gap:22px; font-size:.9rem; color:var(--muted); }
+    footer .top { margin-left:auto; }
+    @media (max-width:930px) {
+      header .wrap { flex-wrap:wrap; padding-block:17px 12px; gap:12px; }
+      header nav { order:3; width:100%; margin-inline-start:0; flex-wrap:wrap; gap:3px; }
+      header nav a { padding:8px 10px; }
+      main { grid-template-columns:minmax(0,1fr); padding-block:34px 46px; }
+      aside { display:none; }
+    }
+    @media (max-width:470px) {
+      .brand { font-size:1.18rem; gap:8px; }
+      .brand svg { width:32px; height:32px; }
+      header nav { font-size:.87rem; }
+      header nav a { padding-inline:7px; }
+      .intro { font-size:1.04rem; }
+      section h2 { font-size:1.19rem; }
+      section p { font-size:1rem; }
+      .contact { margin-bottom:23px; }
+      footer .wrap { gap:12px; }
+    }
+    @media (max-height:740px) { aside { position:static; max-height:none; } }
+    @media print { header nav,header select,aside,.top { display:none; } main { display:block; padding-block:20px; } section { break-inside:avoid; } }
+  </style>
 </head>
-<body>
-  <div class="page">
-    <div class="shell">
-      <header class="topbar">
-        <a class="brand" href="../Privacy/index.html"><span class="mark">SA</span><span>ScanAce</span></a>
-        <nav class="nav" aria-label="ScanAce pages">
-          <a data-nav="privacy" aria-current="page" href="../Privacy/index.html">Privacy</a>
-          <a data-nav="support" href="../Support/index.html">Support</a>
-          <a data-nav="age" href="../AgeRating/index.html">Age Rating</a>
-          <span class="language-control"><label id="language-label" for="language-select">Language</label><select id="language-select"></select></span>
-        </nav>
-      </header>
-      <main id="localized-content" class="content" role="main"></main>
-    </div>
-  </div>
+<body id="top">
+  <header><div class="wrap">
+    <a class="brand" href="../Support/index.html">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <defs><linearGradient id="a" x1="0" y1="0" x2="39" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#338fff"/><stop offset="1" stop-color="#0a33c7"/></linearGradient></defs>
+        <rect width="40" height="40" rx="10" fill="url(#a)"/>
+        <path d="M12 8H9a1 1 0 0 0-1 1v3m20-4h3a1 1 0 0 1 1 1v3M8 28v3a1 1 0 0 0 1 1h3m16 0h3a1 1 0 0 0 1-1v-3" stroke="white" stroke-width="2.1" stroke-linecap="round"/>
+        <rect x="12" y="10" width="16" height="20" rx="2.5" fill="#e8f2ff"/>
+        <path d="M15 14h10m-10 3h7" stroke="#1852df" stroke-width="1.4" stroke-linecap="round"/>
+        <path d="M6 21h28" stroke="#30edd4" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <span id="brand">ScanAce</span>
+    </a>
+    <nav id="pages"><a data-page="Privacy" href="../Privacy/index.html" aria-current="page">Privacy</a><a data-page="Support" href="../Support/index.html">Support</a><a data-page="AgeRating" href="../AgeRating/index.html">Age rating</a></nav>
+    <select id="language" aria-label="Language" hidden></select>
+  </div></header>
+  <main class="wrap">
+    <article>
+      <div class="meta"><span>ScanAce 2.2</span> &nbsp;·&nbsp; <time datetime="2026-12-28">Updated December 28, 2026</time></div>
+      <h1>Privacy policy</h1>
+      <p class="intro">ScanAce is a document scanner and PDF workspace by kibernet. The app processes documents on your devices. It does not upload scans or recognized text to us, and we do not track you.</p>
+      <p class="contact"><span>Contact the developer</span><a href="mailto:kibernet@sina.com">kibernet@sina.com</a></p>
+      <div id="sections"><section id="local"><h2>On-device processing</h2><p>The library keeps working copies of files and photos you select, scans, page edits, annotations, recognized text, folders, tags and preferences on the device. OCR uses Apple frameworks on that device. Core editing and search work offline. ScanAce has no automatic cloud sync.</p></section>
+<section id="business"><h2>Accounts and purchases</h2><p>Apple handles the paid download. The app has no account, subscription, in-app purchase, ad, analytics service, independent crash reporter or third-party SDK. We do not collect or sell personal data through the app.</p></section>
+<section id="permissions"><h2>Permissions and app lock</h2><p>Camera access is for capture or scanning a pairing code on supported devices. The system picker supplies selected photos and files. App lock asks the system to authenticate you. ScanAce does not receive biometric data. App lock does not separately encrypt the library. Change access in system settings.</p></section>
+<section id="nearby"><h2>Nearby PDF transfer</h2><p>With local network access, the receiving device advertises a temporary service. The sending device uses a one-time code to connect over TLS. The receiver sees the size before accepting a PDF copy. Keep the code private. Neither the file nor the code passes through a developer server. Apple TV displays the PDF in memory and clears it when you exit review or the app enters the background.</p></section>
+<section id="tvphotos"><h2>Photos on Apple TV</h2><p>Only after you choose to show recent photos and grant access does ScanAce request up to 24 recent thumbnails. Everyone in the room can see them. Choose up to 8 photos in order. By default, only images available on this TV load. With separate approval for this session, Photos can load visible thumbnails and selected pictures from iCloud as needed. ScanAce keeps review pages in memory, clears them on exit or when backgrounded, leaves your library unchanged and sends no pictures to the developer.</p></section>
+<section id="watch"><h2>Apple Watch</h2><p>A paired watch exchanges remote commands, a document or session identifier, page numbers and OCR progress with iPhone. It does not receive page images, document names or recognized text. The scan checklist and watch preferences stay on the watch.</p></section>
+<section id="export"><h2>Privacy at export</h2><p>When exporting a PDF or JPEG, the redaction tool replaces the selected pixels in the copy. A redacted PDF page loses its entire text layer. Check the edges on every page and protect the unchanged original. If you set a PDF opening password, the app does not save it.</p></section>
+<section id="watermark"><h2>Purpose watermark</h2><p>Purpose watermarks appear in exported PDFs and JPEGs. Check the wording and leave out unnecessary personal details. Watermarking does not replace redaction.</p></section>
+<section id="editable"><h2>Editable copies</h2><p>A manually saved .scanace file is unencrypted. It includes original files, corrected OCR text, annotations, the title, tags and favorite status. Originals may reveal cropped areas or pages of a source PDF that are no longer visible. Using Files, iCloud Drive or AirDrop sends a copy to the location, service or device you choose.</p></section>
+<section id="signing"><h2>Forms and signatures</h2><p>Entries and handwritten signatures are stored with the document on this device and can appear in exported copies. Handwritten signatures do not include digital certificates. Check the recipient and contents, especially when sharing identification or signatures.</p></section>
+<section id="output"><h2>Sharing, scanners and printers</h2><p>Copying, exporting, printing and sharing send the content you select to the system clipboard, destination or service. Network scanners on Mac and network printers can communicate over your local network. A chosen provider or recipient handles the resulting copy under its own terms.</p></section>
+<section id="retention"><h2>Retention and deletion</h2><p>An item in Trash stays in the library until you permanently delete it. Other documents may still use the same original. Temporary copies can be created during capture, import and export. Editing or masking an export leaves the source in the library. Delete other copies, watch tasks, backups and exported files separately. System backups may include app data.</p></section>
+<section id="contact"><h2>Support and privacy requests</h2><p>If you email us, we receive your address and the information you send. We use it to answer the request and keep it as needed to handle the issue or meet legal obligations. Contact us at the address on this page to ask about or request deletion of that correspondence. Please omit confidential documents and passwords.</p></section>
+<section id="website"><h2>This website</h2><p>Your language choice is stored in this browser. You can clear it with the site data. GitHub Pages, the website host, logs visitor IP addresses for security. This is separate from document processing in the app.</p></section></div>
+    </article>
+    <aside><h2 id="toc">On this page</h2><nav aria-labelledby="toc" id="anchors"><a href="#local">On-device processing</a>
+<a href="#business">Accounts and purchases</a>
+<a href="#permissions">Permissions and app lock</a>
+<a href="#nearby">Nearby PDF transfer</a>
+<a href="#tvphotos">Photos on Apple TV</a>
+<a href="#watch">Apple Watch</a>
+<a href="#export">Privacy at export</a>
+<a href="#watermark">Purpose watermark</a>
+<a href="#editable">Editable copies</a>
+<a href="#signing">Forms and signatures</a>
+<a href="#output">Sharing, scanners and printers</a>
+<a href="#retention">Retention and deletion</a>
+<a href="#contact">Support and privacy requests</a>
+<a href="#website">This website</a></nav></aside>
+  </main>
+  <footer><div class="wrap"><span>© 2026 kibernet</span><a class="top" href="#top">Back to top</a></div></footer>
+  <script type="application/json" id="page-data">
+{
+  "defaultLanguage": "en",
+  "languages": [
+    {
+      "code": "zh-Hans",
+      "label": "简体中文"
+    },
+    {
+      "code": "zh-Hant",
+      "label": "繁體中文"
+    },
+    {
+      "code": "en",
+      "label": "English"
+    },
+    {
+      "code": "ja",
+      "label": "日本語"
+    },
+    {
+      "code": "ko",
+      "label": "한국어"
+    },
+    {
+      "code": "es",
+      "label": "Español"
+    },
+    {
+      "code": "fr",
+      "label": "Français"
+    },
+    {
+      "code": "de",
+      "label": "Deutsch"
+    }
+  ],
+  "ui": {
+    "zh-Hans": {
+      "brand": "扫描匠",
+      "Privacy": "隐私",
+      "Support": "支持",
+      "AgeRating": "年龄分级",
+      "language": "语言",
+      "contents": "本页目录",
+      "contact": "联系开发者",
+      "date": "更新于 2026 年 12 月 28 日",
+      "top": "返回顶部"
+    },
+    "zh-Hant": {
+      "brand": "掃描匠",
+      "Privacy": "隱私權",
+      "Support": "支援",
+      "AgeRating": "年齡分級",
+      "language": "語言",
+      "contents": "本頁目錄",
+      "contact": "聯絡開發者",
+      "date": "更新於 2026 年 12 月 28 日",
+      "top": "回到頂端"
+    },
+    "en": {
+      "brand": "ScanAce",
+      "Privacy": "Privacy",
+      "Support": "Support",
+      "AgeRating": "Age rating",
+      "language": "Language",
+      "contents": "On this page",
+      "contact": "Contact the developer",
+      "date": "Updated December 28, 2026",
+      "top": "Back to top"
+    },
+    "ja": {
+      "brand": "ScanAce",
+      "Privacy": "プライバシー",
+      "Support": "サポート",
+      "AgeRating": "年齢制限",
+      "language": "言語",
+      "contents": "目次",
+      "contact": "開発者に連絡",
+      "date": "2026年12月28日更新",
+      "top": "ページ上部へ"
+    },
+    "ko": {
+      "brand": "ScanAce",
+      "Privacy": "개인정보",
+      "Support": "지원",
+      "AgeRating": "연령 등급",
+      "language": "언어",
+      "contents": "이 페이지의 목차",
+      "contact": "개발자에게 문의",
+      "date": "2026년 12월 28일 업데이트",
+      "top": "맨 위로"
+    },
+    "es": {
+      "brand": "ScanAce",
+      "Privacy": "Privacidad",
+      "Support": "Soporte",
+      "AgeRating": "Clasificación por edad",
+      "language": "Idioma",
+      "contents": "En esta página",
+      "contact": "Contactar con el desarrollador",
+      "date": "Actualización del 28 de diciembre de 2026",
+      "top": "Volver arriba"
+    },
+    "fr": {
+      "brand": "ScanAce",
+      "Privacy": "Confidentialité",
+      "Support": "Assistance",
+      "AgeRating": "Classement par âge",
+      "language": "Langue",
+      "contents": "Sur cette page",
+      "contact": "Contacter le développeur",
+      "date": "Mise à jour du 28 décembre 2026",
+      "top": "Retour en haut"
+    },
+    "de": {
+      "brand": "ScanAce",
+      "Privacy": "Datenschutz",
+      "Support": "Support",
+      "AgeRating": "Altersfreigabe",
+      "language": "Sprache",
+      "contents": "Auf dieser Seite",
+      "contact": "Entwickler kontaktieren",
+      "date": "Aktualisiert am 28. Dezember 2026",
+      "top": "Nach oben"
+    }
+  },
+  "content": {
+    "zh-Hans": {
+      "title": "隐私政策",
+      "description": "了解扫描匠如何处理扫描件、识别文字、附近传输、系统权限和支持邮件。",
+      "summary": "扫描匠由 kibernet 提供，用于扫描、整理和审阅文档。文档在你的设备上处理。应用不会向我们上传扫描件或识别文字，我们也不会跟踪你。",
+      "sections": [
+        {
+          "id": "local",
+          "heading": "设备端处理",
+          "body": "资料库在本机保存所选文件和照片的工作副本、扫描页、页面修改、批注、识别文字、文件夹、标签及偏好设置。OCR 使用本机的 Apple 系统框架。核心编辑和检索可以离线完成，资料库不会自动同步到云端。"
+        },
+        {
+          "id": "business",
+          "heading": "账号与购买",
+          "body": "付费下载由 Apple 处理。应用无需注册，未提供订阅、App 内购买、广告或数据分析服务，也未接入独立的崩溃上报服务或第三方 SDK。我们不会通过应用收集或出售个人数据。"
+        },
+        {
+          "id": "permissions",
+          "heading": "权限与应用锁",
+          "body": "在支持的设备上，相机用于拍摄文档或扫描配对码。系统选择器只提供你选取的照片和文件。应用锁调用系统身份验证，扫描匠不会获得生物识别数据。应用锁不对资料库另行加密。你可以在系统设置中调整权限。"
+        },
+        {
+          "id": "nearby",
+          "heading": "附近传输 PDF",
+          "body": "允许本地网络访问后，接收设备会在等待接收时广播临时服务。发送设备使用一次性配对码建立 TLS 连接。接收方看到文件大小并确认后，才会接收 PDF 副本。请勿公开配对码。文件和配对码均不经过开发者服务器。Apple TV 在内存中显示 PDF，退出审阅或应用进入后台时清除。"
+        },
+        {
+          "id": "tvphotos",
+          "heading": "Apple TV 照片权限",
+          "body": "仅在你选择显示近期照片并授权后，扫描匠才会读取最多 24 张近期照片的缩略图。所有在场的人都能看到这些预览。可按顺序选取最多 8 张。默认只使用本机可用的图像。仅在单独确认后，系统才会按需从 iCloud 载入当前屏幕的缩略图和所选照片。本次审阅页面只保存在内存中，退出或进入后台后清除。扫描匠不修改相册，也不将这些照片发给开发者。"
+        },
+        {
+          "id": "watch",
+          "heading": "Apple Watch",
+          "body": "已配对的手表与 iPhone 交换遥控指令、文档或会话标识、页码和 OCR 进度。手表不会接收页面图片、文档名或识别正文。待扫清单和手表偏好设置保存在手表本机。"
+        },
+        {
+          "id": "export",
+          "heading": "导出隐私保护",
+          "body": "导出 PDF 或 JPEG 时，专用遮盖工具会替换副本中选定区域的像素。含遮盖的 PDF 页面会移除整页文字层。请检查每页边缘并保护未变更的原件。若设置 PDF 打开密码，应用不会保存密码。"
+        },
+        {
+          "id": "watermark",
+          "heading": "用途水印",
+          "body": "用途水印会出现在导出的 PDF 或 JPEG 中。请检查水印文字，避免写入无关的个人信息。水印不能替代永久遮盖。"
+        },
+        {
+          "id": "editable",
+          "heading": "可编辑副本",
+          "body": "手动保存的 .scanace 文件未加密。它保留原始文件、OCR 校对、批注、文档名、标签及收藏状态，可能包含已裁去的区域或当前看不到的源 PDF 页面。选择「文件」、iCloud 云盘或隔空投送时，你指定的位置、服务或设备会得到该副本。"
+        },
+        {
+          "id": "signing",
+          "heading": "表格与签名",
+          "body": "填写内容和手写签名随文档在本机保存，导出后可能出现在副本中。手写签名不含数字证书。请检查收件人和文件内容，尤其是身份证件和签名。"
+        },
+        {
+          "id": "output",
+          "heading": "分享、扫描仪和打印机",
+          "body": "复制、导出、打印和分享会将选定内容交给系统剪贴板、指定位置或服务。Mac 的网络扫描仪和联网打印机可能通过局域网通信。你选择的服务或接收方按各自规则处理副本。"
+        },
+        {
+          "id": "retention",
+          "heading": "保留与删除",
+          "body": "移入回收站的文档会保留至你永久删除。其他文档可能仍在使用同一份原件。拍摄、导入和导出过程中可能生成临时副本。编辑或遮盖导出副本会保留资料库里的原件。其他副本、手表清单、备份及导出文件需单独删除。系统备份可能包含应用数据。"
+        },
+        {
+          "id": "contact",
+          "heading": "支持邮件与隐私请求",
+          "body": "你主动发邮件时，我们会收到你的邮箱地址和你提供的信息，用于答复问题，并在解决问题或履行法定义务所需的期间内保留。可通过本页邮箱查询或申请删除相关通信记录。请勿发送机密文件和密码。"
+        },
+        {
+          "id": "website",
+          "heading": "本网站",
+          "body": "语言偏好保存在当前浏览器中，可通过清除网站数据移除。网站由 GitHub Pages 托管，托管方出于安全目的记录访客 IP 地址。网页访问与应用内文档处理互相独立。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "隱私權政策",
+      "description": "瞭解掃描匠如何處理掃描文件、辨識文字、鄰近傳輸、系統權限及支援郵件。",
+      "summary": "掃描匠由 kibernet 提供，可掃描、整理與檢閱文件。文件在你的裝置上處理。App 不會向我們上傳掃描文件或辨識文字，我們也不會追蹤你。",
+      "sections": [
+        {
+          "id": "local",
+          "heading": "裝置端處理",
+          "body": "資料庫在本機儲存所選檔案與照片的工作拷貝、掃描頁面、頁面編輯、註記、辨識文字、檔案夾、標籤及偏好設定。OCR 使用裝置上的 Apple 系統框架。主要編輯和搜尋功能可離線使用，資料庫不會自動同步到雲端。"
+        },
+        {
+          "id": "business",
+          "heading": "帳號與購買",
+          "body": "付費下載由 Apple 處理。App 無需註冊，沒有訂閱、App 內購買、廣告、數據分析服務、獨立當機回報服務或第三方 SDK。我們不會透過 App 蒐集或出售個人資料。"
+        },
+        {
+          "id": "permissions",
+          "heading": "權限與 App 鎖",
+          "body": "在支援的裝置上，相機用於拍攝文件或掃描配對碼。系統選取器只提供你選取的照片及檔案。App 鎖使用系統身分驗證，掃描匠無法取得生物辨識資料。App 鎖不會另外加密資料庫。你可在系統設定中調整權限。"
+        },
+        {
+          "id": "nearby",
+          "heading": "鄰近 PDF 傳輸",
+          "body": "允許取用區域網路後，接收裝置會在等待接收時廣播暫時的服務。傳送裝置以單次配對碼建立 TLS 連線。接收方看到檔案大小並確認後，才會收到 PDF 拷貝。請勿公開配對碼。檔案與配對碼均不經過開發者伺服器。Apple TV 僅在記憶體中顯示 PDF，結束檢閱或 App 進入背景時就會清除。"
+        },
+        {
+          "id": "tvphotos",
+          "heading": "Apple TV 照片權限",
+          "body": "只有在你選擇顯示近期照片並授權後，掃描匠才會讀取最多 24 張近期照片的縮圖。在場的人都能看到這些預覽。可依序選取最多 8 張。預設只使用本機可用的影像。另行確認後，系統才會視需要從 iCloud 載入目前畫面的縮圖和所選照片。檢閱頁面只保存在記憶體中，結束或進入背景後清除。掃描匠不更動相簿，也不將這些照片傳給開發者。"
+        },
+        {
+          "id": "watch",
+          "heading": "Apple Watch",
+          "body": "已配對的手錶與 iPhone 交換遙控指令、文件或工作階段識別碼、頁碼與 OCR 進度。手錶不會收到頁面影像、文件名稱或辨識內文。待掃清單及手錶偏好設定儲存在手錶上。"
+        },
+        {
+          "id": "export",
+          "heading": "輸出時保護隱私",
+          "body": "輸出 PDF 或 JPEG 時，專用遮蓋工具會替換拷貝中所選範圍的像素。有遮蓋的 PDF 頁面會移除整頁文字層。請逐頁檢查邊緣並保護未變更的原件。若設定 PDF 開啟密碼，App 不會儲存密碼。"
+        },
+        {
+          "id": "watermark",
+          "heading": "用途浮水印",
+          "body": "用途浮水印會顯示在輸出的 PDF 或 JPEG 中。請檢查浮水印文字，避免寫入無關的個人資料。浮水印不能取代永久遮蔽。"
+        },
+        {
+          "id": "editable",
+          "heading": "可編輯副本",
+          "body": "手動儲存的 .scanace 檔案未加密。它會保留原始檔案、OCR 校對、註記、文件名稱、標籤及喜好項目狀態，可能包含已裁去的區域或目前看不到的來源 PDF 頁面。選擇「檔案」、iCloud 雲碟或 AirDrop 時，你指定的位置、服務或裝置會收到該拷貝。"
+        },
+        {
+          "id": "signing",
+          "heading": "表格與簽名",
+          "body": "填寫內容和手寫簽名隨文件儲存在本機，輸出後可能出現在拷貝中。手寫簽名不含數位憑證。請檢查收件人和檔案內容，尤其是身分證件和簽名。"
+        },
+        {
+          "id": "output",
+          "heading": "分享、掃描器及印表機",
+          "body": "複製、輸出、列印及分享會將所選內容交給系統剪貼板、指定位置或服務。Mac 的網路掃描器及網路印表機可能透過區域網路通訊。你選擇的服務或接收方依其規範處理拷貝。"
+        },
+        {
+          "id": "retention",
+          "heading": "保留與刪除",
+          "body": "移至垃圾桶的文件會保留到你永久刪除為止。其他文件可能仍在使用同一份原件。拍攝、輸入和輸出過程中可能產生暫存拷貝。編輯或遮蓋輸出拷貝時會保留資料庫裡的原件。其他拷貝、手錶清單、備份和輸出檔案需另外刪除。系統備份可能包含 App 資料。"
+        },
+        {
+          "id": "contact",
+          "heading": "支援郵件及隱私權要求",
+          "body": "你主動寄信時，我們會收到你的電子郵件地址及你提供的資訊，用於回覆問題，並在解決問題或履行法定義務所需的期間內保留。可透過本頁信箱查詢或要求刪除相關通信紀錄。請勿寄送機密文件及密碼。"
+        },
+        {
+          "id": "website",
+          "heading": "本網站",
+          "body": "語言偏好會儲存在目前的瀏覽器中，清除網站資料即可移除。提供網站代管服務的 GitHub Pages 會基於安全目的記錄訪客 IP 位址。瀏覽網站與 App 內的文件處理相互獨立。"
+        }
+      ]
+    },
+    "en": {
+      "title": "Privacy policy",
+      "description": "How ScanAce handles scans, OCR text, nearby transfers, permissions and support requests.",
+      "summary": "ScanAce is a document scanner and PDF workspace by kibernet. The app processes documents on your devices. It does not upload scans or recognized text to us, and we do not track you.",
+      "sections": [
+        {
+          "id": "local",
+          "heading": "On-device processing",
+          "body": "The library keeps working copies of files and photos you select, scans, page edits, annotations, recognized text, folders, tags and preferences on the device. OCR uses Apple frameworks on that device. Core editing and search work offline. ScanAce has no automatic cloud sync."
+        },
+        {
+          "id": "business",
+          "heading": "Accounts and purchases",
+          "body": "Apple handles the paid download. The app has no account, subscription, in-app purchase, ad, analytics service, independent crash reporter or third-party SDK. We do not collect or sell personal data through the app."
+        },
+        {
+          "id": "permissions",
+          "heading": "Permissions and app lock",
+          "body": "Camera access is for capture or scanning a pairing code on supported devices. The system picker supplies selected photos and files. App lock asks the system to authenticate you. ScanAce does not receive biometric data. App lock does not separately encrypt the library. Change access in system settings."
+        },
+        {
+          "id": "nearby",
+          "heading": "Nearby PDF transfer",
+          "body": "With local network access, the receiving device advertises a temporary service. The sending device uses a one-time code to connect over TLS. The receiver sees the size before accepting a PDF copy. Keep the code private. Neither the file nor the code passes through a developer server. Apple TV displays the PDF in memory and clears it when you exit review or the app enters the background."
+        },
+        {
+          "id": "tvphotos",
+          "heading": "Photos on Apple TV",
+          "body": "Only after you choose to show recent photos and grant access does ScanAce request up to 24 recent thumbnails. Everyone in the room can see them. Choose up to 8 photos in order. By default, only images available on this TV load. With separate approval for this session, Photos can load visible thumbnails and selected pictures from iCloud as needed. ScanAce keeps review pages in memory, clears them on exit or when backgrounded, leaves your library unchanged and sends no pictures to the developer."
+        },
+        {
+          "id": "watch",
+          "heading": "Apple Watch",
+          "body": "A paired watch exchanges remote commands, a document or session identifier, page numbers and OCR progress with iPhone. It does not receive page images, document names or recognized text. The scan checklist and watch preferences stay on the watch."
+        },
+        {
+          "id": "export",
+          "heading": "Privacy at export",
+          "body": "When exporting a PDF or JPEG, the redaction tool replaces the selected pixels in the copy. A redacted PDF page loses its entire text layer. Check the edges on every page and protect the unchanged original. If you set a PDF opening password, the app does not save it."
+        },
+        {
+          "id": "watermark",
+          "heading": "Purpose watermark",
+          "body": "Purpose watermarks appear in exported PDFs and JPEGs. Check the wording and leave out unnecessary personal details. Watermarking does not replace redaction."
+        },
+        {
+          "id": "editable",
+          "heading": "Editable copies",
+          "body": "A manually saved .scanace file is unencrypted. It includes original files, corrected OCR text, annotations, the title, tags and favorite status. Originals may reveal cropped areas or pages of a source PDF that are no longer visible. Using Files, iCloud Drive or AirDrop sends a copy to the location, service or device you choose."
+        },
+        {
+          "id": "signing",
+          "heading": "Forms and signatures",
+          "body": "Entries and handwritten signatures are stored with the document on this device and can appear in exported copies. Handwritten signatures do not include digital certificates. Check the recipient and contents, especially when sharing identification or signatures."
+        },
+        {
+          "id": "output",
+          "heading": "Sharing, scanners and printers",
+          "body": "Copying, exporting, printing and sharing send the content you select to the system clipboard, destination or service. Network scanners on Mac and network printers can communicate over your local network. A chosen provider or recipient handles the resulting copy under its own terms."
+        },
+        {
+          "id": "retention",
+          "heading": "Retention and deletion",
+          "body": "An item in Trash stays in the library until you permanently delete it. Other documents may still use the same original. Temporary copies can be created during capture, import and export. Editing or masking an export leaves the source in the library. Delete other copies, watch tasks, backups and exported files separately. System backups may include app data."
+        },
+        {
+          "id": "contact",
+          "heading": "Support and privacy requests",
+          "body": "If you email us, we receive your address and the information you send. We use it to answer the request and keep it as needed to handle the issue or meet legal obligations. Contact us at the address on this page to ask about or request deletion of that correspondence. Please omit confidential documents and passwords."
+        },
+        {
+          "id": "website",
+          "heading": "This website",
+          "body": "Your language choice is stored in this browser. You can clear it with the site data. GitHub Pages, the website host, logs visitor IP addresses for security. This is separate from document processing in the app."
+        }
+      ]
+    },
+    "ja": {
+      "title": "プライバシーポリシー",
+      "description": "スキャン画像、認識したテキスト、近くのデバイスへの転送、アクセス権、サポートへのお問い合わせの取り扱いをご説明します。",
+      "summary": "ScanAce は kibernet が提供する書類スキャナ兼 PDF 編集アプリです。書類はお使いのデバイス上で処理します。スキャン画像や認識したテキストが当方に送られることはなく、利用者のトラッキングも行いません。",
+      "sections": [
+        {
+          "id": "local",
+          "heading": "デバイス上の処理",
+          "body": "選択したファイルや写真の作業用コピー、スキャンしたページ、編集内容、注釈、認識したテキスト、フォルダ、タグ、設定を端末内のライブラリに保存します。OCR は端末の Apple 製フレームワークを使います。基本的な編集と検索はオフラインで利用でき、クラウドには自動同期しません。"
+        },
+        {
+          "id": "business",
+          "heading": "アカウントと購入",
+          "body": "有料ダウンロードの決済は Apple が行います。アカウント登録、サブスクリプション、アプリ内課金、広告、分析サービス、独自のクラッシュ報告、他社製 SDK はありません。当方はアプリを通じて個人データを収集、販売しません。"
+        },
+        {
+          "id": "permissions",
+          "heading": "アクセス権とアプリロック",
+          "body": "対応機種では、書類の撮影やペアリングコードの読み取りにカメラを使います。写真やファイルはシステムの選択画面で指定したものを受け取ります。アプリロックはシステム認証を利用し、生体情報を取得しません。ライブラリを別途暗号化する機能はありません。権限はシステム設定で変更できます。"
+        },
+        {
+          "id": "nearby",
+          "heading": "近くのデバイスへの PDF 転送",
+          "body": "ローカルネットワークへのアクセスを許可すると、受信側は待機中だけサービスを公開します。送信側はワンタイムコードを用いて TLS で接続します。受信側がサイズを確認して承認すると PDF のコピーが届きます。コードは他人に見せないでください。ファイルもコードも開発者のサーバを経由しません。Apple TV はメモリ上で PDF を表示し、閲覧終了時やアプリがバックグラウンドに移ったときに消去します。"
+        },
+        {
+          "id": "tvphotos",
+          "heading": "Apple TV の写真へのアクセス",
+          "body": "最近の写真の表示を選び、アクセスを許可すると、ScanAce は最近の写真を最大24枚、サムネイルで表示します。同じ部屋の人にも見えます。閲覧する写真は順番に最大8枚選べます。通常はテレビにある画像だけを読み込みます。今回の閲覧で別途許可した場合のみ、表示中のサムネイルと選択した写真を必要に応じて iCloud から読み込みます。ページはメモリ上に保持し、閲覧終了時やバックグラウンド移行時に消去します。ライブラリの変更や開発者への写真の送信は行いません。"
+        },
+        {
+          "id": "watch",
+          "heading": "Apple Watch",
+          "body": "ペアリング済みの Apple Watch と iPhone は、リモコン操作、書類またはセッションの識別子、ページ番号、OCR の進捗をやり取りします。ページ画像、書類名、認識した本文は転送しません。スキャン予定リストと設定は腕時計内に保存します。"
+        },
+        {
+          "id": "export",
+          "heading": "書き出し時の保護",
+          "body": "PDF や JPEG の書き出しで墨消しを使うと、コピーの指定範囲の画素を置き換えます。墨消しした PDF ページではテキスト層全体が削除されます。各ページの端を確認し、変更されない原本を保護してください。PDF を開くパスワードはアプリに保存しません。"
+        },
+        {
+          "id": "watermark",
+          "heading": "用途の透かし",
+          "body": "用途の透かしは PDF や JPEG に表示されます。不要な個人情報を記入しないよう文面を確認してください。情報を隠すには墨消しを使ってください。"
+        },
+        {
+          "id": "editable",
+          "heading": "編集可能なコピー",
+          "body": "手動で保存する .scanace ファイルは暗号化されません。元ファイル、校正済みのテキスト、注釈、書類名、タグ、お気に入りの設定が含まれます。原本には切り取った範囲や現在は表示されない PDF のページが残ることがあります。ファイル、iCloud Drive、AirDrop を使うと、指定した場所やサービス、端末にコピーが渡ります。"
+        },
+        {
+          "id": "signing",
+          "heading": "記入内容と署名",
+          "body": "記入内容や手書きの署名は端末上の書類に保存され、書き出したコピーに含まれることがあります。手書きの署名に電子証明書は付きません。身分証や署名を共有する場合は、送り先と内容を十分に確認してください。"
+        },
+        {
+          "id": "output",
+          "heading": "共有、スキャナ、プリンタ",
+          "body": "コピー、書き出し、印刷、共有を行うと、指定した内容がクリップボードや選択した保存先、サービスに渡ります。Mac のネットワークスキャナやプリンタはローカルネットワークで通信する場合があります。外部サービスや受信者にはその取り扱い方針が適用されます。"
+        },
+        {
+          "id": "retention",
+          "heading": "保存と削除",
+          "body": "ゴミ箱内の書類は完全に削除するまで残ります。別の書類が同じ原本を参照している場合があります。撮影、読み込み、書き出しの際に一時コピーを作ることがあります。書き出したコピーを編集、墨消ししても原本は残ります。別のコピー、腕時計のリスト、バックアップ、書き出したファイルは個別に削除してください。システムのバックアップにアプリデータが含まれる場合があります。"
+        },
+        {
+          "id": "contact",
+          "heading": "サポートと個人情報のご相談",
+          "body": "メールでお問い合わせいただくと、当方はメールアドレスとご提供の情報を受け取ります。回答のために利用し、問題の解決や法令上の義務に必要な期間保管します。やり取りに関する照会や削除依頼には、このページの連絡先をご利用ください。機密書類やパスワードは送信しないでください。"
+        },
+        {
+          "id": "website",
+          "heading": "このウェブサイト",
+          "body": "選択した言語はブラウザに保存され、サイトデータを消去すると削除できます。ホスティング元の GitHub Pages は安全確保のため訪問者の IP アドレスを記録します。アプリ内での書類処理とは別の仕組みです。"
+        }
+      ]
+    },
+    "ko": {
+      "title": "개인정보 처리방침",
+      "description": "ScanAce가 스캔 문서, 인식된 텍스트, 근거리 전송, 권한 및 지원 요청을 처리하는 방법입니다.",
+      "summary": "ScanAce는 kibernet이 제공하는 문서 스캐너 겸 PDF 작업 도구입니다. 문서는 사용자의 기기에서 처리합니다. 스캔 이미지나 인식한 텍스트를 개발자에게 업로드하지 않으며 사용자를 추적하지 않습니다.",
+      "sections": [
+        {
+          "id": "local",
+          "heading": "기기 내 처리",
+          "body": "보관함은 사용자가 선택한 파일과 사진의 작업용 사본, 스캔 페이지, 편집 내용, 주석, 인식한 텍스트, 폴더, 태그 및 설정을 기기에 저장합니다. OCR은 기기의 Apple 프레임워크를 사용합니다. 기본 편집과 검색은 오프라인으로 가능하며 자동 클라우드 동기화는 없습니다."
+        },
+        {
+          "id": "business",
+          "heading": "계정 및 구매",
+          "body": "유료 다운로드 결제는 Apple이 처리합니다. 계정, 구독, 앱 내 구입, 광고, 분석 서비스, 별도 오류 보고 서비스 또는 타사 SDK를 사용하지 않습니다. 앱을 통해 개인정보를 수집하거나 판매하지 않습니다."
+        },
+        {
+          "id": "permissions",
+          "heading": "권한 및 앱 잠금",
+          "body": "지원 기기에서는 문서 촬영이나 페어링 코드 스캔에 카메라를 사용합니다. 시스템 선택기에서 고른 사진과 파일만 전달됩니다. 앱 잠금은 시스템 인증을 사용하므로 생체 정보를 받지 않습니다. 보관함을 별도로 암호화하는 기능은 아닙니다. 권한은 시스템 설정에서 변경할 수 있습니다."
+        },
+        {
+          "id": "nearby",
+          "heading": "근거리 PDF 전송",
+          "body": "로컬 네트워크 접근을 허용하면 수신 기기는 대기 중에 임시 서비스를 알립니다. 송신 기기는 일회용 코드로 TLS 연결을 설정합니다. 수신자가 크기를 확인하고 승인한 뒤에만 PDF 사본을 받습니다. 코드를 공개하지 마세요. 파일과 코드 모두 개발자 서버를 통하지 않습니다. Apple TV는 PDF를 메모리에 표시하고 검토를 닫거나 앱이 백그라운드로 전환되면 지웁니다."
+        },
+        {
+          "id": "tvphotos",
+          "heading": "Apple TV 사진 접근",
+          "body": "최근 사진 표시를 선택하고 접근을 허용한 후에만 ScanAce가 최근 사진 최대 24장의 축소판을 표시합니다. 주변 사람도 화면을 볼 수 있습니다. 검토할 사진은 순서대로 최대 8장 선택할 수 있습니다. 기본적으로 TV에 있는 이미지만 사용합니다. 이번 검토에서 별도로 허용하면 시스템이 보이는 축소판과 선택한 사진을 필요에 따라 iCloud에서 불러옵니다. 검토 페이지는 메모리에만 보관하다가 검토를 끝내거나 백그라운드로 전환하면 지웁니다. 보관함을 변경하거나 개발자에게 사진을 보내지 않습니다."
+        },
+        {
+          "id": "watch",
+          "heading": "Apple Watch",
+          "body": "페어링된 시계와 iPhone은 원격 명령, 문서 또는 세션 식별자, 페이지 번호 및 OCR 진행 상황을 주고받습니다. 시계에는 페이지 이미지나 문서 이름, 인식한 본문을 보내지 않습니다. 스캔 목록과 시계 설정은 시계에 저장합니다."
+        },
+        {
+          "id": "export",
+          "heading": "내보내기 시 개인정보 보호",
+          "body": "PDF 또는 JPEG를 내보낼 때 전용 가리기 도구는 사본에서 선택 영역의 픽셀을 교체합니다. 가린 PDF 페이지는 텍스트 레이어 전체가 제거됩니다. 모든 페이지의 경계를 확인하고 변경되지 않은 원본을 보호하세요. PDF 열기 암호는 앱에 저장되지 않습니다."
+        },
+        {
+          "id": "watermark",
+          "heading": "용도 워터마크",
+          "body": "용도 워터마크는 내보낸 PDF와 JPEG에 표시됩니다. 불필요한 개인정보를 입력하지 마세요. 민감한 정보는 별도로 가려야 합니다."
+        },
+        {
+          "id": "editable",
+          "heading": "편집 가능한 복사본",
+          "body": "직접 저장한 .scanace 파일은 암호화되지 않습니다. 원본 파일, 교정한 OCR 텍스트, 주석, 제목, 태그 및 즐겨찾기 상태가 포함되며 잘라 낸 영역이나 현재 보이지 않는 원본 PDF 페이지가 남을 수 있습니다. 파일 앱, iCloud Drive 또는 AirDrop을 선택하면 지정한 위치, 서비스 또는 기기로 사본이 전달됩니다."
+        },
+        {
+          "id": "signing",
+          "heading": "양식 및 서명",
+          "body": "입력 내용과 손글씨 서명은 이 기기의 문서에 저장되며 내보낸 사본에 포함될 수 있습니다. 손글씨 서명에는 디지털 인증서가 없습니다. 특히 신분증이나 서명을 공유할 때는 수신자와 파일 내용을 확인하세요."
+        },
+        {
+          "id": "output",
+          "heading": "공유, 스캐너 및 프린터",
+          "body": "복사, 내보내기, 인쇄, 공유를 하면 선택한 내용이 시스템 클립보드나 지정한 위치 또는 서비스에 전달됩니다. Mac의 네트워크 스캐너와 네트워크 프린터는 로컬 네트워크를 사용할 수 있습니다. 사본은 사용자가 선택한 서비스 또는 수신자의 방침에 따라 처리됩니다."
+        },
+        {
+          "id": "retention",
+          "heading": "보관 및 삭제",
+          "body": "휴지통의 문서는 영구 삭제할 때까지 남습니다. 다른 문서에서 같은 원본을 사용할 수 있습니다. 촬영, 가져오기, 내보내기 중에 임시 사본이 생길 수 있습니다. 내보낼 사본을 편집하거나 가려도 원본은 보관함에 남습니다. 다른 사본, 시계 목록, 백업 및 내보낸 파일은 따로 삭제하세요. 시스템 백업에 앱 데이터가 포함될 수 있습니다."
+        },
+        {
+          "id": "contact",
+          "heading": "지원 및 개인정보 요청",
+          "body": "이메일 문의 시 보내 주신 이메일 주소와 내용을 받습니다. 문의에 답변하는 데 사용하며 문제 해결 또는 법적 의무 이행에 필요한 기간 동안 보관합니다. 관련 문의나 삭제 요청은 이 페이지의 이메일 주소로 보내 주세요. 기밀 문서와 암호는 보내지 마세요."
+        },
+        {
+          "id": "website",
+          "heading": "이 웹사이트",
+          "body": "선택한 언어는 브라우저에 저장되며 사이트 데이터를 지우면 삭제할 수 있습니다. 웹사이트 호스트인 GitHub Pages는 보안을 위해 방문자의 IP 주소를 기록합니다. 앱 내 문서 처리와는 별개입니다."
+        }
+      ]
+    },
+    "es": {
+      "title": "Política de privacidad",
+      "description": "Cómo trata ScanAce los documentos, el texto reconocido, las transferencias, los permisos y las consultas de soporte.",
+      "summary": "ScanAce es una herramienta de kibernet para escanear documentos y editar PDF. Procesa los documentos en tus dispositivos. No nos envía los escaneos ni el texto reconocido y no te rastreamos.",
+      "sections": [
+        {
+          "id": "local",
+          "heading": "Datos en el dispositivo",
+          "body": "La biblioteca guarda copias de trabajo de los archivos y fotos que elijas, páginas escaneadas, cambios, anotaciones, texto reconocido, carpetas, etiquetas y preferencias. El OCR utiliza los sistemas de Apple del propio dispositivo. Puedes editar y buscar sin conexión. No hay sincronización automática con la nube."
+        },
+        {
+          "id": "business",
+          "heading": "Cuentas y compras",
+          "body": "Apple gestiona el pago de la descarga. La app no incluye cuentas, suscripciones, compras integradas, anuncios, servicios de análisis, informes de fallos independientes ni SDK de terceros. No recopilamos ni vendemos datos personales a través de la app."
+        },
+        {
+          "id": "permissions",
+          "heading": "Permisos y bloqueo",
+          "body": "La cámara permite capturar documentos o leer un código de enlace en dispositivos compatibles. El selector del sistema proporciona las fotos y archivos elegidos. El bloqueo usa la autenticación del sistema. ScanAce no recibe datos biométricos ni aplica un cifrado adicional a la biblioteca. Puedes cambiar los permisos en Ajustes."
+        },
+        {
+          "id": "nearby",
+          "heading": "Transferencia de PDF",
+          "body": "Con permiso para la red local, el receptor anuncia temporalmente un servicio mientras espera. El emisor utiliza un código de un solo uso para conectar mediante TLS. El receptor ve el tamaño y debe aceptar la copia del PDF. No compartas el código. Ni el archivo ni el código pasan por servidores del desarrollador. El Apple TV muestra el PDF en memoria y lo borra al salir de la vista o al pasar la app a segundo plano."
+        },
+        {
+          "id": "tvphotos",
+          "heading": "Fotos en el Apple TV",
+          "body": "Solo cuando eliges mostrar fotos recientes y autorizas el acceso, ScanAce solicita hasta 24 miniaturas que todos los presentes pueden ver. Elige hasta 8 fotos en orden. Por defecto se usan imágenes disponibles en el televisor. Con tu permiso adicional para esta sesión, Fotos puede cargar desde iCloud las miniaturas visibles y las fotos elegidas según sea necesario. Las páginas se mantienen en memoria y se borran al salir o pasar a segundo plano. ScanAce no modifica la fototeca ni envía fotos al desarrollador."
+        },
+        {
+          "id": "watch",
+          "heading": "Apple Watch",
+          "body": "El reloj enlazado intercambia con el iPhone órdenes, un identificador de documento o sesión, números de página y progreso del OCR. No recibe imágenes, nombres de documentos ni texto reconocido. La lista de tareas y los ajustes del reloj se guardan en el reloj."
+        },
+        {
+          "id": "export",
+          "heading": "Privacidad al exportar",
+          "body": "Al exportar un PDF o JPEG, la herramienta de ocultación sustituye los píxeles seleccionados en la copia. Cada página de PDF con datos ocultos pierde toda la capa de texto. Revisa los bordes y protege el original sin modificar. La app no guarda la contraseña opcional de apertura del PDF."
+        },
+        {
+          "id": "watermark",
+          "heading": "Marca de agua de uso",
+          "body": "La marca de agua aparece en los PDF y JPEG exportados. Evita incluir datos personales innecesarios. La marca de agua no sustituye a la censura de datos."
+        },
+        {
+          "id": "editable",
+          "heading": "Copias editables",
+          "body": "El archivo .scanace guardado manualmente no está cifrado. Incluye originales, texto corregido, anotaciones, título, etiquetas y estado de favorito. Los originales pueden revelar áreas recortadas o páginas del PDF de origen que ya no se ven. Al usar Archivos, iCloud Drive o AirDrop, una copia llega al destino, servicio o dispositivo que elijas."
+        },
+        {
+          "id": "signing",
+          "heading": "Formularios y firmas",
+          "body": "Los datos del formulario y las firmas manuscritas se guardan con el documento en el dispositivo y pueden aparecer en las copias exportadas. La firma manuscrita no incluye certificado digital. Comprueba el contenido y el destinatario, sobre todo si hay documentos de identidad o firmas."
+        },
+        {
+          "id": "output",
+          "heading": "Compartir, escanear e imprimir",
+          "body": "Copiar, exportar, imprimir o compartir envía el contenido elegido al portapapeles, destino o servicio indicado. Los escáneres de red del Mac y las impresoras pueden usar la red local. Los servicios o destinatarios elegidos tratan sus copias según sus propias condiciones."
+        },
+        {
+          "id": "retention",
+          "heading": "Conservación y borrado",
+          "body": "Los documentos de la papelera permanecen hasta que los elimines de forma permanente. Otros documentos pueden utilizar el mismo original. La captura, la importación y la exportación pueden crear copias temporales. Editar u ocultar datos en una copia exportada conserva el original. Borra por separado las demás copias, tareas del reloj, copias de seguridad y archivos exportados. Las copias del sistema pueden incluir datos de la app."
+        },
+        {
+          "id": "contact",
+          "heading": "Soporte y solicitudes de privacidad",
+          "body": "Si nos escribes, recibimos tu dirección y los datos que envíes. Los utilizamos para responderte y los conservamos el tiempo necesario para resolver la consulta o cumplir las obligaciones legales. Escribe a la dirección de esta página para consultar o solicitar el borrado de esos mensajes. No envíes contraseñas ni documentos confidenciales."
+        },
+        {
+          "id": "website",
+          "heading": "Este sitio web",
+          "body": "El navegador guarda el idioma elegido. Puedes eliminarlo borrando los datos del sitio. GitHub Pages, que aloja la web, registra las direcciones IP de los visitantes por seguridad. Es un proceso independiente del tratamiento de documentos en la app."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Politique de confidentialité",
+      "description": "Traitement des documents numérisés, du texte reconnu, des transferts, des autorisations et des demandes d’assistance dans ScanAce.",
+      "summary": "ScanAce est une application de numérisation et de gestion de PDF proposée par kibernet. Elle traite vos documents sur vos appareils. Elle ne nous transmet ni les images numérisées ni le texte reconnu et nous ne vous suivons pas.",
+      "sections": [
+        {
+          "id": "local",
+          "heading": "Traitement sur l’appareil",
+          "body": "La bibliothèque conserve localement des copies de travail des fichiers et photos choisis, les pages numérisées, les modifications, les annotations, le texte reconnu, les dossiers, les étiquettes et les préférences. L’OCR utilise les outils Apple sur l’appareil. La modification et la recherche fonctionnent hors ligne, sans synchronisation automatique dans le cloud."
+        },
+        {
+          "id": "business",
+          "heading": "Compte et achat",
+          "body": "Apple gère le paiement du téléchargement. L’app ne comporte ni compte, ni abonnement, ni achat intégré, ni publicité, ni service d’analyse, ni outil indépendant de rapport de plantage, ni SDK tiers. Nous ne collectons et ne vendons aucune donnée personnelle par le biais de l’app."
+        },
+        {
+          "id": "permissions",
+          "heading": "Autorisations et verrouillage",
+          "body": "Sur les appareils compatibles, l’appareil photo sert à numériser les documents ou à lire un code de jumelage. Le sélecteur du système fournit les photos et fichiers choisis. Le verrouillage utilise l’authentification du système sans recevoir de données biométriques. Il n’ajoute pas de chiffrement à la bibliothèque. Modifiez les autorisations dans les réglages du système."
+        },
+        {
+          "id": "nearby",
+          "heading": "Transfert à proximité",
+          "body": "Avec l’autorisation d’utiliser le réseau local, l’appareil en attente annonce un service temporaire. L’expéditeur se connecte par TLS à l’aide d’un code unique. Le destinataire voit la taille et doit accepter la copie du PDF. Gardez le code confidentiel. Le fichier et le code ne passent par aucun serveur du développeur. L’Apple TV affiche le PDF en mémoire et l’efface à la fermeture ou lorsque l’app passe en arrière-plan."
+        },
+        {
+          "id": "tvphotos",
+          "heading": "Photos sur Apple TV",
+          "body": "ScanAce demande jusqu’à 24 vignettes récentes uniquement après votre choix de les afficher et votre autorisation. Toutes les personnes présentes peuvent les voir. Choisissez jusqu’à 8 photos dans l’ordre des pages. Seules les images disponibles sur le téléviseur sont chargées par défaut. Avec votre accord distinct pour cette session, Photos peut charger depuis iCloud les vignettes visibles et les photos choisies selon les besoins. Les pages restent en mémoire et sont effacées à la fermeture ou au passage en arrière-plan. ScanAce ne modifie pas la photothèque et ne transmet aucune photo au développeur."
+        },
+        {
+          "id": "watch",
+          "heading": "Apple Watch",
+          "body": "La montre jumelée échange avec l’iPhone des commandes, un identifiant de document ou de session, les numéros de page et la progression de l’OCR. Elle ne reçoit ni image, ni nom de document, ni texte reconnu. La liste des documents à numériser et les réglages de la montre restent sur celle-ci."
+        },
+        {
+          "id": "export",
+          "heading": "Confidentialité à l’exportation",
+          "body": "Lors de l’exportation en PDF ou JPEG, le caviardage remplace les pixels sélectionnés dans la copie. Chaque page PDF caviardée perd toute sa couche de texte. Vérifiez les bords et protégez l’original qui reste intact. L’app n’enregistre pas le mot de passe facultatif d’ouverture du PDF."
+        },
+        {
+          "id": "watermark",
+          "heading": "Filigrane d’usage",
+          "body": "Le filigrane d’usage apparaît sur les PDF et JPEG exportés. Évitez les informations personnelles inutiles. Le filigrane ne remplace pas le caviardage."
+        },
+        {
+          "id": "editable",
+          "heading": "Copies modifiables",
+          "body": "Le fichier .scanace enregistré manuellement n’est pas chiffré. Il contient les originaux, le texte corrigé, les annotations, le titre, les tags et le statut de favori. Les originaux peuvent révéler des zones recadrées ou des pages du PDF source qui ne sont plus visibles. Avec Fichiers, iCloud Drive ou AirDrop, une copie est transmise à la destination choisie."
+        },
+        {
+          "id": "signing",
+          "heading": "Formulaires et signatures",
+          "body": "Les données saisies et les signatures manuscrites sont enregistrées avec le document sur cet appareil et peuvent figurer dans les copies exportées. La signature manuscrite ne comporte pas de certificat numérique. Vérifiez le contenu et le destinataire, en particulier pour les pièces d’identité et les signatures."
+        },
+        {
+          "id": "output",
+          "heading": "Partage, scanners et imprimantes",
+          "body": "Lorsque vous copiez, exportez, imprimez ou partagez du contenu, il est transmis au presse-papiers ou à la destination choisie. Les scanners réseau du Mac et les imprimantes peuvent utiliser votre réseau local. Les services ou destinataires choisis gèrent leurs copies selon leurs propres règles."
+        },
+        {
+          "id": "retention",
+          "heading": "Conservation et suppression",
+          "body": "Un document dans la corbeille y reste jusqu’à sa suppression définitive. D’autres documents peuvent utiliser le même original. La capture, l’importation et l’exportation peuvent créer des copies temporaires. Modifier ou masquer des données dans une copie exportée laisse l’original intact. Supprimez séparément les autres copies, tâches de la montre, sauvegardes et fichiers exportés. Les sauvegardes du système peuvent inclure des données de l’app."
+        },
+        {
+          "id": "contact",
+          "heading": "Assistance et vie privée",
+          "body": "Si vous nous écrivez, nous recevons votre adresse et les éléments transmis. Nous les utilisons pour vous répondre et les conservons le temps nécessaire à la résolution du problème ou au respect de nos obligations légales. Écrivez à l’adresse indiquée ici pour toute question ou demande de suppression de ces échanges. N’envoyez ni mot de passe ni document confidentiel."
+        },
+        {
+          "id": "website",
+          "heading": "Ce site web",
+          "body": "Votre choix de langue est enregistré dans le navigateur. Vous pouvez l’effacer en supprimant les données du site. L’hébergeur GitHub Pages journalise les adresses IP des visiteurs à des fins de sécurité. Cette opération est indépendante du traitement des documents dans l’app."
+        }
+      ]
+    },
+    "de": {
+      "title": "Datenschutzerklärung",
+      "description": "Wie ScanAce Scans, erkannten Text, Übertragungen, Zugriffsrechte und Supportanfragen verarbeitet.",
+      "summary": "ScanAce ist eine App von kibernet zum Scannen von Dokumenten und Bearbeiten von PDFs. Die Verarbeitung erfolgt auf deinen Geräten. Die App sendet uns weder Scans noch erkannten Text. Wir verfolgen deine Aktivitäten nicht.",
+      "sections": [
+        {
+          "id": "local",
+          "heading": "Verarbeitung auf dem Gerät",
+          "body": "Die Mediathek speichert Arbeitskopien ausgewählter Dateien und Fotos, gescannte Seiten, Änderungen, Anmerkungen, erkannten Text, Ordner, Schlagwörter und Einstellungen lokal. Die Texterkennung nutzt Apple-Technologien auf dem Gerät. Bearbeiten und Suchen funktionieren offline. Es gibt keine automatische Cloud-Synchronisierung."
+        },
+        {
+          "id": "business",
+          "heading": "Konto und Kauf",
+          "body": "Apple wickelt den kostenpflichtigen Download ab. Die App enthält keine Konten, Abos, In-App-Käufe, Werbung, Analysedienste, eigenständige Absturzberichte oder SDKs von Drittanbietern. Wir erheben oder verkaufen über die App keine personenbezogenen Daten."
+        },
+        {
+          "id": "permissions",
+          "heading": "Zugriff und App-Sperre",
+          "body": "Auf unterstützten Geräten dient die Kamera zum Scannen von Dokumenten und Kopplungscodes. Die Systemauswahl übergibt die von dir gewählten Fotos und Dateien. Die App-Sperre nutzt die Systemauthentifizierung. ScanAce erhält keine biometrischen Daten. Die Sperre verschlüsselt die Mediathek nicht zusätzlich. Zugriffsrechte lassen sich in den Systemeinstellungen ändern."
+        },
+        {
+          "id": "nearby",
+          "heading": "PDFs in der Nähe übertragen",
+          "body": "Bei erlaubtem lokalem Netzwerkzugriff meldet das empfangende Gerät während der Wartezeit einen temporären Dienst an. Das sendende Gerät stellt mit einem Einmalcode eine TLS-Verbindung her. Der Empfänger sieht die Größe und muss die PDF-Kopie annehmen. Halte den Code geheim. Datei und Code laufen über keinen Entwicklerserver. Apple TV zeigt das PDF im Arbeitsspeicher an und entfernt es beim Schließen oder wenn die App in den Hintergrund wechselt."
+        },
+        {
+          "id": "tvphotos",
+          "heading": "Fotos auf Apple TV",
+          "body": "Erst wenn du aktuelle Fotos anzeigen lässt und den Zugriff erlaubst, ruft ScanAce bis zu 24 aktuelle Vorschaubilder ab. Alle Anwesenden können sie sehen. Wähle bis zu 8 Fotos in Seitenreihenfolge aus. Standardmäßig werden nur auf diesem Fernseher verfügbare Bilder geladen. Mit gesonderter Zustimmung für diese Sitzung kann „Fotos“ bei Bedarf sichtbare Vorschaubilder und ausgewählte Fotos aus iCloud laden. Die Seiten bleiben im Arbeitsspeicher und werden beim Schließen oder Wechsel in den Hintergrund entfernt. ScanAce verändert die Mediathek nicht und sendet keine Fotos an den Entwickler."
+        },
+        {
+          "id": "watch",
+          "heading": "Apple Watch",
+          "body": "Die gekoppelte Uhr tauscht Befehle, eine Dokument- oder Sitzungskennung, Seitenzahlen und den OCR-Fortschritt mit dem iPhone aus. Seitenbilder, Dokumentnamen und erkannter Text gelangen nicht auf die Uhr. Die Scanliste und die Einstellungen der Uhr bleiben auf der Uhr."
+        },
+        {
+          "id": "export",
+          "heading": "Datenschutz beim Export",
+          "body": "Beim Export als PDF oder JPEG ersetzt die Schwärzungsfunktion die ausgewählten Bildpunkte der Kopie. Auf geschwärzten PDF-Seiten entfällt die gesamte Textebene. Prüfe alle Ränder und schütze das unveränderte Original. Das optionale PDF-Öffnungspasswort wird von der App nicht gespeichert."
+        },
+        {
+          "id": "watermark",
+          "heading": "Zweckgebundenes Wasserzeichen",
+          "body": "Das Wasserzeichen erscheint in exportierten PDF- und JPEG-Dateien. Vermeide unnötige persönliche Angaben. Ein Wasserzeichen ersetzt keine Schwärzung."
+        },
+        {
+          "id": "editable",
+          "heading": "Bearbeitbare Kopien",
+          "body": "Eine manuell gespeicherte .scanace-Datei ist unverschlüsselt. Sie enthält Originaldateien, korrigierte Texte, Anmerkungen, Titel, Tags und Favoritenstatus. Originale können abgeschnittene Bereiche oder nicht mehr sichtbare Seiten des Quell-PDFs enthalten. Über Dateien, iCloud Drive oder AirDrop erhält das gewählte Ziel eine Kopie."
+        },
+        {
+          "id": "signing",
+          "heading": "Formulare und Unterschriften",
+          "body": "Eingaben und handschriftliche Unterschriften werden mit dem Dokument auf diesem Gerät gespeichert und können in exportierten Kopien erscheinen. Die Unterschrift enthält kein digitales Zertifikat. Prüfe vor dem Teilen den Inhalt und den Empfänger, besonders bei Ausweisen und Unterschriften."
+        },
+        {
+          "id": "output",
+          "heading": "Teilen, Scannen und Drucken",
+          "body": "Beim Kopieren, Exportieren, Drucken oder Teilen übergibst du die ausgewählten Inhalte an die Zwischenablage, das Ziel oder den Dienst. Netzwerkscanner am Mac und Drucker können dein lokales Netzwerk nutzen. Gewählte Dienste und Empfänger behandeln Kopien nach ihren eigenen Regeln."
+        },
+        {
+          "id": "retention",
+          "heading": "Aufbewahrung und Löschung",
+          "body": "Dokumente bleiben bis zur endgültigen Löschung im Papierkorb. Andere Dokumente können dieselbe Vorlage verwenden. Bei Aufnahme, Import und Export können temporäre Kopien entstehen. Die Bearbeitung oder Schwärzung einer Exportkopie erhält das Original. Weitere Kopien, Aufgaben auf der Uhr, Backups und Exporte musst du getrennt löschen. Systemsicherungen können App-Daten enthalten."
+        },
+        {
+          "id": "contact",
+          "heading": "Support und Datenschutzanfragen",
+          "body": "Bei einer E-Mail erhalten wir deine Adresse und die mitgeteilten Informationen. Wir nutzen sie für die Antwort und behalten sie so lange, wie es für die Bearbeitung oder gesetzliche Pflichten erforderlich ist. Auskünfte und Löschanfragen zum Schriftwechsel kannst du an die hier genannte Adresse senden. Bitte schicke keine vertraulichen Dokumente oder Passwörter."
+        },
+        {
+          "id": "website",
+          "heading": "Diese Website",
+          "body": "Die Sprachauswahl bleibt im Browser gespeichert, bis du die Websitedaten löschst. Der Hostingdienst GitHub Pages protokolliert die IP-Adressen von Besuchern zu Sicherheitszwecken. Das geschieht unabhängig von der Dokumentverarbeitung in der App."
+        }
+      ]
+    }
+  }
+}
+  </script>
   <script>
-    window.SCANACE_PAGE = {
-      defaultLanguage: "en",
-      fallbackTitle: "ScanAce Privacy Policy",
-      fallbackDescription: "Privacy policy for ScanAce, a local-first document scanner, OCR, PDF, and document workflow app.",
-      content: {
-        en: {
-          metaTitle: "ScanAce Privacy Policy",
-          description: "Privacy policy for ScanAce, a local-first document scanner, OCR, PDF, and document workflow app.",
-          eyebrow: "ScanAce for iPhone, iPad, and Mac",
-          title: "Privacy Policy",
-          updated: "Last updated: June 22, 2026",
-          intro: "ScanAce is a local-first document scanner, OCR, PDF editing, export, and document workflow app. This policy explains what the app stores locally, which permissions it may request, and how support requests work.",
-          notice: "Summary: ScanAce does not require an account, does not include advertising SDKs, does not include third-party tracking SDKs, and does not upload your documents to developer-operated servers. The app is distributed as a paid App Store download, not as a subscription.",
-          sections: [
-            { heading: "Data We Collect", paragraphs: ["The current version of ScanAce does not collect, sell, or share personal data through developer-operated online services. The app has no developer account system, no cloud sync, no advertising network, no third-party analytics SDK, and no third-party tracking SDK."] },
-            { heading: "Data Stored Locally", paragraphs: ["Documents, imported images, scanned pages, OCR text, page thumbnails, annotations, signatures, watermarks, folders, tags, search index data, export history, app settings, and temporary export caches are stored in the app sandbox or in locations you choose through Apple file pickers and save panels."] },
-            { heading: "Permissions", table: { headers: ["Permission", "Purpose"], rows: [["Camera", "Scan documents, receipts, IDs, whiteboards, QR codes, and watermark camera pages when you choose to use camera features."], ["Photos", "Import images from Photos or save exported images when you choose those actions."], ["Files and Folders", "Import PDFs/images and save exported PDF, image, text, Word, Excel, PPT, CSV, or ZIP files to locations you select."], ["Location", "Used only for optional watermark camera location text when you enable that workflow. Refusing location does not affect ordinary scanning."], ["Biometrics / App Lock", "Used locally by the system when you enable app lock. ScanAce does not receive your biometric data."]] } },
-            { heading: "Local Photo Translation", paragraphs: ["Photo translation uses local OCR text and the built-in glossary only. ScanAce does not include an online translation API key setting or translation network endpoint."] },
-            { heading: "Payments", paragraphs: ["ScanAce uses a paid upfront App Store download model. It does not provide in-app subscriptions, in-app purchase products, restore-purchase flows, or developer-operated payment processing. Purchase, refund, tax, regional pricing, and Family Sharing eligibility are handled by Apple and the App Store."] },
-            { heading: "Support Requests", paragraphs: ["If you email us for support, we receive the information you choose to send, such as your email address, issue description, screenshots, logs, or diagnostics. Do not send passwords, private keys, confidential documents, or files you do not want us to review."] },
-            { heading: "Sharing and Exporting", paragraphs: ["You control any sharing of scans, PDFs, OCR text, archives, or exported files through Mail, Messages, AirDrop, Finder, Files, cloud drives, or other services outside ScanAce. Those services are governed by their own privacy policies."] },
-            { heading: "Deletion and Retention", paragraphs: ["You can delete documents, pages, folders, tags, signatures, watermarks, exports, and app data inside ScanAce where supported, or delete files that you exported to Finder or Files. Uninstalling the app removes the app, but files you saved outside the app remain until you delete them."] },
-            { heading: "Children's Privacy", paragraphs: ["ScanAce is a productivity and document utility app. It is not directed to children and does not knowingly collect information from children or any other users."] },
-            { heading: "Changes and Contact", paragraphs: ["If this policy changes, the updated version will be posted on this page with a revised update date. Questions can be sent to kibernet@sina.com."] }
-          ],
-          links: [{ label: "Support", href: "../Support/index.html" }, { label: "Age Rating Information", href: "../AgeRating/index.html" }]
-        },
-        "zh-Hans": {
-          metaTitle: "扫描匠隐私政策",
-          description: "扫描匠的隐私政策：本地优先的扫描、OCR、PDF 和文档工作流 App。",
-          eyebrow: "适用于 iPhone、iPad 和 Mac 的扫描匠",
-          title: "隐私政策",
-          updated: "最后更新日期：2026 年 6 月 22 日",
-          intro: "扫描匠是一款本地优先的文档扫描、OCR、PDF 编辑、导出和文档工作流 App。本政策说明 App 在本机存储哪些数据、会请求哪些系统权限，以及支持请求如何处理信息。",
-          notice: "摘要：扫描匠不需要账号，不包含广告 SDK，不包含第三方跟踪 SDK，也不会把你的文档上传到开发者运营的服务器。扫描匠采用 App Store 一次性付费下载模式，不是订阅制。",
-          sections: [
-            { heading: "我们收集的数据", paragraphs: ["当前版本的扫描匠不会通过开发者运营的在线服务收集、出售或共享个人数据。App 不提供开发者账号系统、云同步、广告网络、第三方分析 SDK 或第三方跟踪 SDK。"] },
-            { heading: "本地存储的数据", paragraphs: ["文档、导入图片、扫描页面、OCR 文本、页面缩略图、批注、签名、水印、文件夹、标签、搜索索引、导出历史、App 设置和临时导出缓存，会保存在 App 沙盒或你通过系统文件选择器/保存面板授权的位置。"] },
-            { heading: "系统权限", table: { headers: ["权限", "用途"], rows: [["相机", "在你主动使用相机功能时，用于扫描文档、票据、证件、白板、二维码和水印相机页面。"], ["照片", "在你选择相关操作时，用于从相册导入图片或保存导出的图片。"], ["文件和文件夹", "用于导入 PDF/图片，并把 PDF、图片、文本、Word、Excel、PPT、CSV 或 ZIP 导出到你选择的位置。"], ["定位", "仅在你启用水印相机定位文字时使用。拒绝定位不会影响普通扫描。"], ["生物识别 / App 锁", "仅在你启用 App 锁时由系统在本机处理。扫描匠不会接收你的生物识别数据。"]] } },
-            { heading: "本地拍照翻译", paragraphs: ["拍照翻译基于本地 OCR 文本和内置词库生成辅助结果。扫描匠不提供外部翻译配置，也不会把待翻译文本发送到翻译服务端点。"] },
-            { heading: "付费下载", paragraphs: ["扫描匠采用 App Store 一次性付费下载模式。当前版本不提供 App 内订阅、App 内购买商品、恢复购买流程或开发者运营的支付处理。购买、退款、税费、区域价格和家庭共享资格由 Apple 和 App Store 处理。"] },
-            { heading: "支持请求", paragraphs: ["如果你通过邮件联系我们，我们会收到你主动发送的信息，例如邮箱地址、问题描述、截图、日志或诊断信息。请不要发送密码、私钥、机密文档或你不希望我们查看的文件。"] },
-            { heading: "分享和导出", paragraphs: ["你可以通过邮件、信息、AirDrop、Finder、文件 App、云盘或扫描匠以外的其他服务分享扫描件、PDF、OCR 文本、归档或导出文件。这些服务受各自隐私政策约束。"] },
-            { heading: "删除和保留", paragraphs: ["你可以在扫描匠内删除受支持的文档、页面、文件夹、标签、签名、水印、导出记录和 App 数据，也可以删除已经导出到 Finder 或文件 App 的文件。卸载 App 会移除 App 本身，但你保存在 App 外部的文件会保留，直到你手动删除。"] },
-            { heading: "儿童隐私", paragraphs: ["扫描匠是效率和文档工具，不面向儿童，也不会故意收集儿童或其他用户的信息。"] },
-            { heading: "政策变更和联系", paragraphs: ["如果本政策发生变化，更新后的版本会发布在本页面并更新日期。如有问题，请联系 kibernet@sina.com。"] }
-          ],
-          links: [{ label: "支持", href: "../Support/index.html" }, { label: "适龄信息", href: "../AgeRating/index.html" }]
-        },
-        "zh-Hant": {
-          metaTitle: "掃描匠隱私權政策",
-          description: "掃描匠的隱私權政策：本地優先的掃描、OCR、PDF 和文件工作流程 App。",
-          eyebrow: "適用於 iPhone、iPad 和 Mac 的掃描匠",
-          title: "隱私權政策",
-          updated: "最後更新日期：2026 年 6 月 22 日",
-          intro: "掃描匠是本地優先的文件掃描、OCR、PDF 編輯、匯出和文件工作流程 App。本政策說明 App 在本機儲存哪些資料、會要求哪些系統權限，以及支援請求如何處理資訊。",
-          notice: "摘要：掃描匠不需要帳號，不包含廣告 SDK，不包含第三方追蹤 SDK，也不會把你的文件上傳到開發者營運的伺服器。掃描匠採用 App Store 一次性付費下載模式，不是訂閱制。",
-          sections: [
-            { heading: "我們收集的資料", paragraphs: ["目前版本的掃描匠不會透過開發者營運的線上服務收集、出售或分享個人資料。App 不提供開發者帳號系統、雲端同步、廣告網路、第三方分析 SDK 或第三方追蹤 SDK。"] },
-            { heading: "本機儲存的資料", paragraphs: ["文件、匯入圖片、掃描頁面、OCR 文字、頁面縮圖、註解、簽名、浮水印、資料夾、標籤、搜尋索引、匯出歷史、App 設定和臨時匯出快取，會儲存在 App 沙盒或你透過系統檔案選擇器/儲存面板授權的位置。"] },
-            { heading: "系統權限", table: { headers: ["權限", "用途"], rows: [["相機", "在你主動使用相機功能時，用於掃描文件、票據、證件、白板、QR Code 和浮水印相機頁面。"], ["照片", "在你選擇相關操作時，用於從相簿匯入圖片或儲存匯出的圖片。"], ["檔案和資料夾", "用於匯入 PDF/圖片，並把 PDF、圖片、文字、Word、Excel、PPT、CSV 或 ZIP 匯出到你選擇的位置。"], ["定位", "僅在你啟用浮水印相機定位文字時使用。拒絕定位不會影響一般掃描。"], ["生物辨識 / App 鎖", "僅在你啟用 App 鎖時由系統在本機處理。掃描匠不會接收你的生物辨識資料。"]] } },
-            { heading: "本地拍照翻譯", paragraphs: ["拍照翻譯基於本地 OCR 文字和內建詞庫生成輔助結果。掃描匠不提供外部翻譯設定，也不會把待翻譯文字傳送到翻譯服務端點。"] },
-            { heading: "付費下載", paragraphs: ["掃描匠採用 App Store 一次性付費下載模式。目前版本不提供 App 內訂閱、App 內購買商品、恢復購買流程或開發者營運的支付處理。購買、退款、稅費、區域價格和家庭共享資格由 Apple 和 App Store 處理。"] },
-            { heading: "支援請求", paragraphs: ["如果你透過電子郵件聯絡我們，我們會收到你主動傳送的資訊，例如信箱地址、問題描述、截圖、日誌或診斷資訊。請不要傳送密碼、私鑰、機密文件或你不希望我們查看的檔案。"] },
-            { heading: "分享和匯出", paragraphs: ["你可以透過郵件、訊息、AirDrop、Finder、檔案 App、雲端硬碟或掃描匠以外的其他服務分享掃描件、PDF、OCR 文字、封存或匯出檔案。這些服務受各自隱私權政策約束。"] },
-            { heading: "刪除和保留", paragraphs: ["你可以在掃描匠內刪除受支援的文件、頁面、資料夾、標籤、簽名、浮水印、匯出記錄和 App 資料，也可以刪除已經匯出到 Finder 或檔案 App 的檔案。解除安裝 App 會移除 App 本身，但你保存在 App 外部的檔案會保留，直到你手動刪除。"] },
-            { heading: "兒童隱私", paragraphs: ["掃描匠是效率和文件工具，不面向兒童，也不會故意收集兒童或其他使用者的資訊。"] },
-            { heading: "政策變更和聯絡", paragraphs: ["如果本政策發生變更，更新後的版本會發布在本頁面並更新日期。如有問題，請聯絡 kibernet@sina.com。"] }
-          ],
-          links: [{ label: "支援", href: "../Support/index.html" }, { label: "適齡資訊", href: "../AgeRating/index.html" }]
-        },
-        ja: {
-          metaTitle: "ScanAce プライバシーポリシー",
-          description: "ScanAceのプライバシーポリシー。ローカル優先のスキャナー、OCR、PDF、文書ワークフローアプリです。",
-          eyebrow: "iPhone、iPad、Mac向けScanAce",
-          title: "プライバシーポリシー",
-          updated: "最終更新日：2026年6月22日",
-          intro: "ScanAceは、文書スキャン、OCR、PDF編集、エクスポート、文書管理をローカル優先で行うアプリです。このポリシーでは、ローカル保存、権限、サポート、任意の翻訳機能について説明します。",
-          notice: "要約：ScanAceはアカウント不要で、広告SDKや第三者トラッキングSDKを含まず、開発者運営サーバーへ文書をアップロードしません。配布形態はApp Storeの有料ダウンロードであり、サブスクリプションではありません。",
-          sections: [
-            { heading: "収集するデータ", paragraphs: ["現在のScanAceは、開発者運営のオンラインサービスを通じて個人データを収集、販売、共有しません。アカウント、クラウド同期、広告ネットワーク、第三者分析SDK、第三者トラッキングSDKはありません。"] },
-            { heading: "ローカルに保存されるデータ", paragraphs: ["文書、画像、スキャンページ、OCRテキスト、サムネイル、注釈、署名、ウォーターマーク、フォルダ、タグ、検索索引、エクスポート履歴、設定、一時キャッシュは、アプリのサンドボックスまたはユーザーが選択した場所に保存されます。"] },
-            { heading: "権限", table: { headers: ["権限", "目的"], rows: [["カメラ", "文書、領収書、ID、ホワイトボード、QRコード、ウォーターマークカメラページをスキャンするため。"], ["写真", "画像の読み込みや書き出し画像の保存のため。"], ["ファイルとフォルダ", "PDFや画像を読み込み、各種ファイルを書き出すため。"], ["位置情報", "任意のウォーターマークカメラで位置テキストを使う場合のみ。"], ["生体認証 / Appロック", "Appロックを有効にした場合にシステムがローカルで処理します。"]] } },
-            { heading: "ローカル写真翻訳", paragraphs: ["写真翻訳はローカルOCRテキストと内蔵用語集のみを使用します。オンライン翻訳APIキー設定や翻訳ネットワークエンドポイントは含まれません。"] },
-            { heading: "支払い", paragraphs: ["ScanAceはApp Storeの買い切り有料ダウンロードです。アプリ内サブスクリプション、アプリ内購入、購入復元、開発者による決済処理はありません。購入、返金、税金、地域価格、ファミリー共有はAppleが処理します。"] },
-            { heading: "サポート", paragraphs: ["サポートメールでは、あなたが送信したメールアドレス、説明、スクリーンショット、ログ、診断情報のみを受け取ります。機密文書、パスワード、秘密鍵は送らないでください。"] },
-            { heading: "削除と保持", paragraphs: ["アプリ内の文書や関連データ、または外部に保存した書き出しファイルは、ユーザーが削除できます。アプリを削除しても、外部に保存したファイルは残ります。"] },
-            { heading: "連絡先", paragraphs: ["このポリシーに関する質問は kibernet@sina.com までお送りください。"] }
-          ],
-          links: [{ label: "サポート", href: "../Support/index.html" }, { label: "年齢制限情報", href: "../AgeRating/index.html" }]
-        },
-        ko: {
-          metaTitle: "ScanAce 개인정보 처리방침",
-          description: "로컬 우선 문서 스캐너, OCR, PDF 및 문서 워크플로 앱 ScanAce의 개인정보 처리방침입니다.",
-          eyebrow: "iPhone, iPad 및 Mac용 ScanAce",
-          title: "개인정보 처리방침",
-          updated: "최종 업데이트: 2026년 6월 22일",
-          intro: "ScanAce는 문서 스캔, OCR, PDF 편집, 내보내기 및 문서 워크플로를 로컬 우선으로 처리하는 앱입니다. 이 문서는 로컬 저장, 권한, 지원 요청 및 선택적 번역 기능을 설명합니다.",
-          notice: "요약: ScanAce는 계정이 필요 없고 광고 SDK나 타사 추적 SDK를 포함하지 않으며 문서를 개발자 운영 서버에 업로드하지 않습니다. 앱은 구독이 아닌 App Store 유료 다운로드입니다.",
-          sections: [
-            { heading: "수집하는 데이터", paragraphs: ["현재 버전은 개발자 운영 온라인 서비스를 통해 개인 데이터를 수집, 판매 또는 공유하지 않습니다. 개발자 계정, 클라우드 동기화, 광고, 타사 분석 또는 추적 SDK가 없습니다."] },
-            { heading: "로컬 저장 데이터", paragraphs: ["문서, 이미지, 스캔 페이지, OCR 텍스트, 썸네일, 주석, 서명, 워터마크, 폴더, 태그, 검색 색인, 내보내기 기록, 설정 및 임시 캐시는 앱 샌드박스 또는 사용자가 선택한 위치에 저장됩니다."] },
-            { heading: "권한", table: { headers: ["권한", "목적"], rows: [["카메라", "문서, 영수증, 신분증, 화이트보드, QR 코드 및 워터마크 카메라 페이지 스캔."], ["사진", "이미지 가져오기 또는 내보낸 이미지 저장."], ["파일 및 폴더", "PDF/이미지 가져오기와 파일 내보내기."], ["위치", "선택적 워터마크 카메라 위치 텍스트에만 사용."], ["생체 인증 / 앱 잠금", "앱 잠금 사용 시 시스템이 로컬로 처리합니다."]] } },
-            { heading: "로컬 사진 번역", paragraphs: ["사진 번역은 로컬 OCR 텍스트와 내장 용어집만 사용합니다. 온라인 번역 API 키 설정이나 번역 네트워크 엔드포인트는 포함되지 않습니다."] },
-            { heading: "결제", paragraphs: ["ScanAce는 App Store에서 한 번 결제하고 다운로드하는 앱입니다. 앱 내 구독, 앱 내 구매, 구매 복원 또는 개발자 결제 처리는 없습니다. 구매, 환불, 세금, 지역 가격 및 가족 공유는 Apple이 처리합니다."] },
-            { heading: "지원 요청", paragraphs: ["지원 이메일을 보내면 사용자가 선택해 보낸 이메일 주소, 설명, 스크린샷, 로그 또는 진단 정보만 받습니다. 비밀번호, 개인 키 또는 기밀 문서는 보내지 마십시오."] },
-            { heading: "삭제 및 보관", paragraphs: ["앱 안의 문서와 관련 데이터 또는 외부로 내보낸 파일은 사용자가 삭제할 수 있습니다. 앱을 제거해도 외부에 저장한 파일은 남아 있습니다."] },
-            { heading: "연락처", paragraphs: ["질문은 kibernet@sina.com 으로 보내 주십시오."] }
-          ],
-          links: [{ label: "지원", href: "../Support/index.html" }, { label: "연령 등급 정보", href: "../AgeRating/index.html" }]
-        },
-        fr: {
-          metaTitle: "Politique de confidentialité de ScanAce",
-          description: "Politique de confidentialité de ScanAce, application locale de numérisation, OCR, PDF et flux documentaires.",
-          eyebrow: "ScanAce pour iPhone, iPad et Mac",
-          title: "Politique de confidentialité",
-          updated: "Dernière mise à jour : 22 juin 2026",
-          intro: "ScanAce est une application locale de numérisation de documents, d'OCR, d'édition PDF, d'exportation et de flux documentaires. Cette politique décrit le stockage local, les autorisations, l'assistance et la traduction facultative.",
-          notice: "Résumé : ScanAce ne nécessite pas de compte, n'inclut pas de SDK publicitaire ou de suivi tiers, et n'envoie pas vos documents vers des serveurs exploités par le développeur. L'app est un téléchargement payant sur l'App Store, sans abonnement.",
-          sections: [
-            { heading: "Données collectées", paragraphs: ["La version actuelle ne collecte, ne vend ni ne partage de données personnelles via des services en ligne exploités par le développeur. Elle n'a pas de compte développeur, de synchronisation cloud, de publicité, d'analyse tierce ni de SDK de suivi."] },
-            { heading: "Données stockées localement", paragraphs: ["Documents, images, pages scannées, texte OCR, miniatures, annotations, signatures, filigranes, dossiers, tags, index de recherche, historique d'export, réglages et caches temporaires restent dans le bac à sable de l'app ou dans les emplacements que vous choisissez."] },
-            { heading: "Autorisations", table: { headers: ["Autorisation", "But"], rows: [["Caméra", "Scanner documents, reçus, cartes, tableaux blancs, QR codes et pages avec filigrane."], ["Photos", "Importer des images ou enregistrer des images exportées."], ["Fichiers et dossiers", "Importer PDF/images et exporter les fichiers choisis."], ["Localisation", "Uniquement pour le texte de localisation du mode caméra avec filigrane."], ["Biométrie / verrouillage", "Traitée localement par le système si vous activez le verrouillage de l'app."]] } },
-            { heading: "Traduction photo locale", paragraphs: ["La traduction photo utilise uniquement le texte OCR local et le glossaire intégré. Aucun réglage de clé API de traduction en ligne ni point de terminaison réseau de traduction n'est inclus."] },
-            { heading: "Paiement", paragraphs: ["ScanAce est un achat payant unique via l'App Store. Il n'y a pas d'abonnement, d'achat intégré, de restauration d'achat ni de paiement géré par le développeur. Apple gère achat, remboursement, taxes, prix régionaux et partage familial."] },
-            { heading: "Assistance, partage et suppression", paragraphs: ["Les e-mails d'assistance contiennent uniquement ce que vous envoyez. Vous contrôlez les partages externes. Vous pouvez supprimer les documents et fichiers exportés depuis l'app, Finder ou Fichiers."] }
-          ],
-          links: [{ label: "Assistance", href: "../Support/index.html" }, { label: "Classification par âge", href: "../AgeRating/index.html" }]
-        },
-        de: {
-          metaTitle: "ScanAce Datenschutzerklärung",
-          description: "Datenschutzerklärung für ScanAce, eine lokale Scanner-, OCR-, PDF- und Dokument-Workflow-App.",
-          eyebrow: "ScanAce für iPhone, iPad und Mac",
-          title: "Datenschutzerklärung",
-          updated: "Zuletzt aktualisiert: 22. Juni 2026",
-          intro: "ScanAce ist eine lokal ausgerichtete App für Dokumentenscans, OCR, PDF-Bearbeitung, Export und Dokument-Workflows. Diese Erklärung beschreibt lokale Speicherung, Berechtigungen und Support.",
-          notice: "Kurzfassung: ScanAce benötigt kein Konto, enthält keine Werbe-SDKs und keine Tracking-SDKs von Drittanbietern und lädt Ihre Dokumente nicht auf entwicklerbetriebene Server hoch. Die App ist ein kostenpflichtiger App-Store-Download ohne Abonnement.",
-          sections: [
-            { heading: "Erhobene Daten", paragraphs: ["Die aktuelle Version erhebt, verkauft oder teilt keine personenbezogenen Daten über entwicklerbetriebene Online-Dienste. Es gibt kein Entwicklerkonto, keine Cloud-Synchronisierung, Werbung, Drittanbieteranalyse oder Tracking-SDKs."] },
-            { heading: "Lokal gespeicherte Daten", paragraphs: ["Dokumente, Bilder, gescannte Seiten, OCR-Text, Miniaturen, Anmerkungen, Signaturen, Wasserzeichen, Ordner, Tags, Suchindex, Exportverlauf, Einstellungen und temporäre Caches bleiben in der App-Sandbox oder an von Ihnen gewählten Orten."] },
-            { heading: "Berechtigungen", table: { headers: ["Berechtigung", "Zweck"], rows: [["Kamera", "Scannen von Dokumenten, Belegen, Ausweisen, Whiteboards, QR-Codes und Wasserzeichen-Kamera-Seiten."], ["Fotos", "Bilder importieren oder exportierte Bilder speichern."], ["Dateien und Ordner", "PDFs/Bilder importieren und Dateien exportieren."], ["Standort", "Nur für optionalen Standorttext in der Wasserzeichen-Kamera."], ["Biometrie / App-Sperre", "Wird lokal durch das System verarbeitet, wenn aktiviert."]] } },
-            { heading: "Lokale Fotoübersetzung", paragraphs: ["Fotoübersetzung nutzt nur lokalen OCR-Text und das integrierte Glossar. Es gibt keine Online-Übersetzungs-API-Schlüssel oder Übersetzungsnetzwerk-Endpunkte."] },
-            { heading: "Zahlung", paragraphs: ["ScanAce ist ein einmalig bezahlter App-Store-Download. Es gibt keine In-App-Abos, In-App-Käufe, Kaufwiederherstellung oder entwicklerseitige Zahlungsabwicklung. Apple verwaltet Kauf, Erstattung, Steuern, regionale Preise und Familienfreigabe."] },
-            { heading: "Support, Freigabe und Löschung", paragraphs: ["Support-E-Mails enthalten nur das, was Sie senden. Externe Freigaben steuern Sie selbst. Dokumente und exportierte Dateien können Sie in der App, im Finder oder in Dateien löschen."] }
-          ],
-          links: [{ label: "Support", href: "../Support/index.html" }, { label: "Altersfreigabe", href: "../AgeRating/index.html" }]
-        },
-        es: {
-          metaTitle: "Política de privacidad de ScanAce",
-          description: "Política de privacidad de ScanAce, app local de escaneo, OCR, PDF y flujos de documentos.",
-          eyebrow: "ScanAce para iPhone, iPad y Mac",
-          title: "Política de privacidad",
-          updated: "Última actualización: 22 de junio de 2026",
-          intro: "ScanAce es una app local para escanear documentos, OCR, edición PDF, exportación y flujos documentales. Esta política explica el almacenamiento local, los permisos, el soporte y la traducción opcional.",
-          notice: "Resumen: ScanAce no requiere cuenta, no incluye SDK de publicidad ni seguimiento de terceros y no sube documentos a servidores del desarrollador. Es una descarga de pago en App Store, sin suscripción.",
-          sections: [
-            { heading: "Datos que recopilamos", paragraphs: ["La versión actual no recopila, vende ni comparte datos personales mediante servicios en línea del desarrollador. No hay cuenta, sincronización en la nube, publicidad, analítica de terceros ni SDK de seguimiento."] },
-            { heading: "Datos locales", paragraphs: ["Documentos, imágenes, páginas escaneadas, texto OCR, miniaturas, anotaciones, firmas, marcas de agua, carpetas, etiquetas, índice de búsqueda, historial de exportación, ajustes y cachés temporales se guardan localmente o donde tú elijas."] },
-            { heading: "Permisos", table: { headers: ["Permiso", "Finalidad"], rows: [["Cámara", "Escanear documentos, recibos, IDs, pizarras, códigos QR y páginas con marca de agua."], ["Fotos", "Importar imágenes o guardar imágenes exportadas."], ["Archivos y carpetas", "Importar PDF/imágenes y exportar archivos."], ["Ubicación", "Solo para texto de ubicación opcional en la cámara con marca de agua."], ["Biometría / bloqueo", "Procesado localmente por el sistema si activas el bloqueo de la app."]] } },
-            { heading: "Traducción local de fotos", paragraphs: ["La traducción de fotos usa solo OCR local y el glosario integrado. No incluye clave API de traducción en línea ni endpoint de red de traducción."] },
-            { heading: "Pago", paragraphs: ["ScanAce es una descarga de pago único en App Store. No ofrece suscripciones, compras dentro de la app, restauración de compras ni pagos gestionados por el desarrollador. Apple gestiona compra, reembolso, impuestos, precios regionales y En Familia."] },
-            { heading: "Soporte, uso compartido y eliminación", paragraphs: ["El soporte por correo contiene solo lo que envías. Tú controlas el uso compartido externo. Puedes eliminar documentos y archivos exportados desde la app, Finder o Archivos."] }
-          ],
-          links: [{ label: "Soporte", href: "../Support/index.html" }, { label: "Clasificación por edad", href: "../AgeRating/index.html" }]
-        },
-        it: {
-          metaTitle: "Informativa sulla privacy di ScanAce",
-          description: "Informativa sulla privacy di ScanAce, app locale per scansione, OCR, PDF e flussi documentali.",
-          eyebrow: "ScanAce per iPhone, iPad e Mac",
-          title: "Informativa sulla privacy",
-          updated: "Ultimo aggiornamento: 22 giugno 2026",
-          intro: "ScanAce è un'app locale per scansione documenti, OCR, modifica PDF, esportazione e flussi documentali. Questa informativa descrive archiviazione locale, autorizzazioni, supporto e traduzione opzionale.",
-          notice: "Sintesi: ScanAce non richiede account, non include SDK pubblicitari o di tracciamento di terze parti e non carica i documenti su server gestiti dallo sviluppatore. È un download a pagamento su App Store, senza abbonamento.",
-          sections: [
-            { heading: "Dati raccolti", paragraphs: ["La versione attuale non raccoglie, vende o condivide dati personali tramite servizi online gestiti dallo sviluppatore. Non ci sono account, cloud sync, pubblicità, analytics di terze parti o SDK di tracciamento."] },
-            { heading: "Dati locali", paragraphs: ["Documenti, immagini, pagine scansionate, testo OCR, miniature, annotazioni, firme, filigrane, cartelle, tag, indice di ricerca, cronologia esportazioni, impostazioni e cache temporanee restano localmente o nelle posizioni scelte dall'utente."] },
-            { heading: "Autorizzazioni", table: { headers: ["Autorizzazione", "Scopo"], rows: [["Fotocamera", "Scansione di documenti, ricevute, ID, lavagne, QR e pagine con filigrana."], ["Foto", "Importare immagini o salvare immagini esportate."], ["File e cartelle", "Importare PDF/immagini ed esportare file."], ["Posizione", "Solo per il testo posizione opzionale nella fotocamera con filigrana."], ["Biometria / blocco app", "Gestita localmente dal sistema se abiliti il blocco app."]] } },
-            { heading: "Traduzione foto locale", paragraphs: ["La traduzione foto usa solo OCR locale e glossario integrato. Non include chiavi API di traduzione online o endpoint di rete di traduzione."] },
-            { heading: "Pagamento", paragraphs: ["ScanAce è un download App Store a pagamento una tantum. Non include abbonamenti, acquisti in-app, ripristino acquisti o pagamenti gestiti dallo sviluppatore. Apple gestisce acquisto, rimborso, tasse, prezzi regionali e In famiglia."] },
-            { heading: "Supporto, condivisione ed eliminazione", paragraphs: ["Le email di supporto contengono solo ciò che invii. La condivisione esterna è sotto il tuo controllo. Puoi eliminare documenti e file esportati dall'app, dal Finder o da File."] }
-          ],
-          links: [{ label: "Supporto", href: "../Support/index.html" }, { label: "Classificazione per età", href: "../AgeRating/index.html" }]
-        },
-        "pt-BR": {
-          metaTitle: "Política de Privacidade do ScanAce",
-          description: "Política de privacidade do ScanAce, app local de scanner, OCR, PDF e fluxos de documentos.",
-          eyebrow: "ScanAce para iPhone, iPad e Mac",
-          title: "Política de Privacidade",
-          updated: "Última atualização: 22 de junho de 2026",
-          intro: "ScanAce é um app local para digitalização, OCR, edição de PDF, exportação e fluxos de documentos. Esta política explica armazenamento local, permissões, suporte e tradução opcional.",
-          notice: "Resumo: ScanAce não exige conta, não inclui SDKs de anúncios ou rastreamento de terceiros e não envia seus documentos para servidores do desenvolvedor. O app é um download pago da App Store, sem assinatura.",
-          sections: [
-            { heading: "Dados coletados", paragraphs: ["A versão atual não coleta, vende ou compartilha dados pessoais por serviços online do desenvolvedor. Não há conta, sincronização em nuvem, anúncios, análise de terceiros ou SDKs de rastreamento."] },
-            { heading: "Dados locais", paragraphs: ["Documentos, imagens, páginas digitalizadas, texto OCR, miniaturas, anotações, assinaturas, marcas d'água, pastas, etiquetas, índice de busca, histórico de exportação, ajustes e caches temporários ficam localmente ou nos locais escolhidos por você."] },
-            { heading: "Permissões", table: { headers: ["Permissão", "Finalidade"], rows: [["Câmera", "Digitalizar documentos, recibos, IDs, quadros, QR codes e páginas com marca d'água."], ["Fotos", "Importar imagens ou salvar imagens exportadas."], ["Arquivos e pastas", "Importar PDFs/imagens e exportar arquivos."], ["Localização", "Somente para texto de localização opcional na câmera com marca d'água."], ["Biometria / bloqueio", "Processado localmente pelo sistema quando o bloqueio do app está ativo."]] } },
-            { heading: "Tradução local por foto", paragraphs: ["A tradução por foto usa apenas OCR local e o glossário integrado. Não há chave de API de tradução online nem endpoint de rede de tradução."] },
-            { heading: "Pagamento", paragraphs: ["ScanAce é um download pago único na App Store. Não há assinaturas, compras no app, restauração de compras ou pagamento operado pelo desenvolvedor. Apple gerencia compra, reembolso, impostos, preços regionais e Compartilhamento Familiar."] },
-            { heading: "Suporte, compartilhamento e exclusão", paragraphs: ["Emails de suporte contêm apenas o que você envia. Você controla compartilhamentos externos. Pode excluir documentos e arquivos exportados no app, Finder ou Arquivos."] }
-          ],
-          links: [{ label: "Suporte", href: "../Support/index.html" }, { label: "Classificação etária", href: "../AgeRating/index.html" }]
-        },
-        ru: {
-          metaTitle: "Политика конфиденциальности ScanAce",
-          description: "Политика конфиденциальности ScanAce, локального приложения для сканирования, OCR, PDF и работы с документами.",
-          eyebrow: "ScanAce для iPhone, iPad и Mac",
-          title: "Политика конфиденциальности",
-          updated: "Последнее обновление: 22 июня 2026 г.",
-          intro: "ScanAce — локальное приложение для сканирования документов, OCR, редактирования PDF, экспорта и документооборота. Здесь описаны локальное хранение, разрешения, поддержка и необязательный перевод.",
-          notice: "Кратко: ScanAce не требует учетной записи, не содержит рекламных SDK или сторонних SDK отслеживания и не загружает документы на серверы разработчика. Это платная загрузка из App Store без подписки.",
-          sections: [
-            { heading: "Собираемые данные", paragraphs: ["Текущая версия не собирает, не продает и не передает персональные данные через онлайн-сервисы разработчика. Нет учетной записи, облачной синхронизации, рекламы, сторонней аналитики или SDK отслеживания."] },
-            { heading: "Локальные данные", paragraphs: ["Документы, изображения, сканы, OCR-текст, миниатюры, аннотации, подписи, водяные знаки, папки, теги, индекс поиска, история экспорта, настройки и временный кэш хранятся локально или в выбранных вами местах."] },
-            { heading: "Разрешения", table: { headers: ["Разрешение", "Цель"], rows: [["Камера", "Сканирование документов, чеков, ID, досок, QR-кодов и страниц с водяными знаками."], ["Фото", "Импорт изображений или сохранение экспортированных изображений."], ["Файлы и папки", "Импорт PDF/изображений и экспорт файлов."], ["Геолокация", "Только для дополнительного текста местоположения в камере с водяным знаком."], ["Биометрия / блокировка", "Обрабатывается локально системой при включенной блокировке приложения."]] } },
-            { heading: "Локальный перевод фото", paragraphs: ["Перевод фото использует только локальный OCR-текст и встроенный словарь. Онлайн-ключ API перевода и сетевой endpoint перевода не включены."] },
-            { heading: "Оплата", paragraphs: ["ScanAce — платная разовая загрузка из App Store. В приложении нет подписок, встроенных покупок, восстановления покупок или платежей через разработчика. Покупки, возвраты, налоги, региональные цены и семейный доступ обрабатывает Apple."] },
-            { heading: "Поддержка, обмен и удаление", paragraphs: ["Письма в поддержку содержат только то, что вы отправляете. Внешним обменом управляете вы. Документы и экспортированные файлы можно удалить в приложении, Finder или Files."] }
-          ],
-          links: [{ label: "Поддержка", href: "../Support/index.html" }, { label: "Возрастной рейтинг", href: "../AgeRating/index.html" }]
-        },
-        ar: {
-          metaTitle: "سياسة خصوصية ScanAce",
-          description: "سياسة خصوصية ScanAce، تطبيق محلي للمسح الضوئي و OCR و PDF وسير عمل المستندات.",
-          eyebrow: "ScanAce لأجهزة iPhone و iPad و Mac",
-          title: "سياسة الخصوصية",
-          updated: "آخر تحديث: 22 يونيو 2026",
-          intro: "ScanAce تطبيق يركز على المعالجة المحلية للمسح الضوئي و OCR وتحرير PDF والتصدير وسير عمل المستندات. توضح هذه السياسة التخزين المحلي والأذونات والدعم والترجمة الاختيارية.",
-          notice: "الملخص: لا يتطلب ScanAce حسابا، ولا يحتوي على SDK للإعلانات أو التتبع من أطراف ثالثة، ولا يرفع مستنداتك إلى خوادم يديرها المطور. التطبيق تنزيل مدفوع من App Store وليس اشتراكا.",
-          sections: [
-            { heading: "البيانات التي نجمعها", paragraphs: ["الإصدار الحالي لا يجمع أو يبيع أو يشارك البيانات الشخصية عبر خدمات إنترنت يديرها المطور. لا يوجد حساب مطور أو مزامنة سحابية أو إعلانات أو تحليلات أو SDK للتتبع."] },
-            { heading: "البيانات المخزنة محليا", paragraphs: ["المستندات والصور والصفحات الممسوحة ونص OCR والمصغرات والتعليقات والتواقيع والعلامات المائية والمجلدات والوسوم وفهرس البحث وسجل التصدير والإعدادات والذاكرة المؤقتة تبقى محليا أو في المواقع التي تختارها."] },
-            { heading: "الأذونات", table: { headers: ["الإذن", "الغرض"], rows: [["الكاميرا", "مسح المستندات والإيصالات والبطاقات والسبورات ورموز QR وصفحات الكاميرا ذات العلامة المائية."], ["الصور", "استيراد الصور أو حفظ الصور المصدرة."], ["الملفات والمجلدات", "استيراد PDF/الصور وتصدير الملفات."], ["الموقع", "فقط لنص الموقع الاختياري في كاميرا العلامة المائية."], ["المقاييس الحيوية / قفل التطبيق", "يعالجها النظام محليا عند تفعيل قفل التطبيق."]] } },
-            { heading: "ترجمة الصور المحلية", paragraphs: ["تستخدم ترجمة الصور نص OCR المحلي والقاموس المدمج فقط. لا يوجد إعداد مفتاح API للترجمة عبر الإنترنت أو نقطة اتصال ترجمة شبكية."] },
-            { heading: "الدفع", paragraphs: ["ScanAce تنزيل مدفوع لمرة واحدة من App Store. لا توجد اشتراكات أو مشتريات داخل التطبيق أو استعادة مشتريات أو معالجة دفع من المطور. تدير Apple الشراء والاسترداد والضرائب والأسعار الإقليمية والمشاركة العائلية."] },
-            { heading: "الدعم والمشاركة والحذف", paragraphs: ["رسائل الدعم تحتوي فقط على ما ترسله. أنت تتحكم بالمشاركة الخارجية. يمكنك حذف المستندات والملفات المصدرة من التطبيق أو Finder أو Files."] }
-          ],
-          links: [{ label: "الدعم", href: "../Support/index.html" }, { label: "معلومات التصنيف العمري", href: "../AgeRating/index.html" }]
-        },
-        hi: {
-          metaTitle: "ScanAce गोपनीयता नीति",
-          description: "ScanAce की गोपनीयता नीति, स्थानीय-प्रथम दस्तावेज़ स्कैनर, OCR, PDF और दस्तावेज़ वर्कफ़्लो ऐप।",
-          eyebrow: "iPhone, iPad और Mac के लिए ScanAce",
-          title: "गोपनीयता नीति",
-          updated: "अंतिम अपडेट: 22 जून 2026",
-          intro: "ScanAce दस्तावेज़ स्कैनिंग, OCR, PDF संपादन, निर्यात और दस्तावेज़ वर्कफ़्लो के लिए स्थानीय-प्रथम ऐप है। यह नीति स्थानीय संग्रहण, अनुमतियों, समर्थन और वैकल्पिक अनुवाद को समझाती है।",
-          notice: "सारांश: ScanAce खाते की आवश्यकता नहीं रखता, विज्ञापन SDK या तृतीय-पक्ष ट्रैकिंग SDK शामिल नहीं करता, और आपके दस्तावेज़ डेवलपर सर्वर पर अपलोड नहीं करता। यह App Store पर भुगतान करके डाउनलोड किया जाने वाला ऐप है, सदस्यता नहीं।",
-          sections: [
-            { heading: "हम कौन सा डेटा एकत्र करते हैं", paragraphs: ["वर्तमान संस्करण डेवलपर-संचालित ऑनलाइन सेवाओं के माध्यम से व्यक्तिगत डेटा एकत्र, बेचता या साझा नहीं करता। इसमें खाता, क्लाउड सिंक, विज्ञापन, तृतीय-पक्ष विश्लेषण या ट्रैकिंग SDK नहीं हैं।"] },
-            { heading: "स्थानीय डेटा", paragraphs: ["दस्तावेज़, छवियां, स्कैन पृष्ठ, OCR टेक्स्ट, थंबनेल, टिप्पणियां, हस्ताक्षर, वॉटरमार्क, फोल्डर, टैग, खोज इंडेक्स, निर्यात इतिहास, सेटिंग्स और अस्थायी कैश स्थानीय रूप से या आपके चुने स्थानों पर रहते हैं।"] },
-            { heading: "अनुमतियां", table: { headers: ["अनुमति", "उद्देश्य"], rows: [["कैमरा", "दस्तावेज़, रसीद, ID, व्हाइटबोर्ड, QR और वॉटरमार्क कैमरा पृष्ठ स्कैन करना।"], ["फोटो", "छवियां आयात करना या निर्यात की गई छवियां सहेजना।"], ["फाइलें और फोल्डर", "PDF/छवियां आयात और फाइलें निर्यात करना।"], ["स्थान", "केवल वैकल्पिक वॉटरमार्क कैमरा स्थान टेक्स्ट के लिए।"], ["बायोमेट्रिक / ऐप लॉक", "ऐप लॉक चालू होने पर सिस्टम द्वारा स्थानीय रूप से संसाधित।"]] } },
-            { heading: "स्थानीय फोटो अनुवाद", paragraphs: ["फोटो अनुवाद केवल स्थानीय OCR टेक्स्ट और अंतर्निहित शब्दावली का उपयोग करता है। ऑनलाइन अनुवाद API key या अनुवाद नेटवर्क endpoint शामिल नहीं है।"] },
-            { heading: "भुगतान", paragraphs: ["ScanAce App Store पर एक बार भुगतान करके डाउनलोड किया जाने वाला ऐप है। इसमें इन-ऐप सदस्यता, इन-ऐप खरीद, खरीद पुनर्स्थापना या डेवलपर भुगतान प्रसंस्करण नहीं है। Apple खरीद, रिफंड, टैक्स, क्षेत्रीय कीमत और Family Sharing संभालता है।"] },
-            { heading: "समर्थन, साझा करना और हटाना", paragraphs: ["समर्थन ईमेल में केवल वही जानकारी होती है जो आप भेजते हैं। बाहरी साझा करना आपके नियंत्रण में है। दस्तावेज़ और निर्यात फाइलें ऐप, Finder या Files से हटाई जा सकती हैं।"] }
-          ],
-          links: [{ label: "समर्थन", href: "../Support/index.html" }, { label: "आयु रेटिंग जानकारी", href: "../AgeRating/index.html" }]
-        },
-        id: {
-          metaTitle: "Kebijakan Privasi ScanAce",
-          description: "Kebijakan privasi ScanAce, aplikasi lokal untuk pemindai dokumen, OCR, PDF, dan alur kerja dokumen.",
-          eyebrow: "ScanAce untuk iPhone, iPad, dan Mac",
-          title: "Kebijakan Privasi",
-          updated: "Terakhir diperbarui: 22 Juni 2026",
-          intro: "ScanAce adalah aplikasi lokal untuk pemindaian dokumen, OCR, pengeditan PDF, ekspor, dan alur kerja dokumen. Kebijakan ini menjelaskan penyimpanan lokal, izin, dukungan, dan terjemahan opsional.",
-          notice: "Ringkasan: ScanAce tidak memerlukan akun, tidak menyertakan SDK iklan atau SDK pelacakan pihak ketiga, dan tidak mengunggah dokumen ke server pengembang. Aplikasi ini adalah unduhan berbayar App Store, bukan langganan.",
-          sections: [
-            { heading: "Data yang Kami Kumpulkan", paragraphs: ["Versi saat ini tidak mengumpulkan, menjual, atau membagikan data pribadi melalui layanan online pengembang. Tidak ada akun, sinkronisasi cloud, iklan, analitik pihak ketiga, atau SDK pelacakan."] },
-            { heading: "Data Lokal", paragraphs: ["Dokumen, gambar, halaman pindaian, teks OCR, thumbnail, anotasi, tanda tangan, watermark, folder, tag, indeks pencarian, riwayat ekspor, pengaturan, dan cache sementara tetap lokal atau di lokasi yang Anda pilih."] },
-            { heading: "Izin", table: { headers: ["Izin", "Tujuan"], rows: [["Kamera", "Memindai dokumen, struk, ID, papan tulis, QR, dan halaman kamera watermark."], ["Foto", "Mengimpor gambar atau menyimpan gambar ekspor."], ["File dan folder", "Mengimpor PDF/gambar dan mengekspor file."], ["Lokasi", "Hanya untuk teks lokasi opsional pada kamera watermark."], ["Biometrik / kunci app", "Diproses lokal oleh sistem saat kunci app aktif."]] } },
-            { heading: "Terjemahan Foto Lokal", paragraphs: ["Terjemahan foto hanya memakai teks OCR lokal dan glosarium bawaan. Tidak ada pengaturan kunci API terjemahan online atau endpoint jaringan terjemahan."] },
-            { heading: "Pembayaran", paragraphs: ["ScanAce adalah unduhan App Store berbayar satu kali. Tidak ada langganan, pembelian dalam app, pemulihan pembelian, atau pembayaran yang diproses pengembang. Apple menangani pembelian, pengembalian dana, pajak, harga regional, dan Family Sharing."] },
-            { heading: "Dukungan, Berbagi, dan Penghapusan", paragraphs: ["Email dukungan hanya berisi informasi yang Anda kirim. Berbagi eksternal berada dalam kontrol Anda. Dokumen dan file ekspor dapat dihapus dari app, Finder, atau Files."] }
-          ],
-          links: [{ label: "Dukungan", href: "../Support/index.html" }, { label: "Informasi Peringkat Usia", href: "../AgeRating/index.html" }]
-        },
-        vi: {
-          metaTitle: "Chính sách quyền riêng tư của ScanAce",
-          description: "Chính sách quyền riêng tư của ScanAce, ứng dụng quét tài liệu, OCR, PDF và quy trình tài liệu ưu tiên xử lý cục bộ.",
-          eyebrow: "ScanAce cho iPhone, iPad và Mac",
-          title: "Chính sách quyền riêng tư",
-          updated: "Cập nhật lần cuối: 22 tháng 6 năm 2026",
-          intro: "ScanAce là ứng dụng ưu tiên xử lý cục bộ cho quét tài liệu, OCR, chỉnh sửa PDF, xuất tệp và quy trình tài liệu. Chính sách này giải thích lưu trữ cục bộ, quyền, hỗ trợ và dịch tùy chọn.",
-          notice: "Tóm tắt: ScanAce không yêu cầu tài khoản, không có SDK quảng cáo hoặc theo dõi bên thứ ba và không tải tài liệu lên máy chủ của nhà phát triển. Ứng dụng là bản tải trả phí trên App Store, không phải gói đăng ký.",
-          sections: [
-            { heading: "Dữ liệu chúng tôi thu thập", paragraphs: ["Phiên bản hiện tại không thu thập, bán hoặc chia sẻ dữ liệu cá nhân qua dịch vụ trực tuyến do nhà phát triển vận hành. Không có tài khoản, đồng bộ đám mây, quảng cáo, phân tích bên thứ ba hoặc SDK theo dõi."] },
-            { heading: "Dữ liệu cục bộ", paragraphs: ["Tài liệu, hình ảnh, trang quét, văn bản OCR, hình thu nhỏ, chú thích, chữ ký, watermark, thư mục, thẻ, chỉ mục tìm kiếm, lịch sử xuất, cài đặt và bộ nhớ đệm tạm thời được lưu cục bộ hoặc ở vị trí bạn chọn."] },
-            { heading: "Quyền", table: { headers: ["Quyền", "Mục đích"], rows: [["Camera", "Quét tài liệu, hóa đơn, ID, bảng trắng, mã QR và trang camera watermark."], ["Ảnh", "Nhập hình ảnh hoặc lưu hình ảnh đã xuất."], ["Tệp và thư mục", "Nhập PDF/hình ảnh và xuất tệp."], ["Vị trí", "Chỉ dùng cho văn bản vị trí tùy chọn trong camera watermark."], ["Sinh trắc học / khóa app", "Do hệ thống xử lý cục bộ khi bật khóa app."]] } },
-            { heading: "Dịch ảnh cục bộ", paragraphs: ["Dịch ảnh chỉ dùng văn bản OCR cục bộ và bảng thuật ngữ tích hợp. Không có khóa API dịch trực tuyến hoặc endpoint mạng dịch."] },
-            { heading: "Thanh toán", paragraphs: ["ScanAce là ứng dụng tải trả phí một lần trên App Store. Không có đăng ký, mua trong app, khôi phục mua hàng hoặc thanh toán do nhà phát triển xử lý. Apple xử lý mua hàng, hoàn tiền, thuế, giá khu vực và Family Sharing."] },
-            { heading: "Hỗ trợ, chia sẻ và xóa", paragraphs: ["Email hỗ trợ chỉ chứa thông tin bạn gửi. Bạn kiểm soát việc chia sẻ bên ngoài. Có thể xóa tài liệu và tệp xuất trong app, Finder hoặc Files."] }
-          ],
-          links: [{ label: "Hỗ trợ", href: "../Support/index.html" }, { label: "Thông tin xếp hạng độ tuổi", href: "../AgeRating/index.html" }]
-        },
-        th: {
-          metaTitle: "นโยบายความเป็นส่วนตัวของ ScanAce",
-          description: "นโยบายความเป็นส่วนตัวของ ScanAce แอปสแกนเอกสาร OCR PDF และเวิร์กโฟลว์เอกสารที่เน้นการประมวลผลในเครื่อง",
-          eyebrow: "ScanAce สำหรับ iPhone, iPad และ Mac",
-          title: "นโยบายความเป็นส่วนตัว",
-          updated: "อัปเดตล่าสุด: 22 มิถุนายน 2026",
-          intro: "ScanAce เป็นแอปที่เน้นการทำงานในเครื่องสำหรับสแกนเอกสาร OCR แก้ไข PDF ส่งออก และจัดการเวิร์กโฟลว์เอกสาร นโยบายนี้อธิบายการจัดเก็บในเครื่อง สิทธิ์ การสนับสนุน และการแปลเสริม",
-          notice: "สรุป: ScanAce ไม่ต้องใช้บัญชี ไม่มี SDK โฆษณาหรือ SDK ติดตามของบุคคลที่สาม และไม่อัปโหลดเอกสารไปยังเซิร์ฟเวอร์ของผู้พัฒนา แอปเป็นการดาวน์โหลดแบบชำระเงินบน App Store ไม่ใช่การสมัครสมาชิก",
-          sections: [
-            { heading: "ข้อมูลที่เราเก็บ", paragraphs: ["เวอร์ชันปัจจุบันไม่เก็บ ขาย หรือแบ่งปันข้อมูลส่วนบุคคลผ่านบริการออนไลน์ของผู้พัฒนา ไม่มีบัญชี คลาวด์ซิงค์ โฆษณา การวิเคราะห์บุคคลที่สาม หรือ SDK ติดตาม"] },
-            { heading: "ข้อมูลในเครื่อง", paragraphs: ["เอกสาร รูปภาพ หน้าที่สแกน ข้อความ OCR ภาพขนาดย่อ คำอธิบายประกอบ ลายเซ็น ลายน้ำ โฟลเดอร์ แท็ก ดัชนีค้นหา ประวัติส่งออก การตั้งค่า และแคชชั่วคราวจะอยู่ในเครื่องหรือในตำแหน่งที่คุณเลือก"] },
-            { heading: "สิทธิ์", table: { headers: ["สิทธิ์", "วัตถุประสงค์"], rows: [["กล้อง", "สแกนเอกสาร ใบเสร็จ บัตร ไวท์บอร์ด QR และหน้ากล้องลายน้ำ"], ["รูปภาพ", "นำเข้ารูปภาพหรือบันทึกรูปที่ส่งออก"], ["ไฟล์และโฟลเดอร์", "นำเข้า PDF/รูปภาพ และส่งออกไฟล์"], ["ตำแหน่ง", "ใช้เฉพาะข้อความตำแหน่งเสริมในกล้องลายน้ำ"], ["ชีวมิติ / ล็อกแอป", "ระบบประมวลผลในเครื่องเมื่อเปิดล็อกแอป"]] } },
-            { heading: "การแปลภาพในเครื่อง", paragraphs: ["การแปลภาพใช้เฉพาะข้อความ OCR ในเครื่องและอภิธานศัพท์ในตัว ไม่มีการตั้งค่า API key แปลภาษาออนไลน์หรือ endpoint เครือข่ายแปลภาษา"] },
-            { heading: "การชำระเงิน", paragraphs: ["ScanAce เป็นแอปดาวน์โหลดแบบชำระเงินครั้งเดียวบน App Store ไม่มีการสมัครสมาชิก การซื้อในแอป การกู้คืนการซื้อ หรือการชำระเงินที่ผู้พัฒนาดำเนินการ Apple จัดการการซื้อ การคืนเงิน ภาษี ราคาแต่ละภูมิภาค และ Family Sharing"] },
-            { heading: "การสนับสนุน การแชร์ และการลบ", paragraphs: ["อีเมลสนับสนุนมีเฉพาะข้อมูลที่คุณส่ง คุณควบคุมการแชร์ภายนอกเอง สามารถลบเอกสารและไฟล์ที่ส่งออกได้ในแอป Finder หรือ Files"] }
-          ],
-          links: [{ label: "การสนับสนุน", href: "../Support/index.html" }, { label: "ข้อมูลการจัดเรตอายุ", href: "../AgeRating/index.html" }]
+    (() => {
+      const data = JSON.parse(document.getElementById('page-data').textContent)
+      const key = 'scanace-page-language'
+      const codes = data.languages.map(item => item.code)
+      const valid = value => codes.includes(value)
+      const picker = document.getElementById('language')
+      const text = (query, value) => { document.querySelector(query).textContent = value }
+      for (const item of data.languages) picker.add(new Option(item.label, item.code))
+      function detect() {
+        const query = new URLSearchParams(location.search).get('lang')
+        if (valid(query)) return query
+        try {
+          const saved = localStorage.getItem(key)
+          if (valid(saved)) return saved
+        } catch {}
+        for (const language of navigator.languages || [navigator.language]) {
+          const parts = language.toLowerCase().split(/[-_]/)
+          if (parts[0] === 'zh') {
+            if (parts.includes('hans')) return 'zh-Hans'
+            return parts.some(p => ['tw','hk','mo','hant'].includes(p)) ? 'zh-Hant' : 'zh-Hans'
+          }
+          if (valid(parts[0])) return parts[0]
+        }
+        return data.defaultLanguage
+      }
+      function render(code) {
+        const copy = data.content[code]
+        const ui = data.ui[code]
+        document.documentElement.lang = code
+        document.documentElement.dir = 'ltr'
+        document.title = copy.title.includes(ui.brand) ? copy.title : copy.title + ' · ' + ui.brand
+        document.querySelector('meta[name=description]').content = copy.description
+        text('#brand',ui.brand)
+        text('.meta span',ui.brand + ' 2.2')
+        text('time',ui.date)
+        text('h1',copy.title)
+        text('.intro',copy.summary)
+        text('.contact span',ui.contact)
+        text('#toc',ui.contents)
+        text('.top',ui.top)
+        picker.value = code
+        picker.setAttribute('aria-label',ui.language)
+        picker.hidden = false
+        document.getElementById('pages').setAttribute('aria-label',ui.brand)
+        for (const link of document.querySelectorAll('[data-page]')) link.textContent = ui[link.dataset.page]
+        for (const link of document.querySelectorAll('header a')) {
+          const url = new URL(link.href)
+          url.searchParams.set('lang',code)
+          link.href = url.href
+        }
+        for (const section of copy.sections) {
+          text('#' + section.id + ' h2', section.heading)
+          text('#' + section.id + ' p', section.body)
+          text('#anchors [href="#' + section.id + '"]',section.heading)
         }
       }
-    };
+      picker.addEventListener('change', () => {
+        const language = picker.value
+        if (!valid(language)) return
+        try { localStorage.setItem(key,language) } catch {}
+        const url = new URL(location.href)
+        if (url.searchParams.has('lang')) {
+          url.searchParams.set('lang',language)
+          try { history.replaceState(null,'',url.href) } catch {}
+        }
+        render(language)
+      })
+      render(detect())
+    })()
   </script>
-  <script src="../assets/localized-page.js"></script>
 </body>
 </html>
