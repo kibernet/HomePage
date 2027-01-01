@@ -9,7 +9,12 @@
     :root{color-scheme:dark light;--bg:#0e1118;--panel:rgba(18,24,34,.92);--panel-soft:rgba(24,32,44,.78);--text:#f8fafc;--muted:#cbd5e1;--quiet:#94a3b8;--line:rgba(148,163,184,.24);--accent:#5eead4;--accent-2:#f7c66a;--shadow:rgba(0,0,0,.34)}
     @media (prefers-color-scheme:light){:root{--bg:#f7fafc;--panel:rgba(255,255,255,.96);--panel-soft:rgba(248,250,252,.92);--text:#111827;--muted:#334155;--quiet:#64748b;--line:rgba(15,23,42,.14);--accent:#0f766e;--accent-2:#9a6700;--shadow:rgba(15,23,42,.12)}}
     *{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;line-height:1.65;letter-spacing:0;color:var(--text);background:linear-gradient(135deg,var(--bg) 0%,#121826 55%,#0a1018 100%)}@media (prefers-color-scheme:light){body{background:linear-gradient(135deg,#f8fafc 0%,#eef5f6 58%,#f7fafc 100%)}}
-    .page{width:min(1040px,calc(100% - 40px));margin:0 auto;padding:40px 0}.shell{border:1px solid var(--line);border-radius:16px;background:var(--panel);box-shadow:0 28px 88px var(--shadow);overflow:hidden}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;border-bottom:1px solid var(--line);background:var(--panel-soft)}.brand{display:inline-flex;align-items:center;gap:10px;min-width:max-content;color:var(--text);text-decoration:none;font-weight:760}.mark{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border:1px solid color-mix(in srgb,var(--accent) 44%,transparent);border-radius:8px;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);font-size:.82rem;font-weight:820}.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px}.nav a,.language-control{border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.04);color:var(--muted);text-decoration:none;font-size:.94rem}.nav a{padding:7px 10px}.nav a[aria-current=page]{color:var(--text);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:color-mix(in srgb,var(--accent) 11%,transparent)}.language-control{display:inline-flex;align-items:center;gap:8px;padding:6px 8px}.language-control label{color:var(--quiet);font-size:.88rem;white-space:nowrap}.language-control select{min-width:176px;border:0;outline:0;background:transparent;color:var(--text);font:inherit;font-size:.94rem}.language-control option{color:#111827;background:#fff}.content{padding:44px}h1,h2,h3{line-height:1.15;letter-spacing:0}h1{margin:0 0 12px;font-size:2.7rem;font-weight:780}h2{margin:34px 0 12px;font-size:1.23rem;font-weight:740}p,li,td,th{color:var(--muted);font-size:1rem;overflow-wrap:anywhere}p{margin:0 0 14px}ul{margin:10px 0 0;padding-left:1.25rem}.eyebrow{margin:0 0 24px;color:var(--accent);font-weight:760}.updated{color:var(--quiet);font-size:.95rem}.intro{font-size:1.05rem}.rating{display:inline-flex;margin:10px 0 12px;padding:10px 14px;border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));border-radius:8px;background:color-mix(in srgb,var(--accent) 11%,transparent);color:var(--text);font-size:1.15rem;font-weight:780}.notice{margin:24px 0;padding:16px 18px;border:1px solid var(--line);border-radius:8px;background:var(--panel-soft)}.notice p{margin:0}.table-wrap{width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel-soft)}table{width:100%;border-collapse:collapse;min-width:620px}th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}th{color:var(--text);font-weight:720;background:rgba(255,255,255,.04)}.link-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.pill{display:inline-flex;align-items:center;padding:8px 11px;border:1px solid var(--line);border-radius:8px;background:var(--panel-soft);color:var(--text);text-decoration:none}a{color:var(--accent);overflow-wrap:anywhere}@media (max-width:760px){.page{width:min(100% - 24px,1040px);padding:18px 0}.topbar{align-items:stretch;flex-direction:column}.nav{justify-content:flex-start}.language-control{width:100%;justify-content:space-between}.language-control select{min-width:0;width:100%}.content{padding:26px 20px}h1{font-size:2.1rem}}
+    .page{width:min(1040px,calc(100% - 40px));margin:0 auto;padding:40px 0}.shell{border:1px solid var(--line);border-radius:16px;background:var(--panel);box-shadow:0 28px 88px var(--shadow);overflow:hidden}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;border-bottom:1px solid var(--line);background:var(--panel-soft)}.brand{display:inline-flex;align-items:center;gap:10px;min-width:max-content;color:var(--text);text-decoration:none;font-weight:760}.mark{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border:1px solid color-mix(in srgb,var(--accent) 44%,transparent);border-radius:8px;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);font-size:.82rem;font-weight:820}.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px}.nav a,.language-control{border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.04);color:var(--muted);text-decoration:none;font-size:.94rem}.nav a{padding:7px 10px}.nav a[aria-current=page]{color:var(--text);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:color-mix(in srgb,var(--accent) 11%,transparent)}.language-control{display:inline-flex;align-items:center;gap:8px;padding:6px 8px}.language-control label{color:var(--quiet);font-size:.88rem;white-space:nowrap}.language-control select{min-width:176px;border:0;outline:0;background:transparent;color:var(--text);font:inherit;font-size:.94rem}.language-control option{color:#111827;background:#fff}.content{padding:44px}h1,h2,h3{line-height:1.15;letter-spacing:0}h1{margin:0 0 12px;font-size:2.7rem;font-weight:780}h2{margin:34px 0 12px;font-size:1.23rem;font-weight:740}p,li,td,th{color:var(--muted);font-size:1rem;overflow-wrap:anywhere}p{margin:0 0 14px}ul{margin:10px 0 0;padding-left:1.25rem}.eyebrow{margin:0 0 24px;color:var(--accent);font-weight:760}.updated{color:var(--quiet);font-size:.95rem}.intro{font-size:1.05rem}.rating{display:inline-flex;margin:10px 0 12px;padding:10px 14px;border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));border-radius:8px;background:color-mix(in srgb,var(--accent) 11%,transparent);color:var(--text);font-size:1.15rem;font-weight:780}.notice{margin:24px 0;padding:16px 18px;border:1px solid var(--line);border-radius:8px;background:var(--panel-soft)}.notice p{margin:0}.table-wrap{width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel-soft)}table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}th{color:var(--text);font-weight:720;background:rgba(255,255,255,.04)}.link-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.pill{display:inline-flex;align-items:center;padding:8px 11px;border:1px solid var(--line);border-radius:8px;background:var(--panel-soft);color:var(--text);text-decoration:none}a{color:var(--accent);overflow-wrap:anywhere}@media (max-width:760px){.page{width:min(100% - 24px,1040px);padding:18px 0}.topbar{align-items:stretch;flex-direction:column}.nav{justify-content:flex-start}.language-control{width:100%;justify-content:space-between}.language-control select{min-width:0;width:100%}.content{padding:26px 20px}h1{font-size:2.1rem}}
+    th,td{overflow-wrap:anywhere;hyphens:auto}
+    th:first-child{width:70%}
+    a:focus-visible,.language-control select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    .topbar{flex-wrap:wrap}
+    @media(max-width:520px){th,td{padding:9px 8px}th:first-child{width:64%}}
   </style>
 </head>
 <body>
@@ -23,7 +28,14 @@
         <span class="language-control"><label id="language-label" for="language-select">Language</label><select id="language-select"></select></span>
       </nav>
     </header>
-    <main id="localized-content" class="content" role="main"></main>
+    <main id="localized-content" class="content" role="main">
+      <noscript>
+        <h1>Age Rating Information</h1>
+        <p>Expected App Store age rating: 4+. The final rating depends on Apple’s review.</p>
+        <p>ScreenSplitAssist processes visible window information locally. The Mac App Store candidate uses Shortcuts Events with Automation permission. Direct downloads use Accessibility permission.</p>
+        <a href="../Privacy/index.html">Privacy Policy</a> · <a href="../Support/index.html">Support</a>
+      </noscript>
+    </main>
   </div></div>
   <script type="application/json" id="page-data">
 
@@ -686,11 +698,13 @@
       const alias = {"zh-cn":"zh-Hans","zh-sg":"zh-Hans","zh-hans":"zh-Hans","zh-tw":"zh-Hant","zh-hk":"zh-Hant","zh-mo":"zh-Hant","zh-hant":"zh-Hant"};
       const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[char]));
       const resolveLanguage = () => {
-        const stored = localStorage.getItem(storageKey);
+        let stored;
+        try { stored = localStorage.getItem(storageKey); } catch { /* Storage may be blocked. */ }
         if (supported.includes(stored)) return stored;
         for (const raw of navigator.languages || [navigator.language]) {
           const normalized = String(raw || "").toLowerCase();
           if (alias[normalized]) return alias[normalized];
+          if (/^zh[-_](hant|tw|hk|mo)([-_]|$)/.test(normalized)) return "zh-Hant";
           const base = normalized.split("-")[0];
           if (supported.includes(base)) return base;
           if (base === "zh") return "zh-Hans";
@@ -718,7 +732,7 @@
           <div class="rating">${escapeHtml(content.rating)}</div>
           <div class="notice"><p>${escapeHtml(content.notice)}</p></div>
           ${content.sections.map((section) => {
-            const table = section.rows ? `<div class="table-wrap"><table><thead><tr>${section.columns.map((column) => `<th>${escapeHtml(column)}</th>`).join("")}</tr></thead><tbody>${section.rows.map((row) => `<tr><td>${escapeHtml(row.category)}</td><td>${escapeHtml(row.status)}</td></tr>`).join("")}</tbody></table></div>` : "";
+            const table = section.rows ? `<div class="table-wrap"><table><thead><tr>${section.columns.map((column) => `<th scope="col">${escapeHtml(column)}</th>`).join("")}</tr></thead><tbody>${section.rows.map((row) => `<tr><td>${escapeHtml(row.category)}</td><td>${escapeHtml(row.status)}</td></tr>`).join("")}</tbody></table></div>` : "";
             const paragraphs = section.paragraphs ? section.paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("") : "";
             const bullets = section.bullets ? `<ul>${section.bullets.map((bullet) => `<li>${escapeHtml(bullet)}</li>`).join("")}</ul>` : "";
             return `<section><h2>${escapeHtml(section.heading)}</h2>${table}${paragraphs}${bullets}</section>`;
@@ -736,7 +750,7 @@
       select.value = initial;
       render(initial);
       select.addEventListener("change", () => {
-        localStorage.setItem(storageKey, select.value);
+        try { localStorage.setItem(storageKey, select.value); } catch { /* Apply for this visit. */ }
         render(select.value);
       });
     })();
