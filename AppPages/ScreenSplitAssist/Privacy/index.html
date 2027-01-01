@@ -1,15 +1,29 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ScreenSplitAssist Privacy Policy</title>
-  <meta name="description" content="Privacy policy for ScreenSplitAssist, an automatic Mac window layout app that does not collect personal data.">
+  <meta name="description" content="How ScreenSplitAssist arranges windows on your Mac and what you control.">
   <style>
     :root{color-scheme:dark light;--bg:#0e1118;--panel:rgba(18,24,34,.92);--panel-soft:rgba(24,32,44,.78);--text:#f8fafc;--muted:#cbd5e1;--quiet:#94a3b8;--line:rgba(148,163,184,.24);--accent:#5eead4;--accent-2:#f7c66a;--shadow:rgba(0,0,0,.34)}
     @media (prefers-color-scheme:light){:root{--bg:#f7fafc;--panel:rgba(255,255,255,.96);--panel-soft:rgba(248,250,252,.92);--text:#111827;--muted:#334155;--quiet:#64748b;--line:rgba(15,23,42,.14);--accent:#0f766e;--accent-2:#9a6700;--shadow:rgba(15,23,42,.12)}}
     *{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;line-height:1.65;letter-spacing:0;color:var(--text);background:linear-gradient(135deg,var(--bg) 0%,#121826 55%,#0a1018 100%)}@media (prefers-color-scheme:light){body{background:linear-gradient(135deg,#f8fafc 0%,#eef5f6 58%,#f7fafc 100%)}}
     .page{width:min(1040px,calc(100% - 40px));margin:0 auto;padding:40px 0}.shell{border:1px solid var(--line);border-radius:16px;background:var(--panel);box-shadow:0 28px 88px var(--shadow);overflow:hidden}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;border-bottom:1px solid var(--line);background:var(--panel-soft)}.brand{display:inline-flex;align-items:center;gap:10px;min-width:max-content;color:var(--text);text-decoration:none;font-weight:760}.mark{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border:1px solid color-mix(in srgb,var(--accent) 44%,transparent);border-radius:8px;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);font-size:.82rem;font-weight:820}.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px}.nav a,.language-control{border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.04);color:var(--muted);text-decoration:none;font-size:.94rem}.nav a{padding:7px 10px}.nav a[aria-current=page]{color:var(--text);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:color-mix(in srgb,var(--accent) 11%,transparent)}.language-control{display:inline-flex;align-items:center;gap:8px;padding:6px 8px}.language-control label{color:var(--quiet);font-size:.88rem;white-space:nowrap}.language-control select{min-width:176px;border:0;outline:0;background:transparent;color:var(--text);font:inherit;font-size:.94rem}.language-control option{color:#111827;background:#fff}.content{padding:44px}h1,h2{line-height:1.15;letter-spacing:0}h1{margin:0 0 12px;font-size:2.7rem;font-weight:780}h2{margin:34px 0 12px;font-size:1.23rem;font-weight:740}p,li{color:var(--muted);font-size:1rem;overflow-wrap:anywhere}p{margin:0 0 14px}ul{margin:10px 0 0;padding-left:1.25rem}.eyebrow{margin:0 0 24px;color:var(--accent);font-weight:760}.updated{color:var(--quiet);font-size:.95rem}.intro{font-size:1.05rem}.notice{margin:24px 0;padding:16px 18px;border:1px solid var(--line);border-radius:8px;background:var(--panel-soft)}.notice p{margin:0}.link-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.pill{display:inline-flex;align-items:center;padding:8px 11px;border:1px solid var(--line);border-radius:8px;background:var(--panel-soft);color:var(--text);text-decoration:none}a{color:var(--accent);overflow-wrap:anywhere}@media (max-width:760px){.page{width:min(100% - 24px,1040px);padding:18px 0}.topbar{align-items:stretch;flex-direction:column}.nav{justify-content:flex-start}.language-control{width:100%;justify-content:space-between}.language-control select{min-width:0;width:100%}.content{padding:26px 20px}h1{font-size:2.1rem}}
+    a:focus-visible, .language-control select:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
+    .topbar { flex-wrap: wrap }
+    h1, h2, h3 { overflow-wrap: anywhere; line-height: 1.25 }
+    h2 { scroll-margin-top: 1.25rem; padding-top: 1.4rem; border-top: 1px solid var(--line) }
+    h2:target, li::marker, .pill:hover, .nav a:hover { color: var(--accent) }
+    .notice { border-left: 4px solid var(--accent) }
+    .content { max-width: 56rem; margin-inline: auto }
+    .topics { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem }
+    .topics a { padding: .3rem 0; text-underline-offset: .3em }
+    ol { padding-inline-start: 1.5rem }
+    li { padding-inline-start: .35rem }
+    li + li { margin-top: .7rem }
+    .faq h3, .faq p { margin: .3rem 0 }
+    @media (max-width: 420px) { .topbar { padding: 14px } .content { padding: 20px 14px } .nav { min-width: 0 } }
   </style>
 </head>
 <body>
@@ -23,10 +37,16 @@
         <span class="language-control"><label id="language-label" for="language-select">Language</label><select id="language-select"></select></span>
       </nav>
     </header>
-    <main id="localized-content" class="content" role="main"></main>
+    <main id="localized-content" class="content" role="main">
+      <noscript>
+        <h1>Privacy Policy</h1>
+        <p>ScreenSplitAssist does not collect personal data. It does not operate a remote service and does not include third-party tracking or analytics SDKs. No account is required.</p>
+        <p>Mac App Store candidate · You confirm the import of ScreenSplitAssist Layout in Shortcuts. To verify and run it, the app requests Automation access to Shortcuts Events via Apple Events. ScreenSplitAssist requests neither Accessibility nor Screen Recording.</p>
+        <a href="mailto:kibernet@sina.com">kibernet@sina.com</a>
+      </noscript>
+    </main>
   </div></div>
   <script type="application/json" id="page-data">
-
 {
   "defaultLanguage": "en",
   "languages": [
@@ -140,568 +160,424 @@
   "content": {
     "zh-Hans": {
       "metaTitle": "ScreenSplitAssist 隐私政策",
-      "description": "ScreenSplitAssist / 窗格大师隐私政策：自动窗口布局工具，不收集个人数据。",
-      "eyebrow": "ScreenSplitAssist / 窗格大师 for Mac",
+      "description": "了解 ScreenSplitAssist 如何在 Mac 上排列窗口，以及你可以管理哪些数据和权限。",
+      "eyebrow": "ScreenSplitAssist · Mac",
       "title": "隐私政策",
-      "updated": "最后更新日期：2026 年 7 月 10 日",
-      "intro": "ScreenSplitAssist 是一款 macOS 自动窗口布局工具。用户安装 App 内置的 Apple 快捷指令后，可以自动移动和缩放最前面的可见窗口。",
-      "notice": "摘要：ScreenSplitAssist 不收集个人数据，不需要账号或网络访问，也不申请辅助功能、屏幕录制或 Apple Events 权限。窗口操作由 Apple 快捷指令在设备本地执行。",
+      "updated": "更新于 2027 年 1 月 1 日",
+      "intro": "了解 ScreenSplitAssist 如何在 Mac 上排列窗口，以及你可以管理哪些数据和权限。",
+      "notice": "ScreenSplitAssist 不收集个人数据，无需注册账号。我们不运营远程服务，应用也未集成第三方跟踪或分析工具。",
       "sections": [
         {
-          "heading": "我们收集的数据",
+          "id": "local-data",
+          "heading": "保留在 Mac 上的数据",
           "paragraphs": [
-            "1.0 版本不会通过开发者运营的在线服务收集、出售或共享个人数据。应用不会向开发者服务器发送标识符、联系方式、使用分析、崩溃分析、窗口信息、屏幕内容或诊断数据。"
+            "为预览、匹配和移动可见窗口，应用会使用应用名称与标识符、进程与窗口 ID、系统允许读取的窗口标题、显示器信息以及窗口的位置和大小。应用不会截取屏幕或读取文档内容。",
+            "偏好设置、快捷键和模板保存在本机。保存工作区时，还可能记录窗口标题、应用名称与标识符、显示器标识及窗口位置。标题可能包含文件名。你可以在侧边栏删除已保存的模板和工作区。"
           ]
         },
         {
-          "heading": "本机保存的数据",
+          "id": "permissions",
+          "heading": "两个版本分别需要哪些权限",
           "paragraphs": [
-            "以下数据只保存在用户的 Mac 本机，用于计算和复用自动布局。"
-          ],
-          "bullets": [
-            "布局预设选择、自定义分屏比例和窗口间距。",
-            "保存的布局区域、模板名称、显示器选择、全局快捷键状态和界面语言。",
-            "应用状态信息，例如是否完成首次设置或打开过快捷指令安装页。"
+            "Mac App Store 候选版 · 由你在“快捷指令”中确认导入 ScreenSplitAssist Layout。为验证和运行该指令，应用通过 Apple Events 请求控制 Shortcuts Events 的“自动化”权限。ScreenSplitAssist 不申请“辅助功能”或“屏幕录制”权限。",
+            "验证只发送协议版本和测试标记。排列时会额外发送应用名称、窗口数量、序号、原始和目标位置与大小。快捷指令返回执行状态。请求不含窗口标题或标识符。",
+            "直接下载版 · 通过“辅助功能”读取和调整窗口，无需快捷指令或屏幕录制。可在“系统设置 → 隐私与安全性”中的“自动化”或“辅助功能”撤销相应授权。已导入的指令可在“快捷指令”中单独删除。"
           ]
         },
         {
-          "heading": "不会访问的内容",
+          "id": "contact",
+          "heading": "数据分享与支持",
           "paragraphs": [
-            "ScreenSplitAssist 本体不接收其他 App 的窗口标题、应用名称、窗口内容、截图或文件。Apple 快捷指令只在设备本地处理可见窗口，并向 App 返回完成状态和数量。"
-          ]
-        },
-        {
-          "heading": "权限和网络",
-          "paragraphs": [
-            "当前 Mac App Store 版本不请求辅助功能、屏幕录制、Apple Events、相机、麦克风、位置或联系人权限。首次使用需要用户在 Apple“快捷指令”中确认添加内置快捷指令；核心功能不需要联网。"
-          ]
-        },
-        {
-          "heading": "支持请求",
-          "paragraphs": [
-            "如果你通过 kibernet@sina.com 联系支持，我们只会收到你主动发送的信息。请不要发送密码、私钥、机密文件或私人内容；截图中如有隐私信息请先打码。"
-          ]
-        },
-        {
-          "heading": "儿童隐私",
-          "paragraphs": [
-            "ScreenSplitAssist 是通用生产力工具，不面向儿童，也不会故意收集儿童或其他用户的信息。"
-          ]
-        },
-        {
-          "heading": "变更和联系",
-          "paragraphs": [
-            "如果本政策发生变化，更新后的版本会发布在本页面并更新日期。隐私问题可发送至 kibernet@sina.com。"
+            "应用不会将窗口标题、应用列表、模板、工作区快照或其他数据上传至服务器。复制诊断信息只会写入剪贴板。主动发送支持邮件时，我们会收到你的邮箱地址和邮件内容，用于处理你的请求。请在发送前检查内容。如有隐私问题或希望删除已发送的信息，请通过邮件联系。",
+            "如果浏览器允许，本页会在本地记住你选择的语言。清除此网站的数据即可移除这项偏好。"
           ]
         }
       ],
       "links": [
         {
-          "label": "支持",
-          "href": "../Support/index.html"
+          "label": "kibernet@sina.com",
+          "href": "mailto:kibernet@sina.com"
         },
         {
-          "label": "适龄信息",
-          "href": "../AgeRating/index.html"
+          "label": "支持",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/Support/index.html"
+        },
+        {
+          "label": "适龄",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/AgeRating/index.html"
         }
       ]
     },
     "zh-Hant": {
       "metaTitle": "ScreenSplitAssist 隱私權政策",
-      "description": "ScreenSplitAssist / 窗格大師隱私權政策：自動視窗佈局工具，不收集個人資料。",
-      "eyebrow": "ScreenSplitAssist / 窗格大師 for Mac",
+      "description": "瞭解 ScreenSplitAssist 如何在 Mac 上排列視窗，以及你能管理哪些資料與權限。",
+      "eyebrow": "ScreenSplitAssist · Mac",
       "title": "隱私權政策",
-      "updated": "最後更新日期：2026 年 7 月 10 日",
-      "intro": "ScreenSplitAssist 是 macOS 自動視窗佈局工具。使用者安裝 App 內建的 Apple 捷徑後，可自動移動並調整最前方可見視窗的大小。",
-      "notice": "摘要：ScreenSplitAssist 不收集個人資料，不需要帳號或網路存取，也不要求輔助使用、螢幕錄製或 Apple Events 權限。視窗操作由 Apple 捷徑在裝置本機執行。",
+      "updated": "更新於 2027 年 1 月 1 日",
+      "intro": "瞭解 ScreenSplitAssist 如何在 Mac 上排列視窗，以及你能管理哪些資料與權限。",
+      "notice": "ScreenSplitAssist 不收集個人資料，也無須註冊帳號。我們不營運遠端服務，App 也未整合第三方追蹤或分析工具。",
       "sections": [
         {
-          "heading": "我們收集的資料",
+          "id": "local-data",
+          "heading": "保留在 Mac 上的資料",
           "paragraphs": [
-            "1.0 版本不會透過開發者營運的線上服務收集、出售或分享個人資料。應用程式不會向開發者伺服器傳送識別碼、聯絡資訊、使用分析、崩潰分析、視窗資訊、螢幕內容或診斷資料。"
+            "為預覽、比對和移動可見的視窗，App 會使用 App 名稱與識別碼、程序與視窗 ID、系統提供的視窗標題、顯示器資訊以及視窗的位置與大小。App 不會擷取螢幕畫面或讀取文件內容。",
+            "偏好設定、快速鍵與樣板都儲存在本機。儲存工作區時，可能會一併記錄視窗標題、App 名稱與識別碼、顯示器識別碼和視窗位置。標題可能包含檔名。你可以在側邊欄刪除已儲存的樣板與工作區。"
           ]
         },
         {
-          "heading": "本機儲存的資料",
+          "id": "permissions",
+          "heading": "各版本使用的權限",
           "paragraphs": [
-            "以下資料只儲存在使用者的 Mac 本機，用於計算和重複使用自動佈局。"
-          ],
-          "bullets": [
-            "佈局預設選擇、自訂分屏比例和視窗間距。",
-            "儲存的佈局區域、模板名稱、顯示器選擇、全域快捷鍵狀態和介面語言。",
-            "應用程式狀態資訊，例如是否完成首次設定或開啟過捷徑安裝頁面。"
+            "Mac App Store 候選版本 · 由你在「捷徑」中確認匯入 ScreenSplitAssist Layout。為驗證與執行捷徑，App 透過 Apple Events 要求控制 Shortcuts Events 的「自動化」權限。ScreenSplitAssist 不要求「輔助使用」或「螢幕錄製」權限。",
+            "驗證時只傳送通訊協定版本和測試標記。排列時會另傳送 App 名稱、視窗數量、序號、原始和目標位置與大小。捷徑會回傳執行狀態。要求中不含視窗標題或識別碼。",
+            "直接下載版 · 透過「輔助使用」讀取及調整視窗，不需捷徑或螢幕錄製。你可以在「系統設定 → 隱私權與安全性」的「自動化」或「輔助使用」撤銷相應的授權。已匯入的捷徑可在「捷徑」中另外刪除。"
           ]
         },
         {
-          "heading": "不會存取的內容",
+          "id": "contact",
+          "heading": "資料分享與支援",
           "paragraphs": [
-            "ScreenSplitAssist 本體不接收其他 App 的視窗標題、App 名稱、視窗內容、截圖或檔案。Apple 捷徑只在裝置本機處理可見視窗，並向 App 傳回完成狀態和數量。"
-          ]
-        },
-        {
-          "heading": "權限和網路",
-          "paragraphs": [
-            "目前 Mac App Store 版本不要求輔助使用、螢幕錄製、Apple Events、相機、麥克風、位置或聯絡人權限。首次使用需要在 Apple「捷徑」中確認加入內建捷徑；核心功能不需要網路連線。"
-          ]
-        },
-        {
-          "heading": "支援請求",
-          "paragraphs": [
-            "如果你透過 kibernet@sina.com 聯絡支援，我們只會收到你主動傳送的資訊。請不要傳送密碼、私鑰、機密檔案或私人內容；截圖中如有隱私資訊請先遮蔽。"
-          ]
-        },
-        {
-          "heading": "兒童隱私",
-          "paragraphs": [
-            "ScreenSplitAssist 是通用生產力工具，不面向兒童，也不會故意收集兒童或其他使用者的資訊。"
-          ]
-        },
-        {
-          "heading": "變更和聯繫",
-          "paragraphs": [
-            "如果本政策發生變化，更新後的版本會發布在本頁面並更新日期。隱私問題可寄至 kibernet@sina.com。"
+            "App 不會將視窗標題、App 列表、樣板、工作區快照或其他資料上傳至伺服器。拷貝診斷資訊只會寫入剪貼板。主動寄送支援郵件時，我們會收到你的電子郵件地址及郵件內容，以便處理你的要求。寄出前請先檢查。如有隱私權疑問或希望刪除已寄出的資訊，請來信聯絡我們。",
+            "如果瀏覽器允許，本頁會在本機記住你選擇的語言。清除此網站的資料即可移除這項偏好。"
           ]
         }
       ],
       "links": [
         {
-          "label": "支援",
-          "href": "../Support/index.html"
+          "label": "kibernet@sina.com",
+          "href": "mailto:kibernet@sina.com"
         },
         {
-          "label": "適齡資訊",
-          "href": "../AgeRating/index.html"
+          "label": "支援",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/Support/index.html"
+        },
+        {
+          "label": "適齡",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/AgeRating/index.html"
         }
       ]
     },
     "en": {
       "metaTitle": "ScreenSplitAssist Privacy Policy",
-      "description": "Privacy policy for ScreenSplitAssist, an automatic Mac window layout app that does not collect personal data.",
-      "eyebrow": "ScreenSplitAssist / 窗格大师 for Mac",
+      "description": "How ScreenSplitAssist arranges windows on your Mac and what you control.",
+      "eyebrow": "ScreenSplitAssist · Mac",
       "title": "Privacy Policy",
-      "updated": "Last updated: July 10, 2026",
-      "intro": "ScreenSplitAssist is an automatic macOS window layout utility. After the user installs its bundled Apple Shortcut, it can move and resize the frontmost visible windows.",
-      "notice": "Summary: ScreenSplitAssist collects no personal data, requires no account or network access, and requests no Accessibility, Screen Recording, or Apple Events permission. Apple Shortcuts performs window operations locally on the device.",
+      "updated": "Updated January 1, 2027",
+      "intro": "How ScreenSplitAssist arranges windows on your Mac and what you control.",
+      "notice": "ScreenSplitAssist does not collect personal data. It does not operate a remote service and does not include third-party tracking or analytics SDKs. No account is required.",
       "sections": [
         {
-          "heading": "Data We Collect",
+          "id": "local-data",
+          "heading": "What stays on your Mac",
           "paragraphs": [
-            "Version 1.0 does not collect, sell, or share personal data through developer-operated online services. The app does not send identifiers, contact information, usage analytics, crash analytics, window information, screen contents, or diagnostics to developer servers."
+            "To preview, match and move visible windows, the app uses app names and identifiers, process and window IDs, available window titles, display details, positions and sizes. It does not capture the screen or read document contents.",
+            "Preferences, keyboard shortcuts and templates are stored locally. Saved workspaces can include titles, app names and identifiers, display identifiers and window positions. Titles may reveal document names. Delete saved templates and workspaces in the sidebar."
           ]
         },
         {
-          "heading": "Data Stored Locally",
+          "id": "permissions",
+          "heading": "Permissions by edition",
           "paragraphs": [
-            "The following data stays on the user’s Mac and is used only to calculate and reuse automatic layouts."
-          ],
-          "bullets": [
-            "Selected layout preset, custom split ratios, and window gap.",
-            "Saved layout regions, template names, display choice, global shortcut status, and interface language.",
-            "App state such as whether setup was completed or the Shortcut installation page was opened."
+            "Mac App Store candidate · You confirm the import of ScreenSplitAssist Layout in Shortcuts. To verify and run it, the app requests Automation access to Shortcuts Events via Apple Events. ScreenSplitAssist requests neither Accessibility nor Screen Recording.",
+            "Verification sends only a protocol version and a test flag. A layout request adds the app name, window count, window indexes and original and target bounds. The shortcut returns a status. Requests exclude titles and identifiers.",
+            "Direct download · The app uses Accessibility permission to read and adjust windows. It requires neither the shortcut nor Screen Recording. Revoke access in System Settings → Privacy & Security → Automation or Accessibility. Remove the shortcut separately in Shortcuts."
           ]
         },
         {
-          "heading": "Content the App Does Not Access",
+          "id": "contact",
+          "heading": "Sharing and support",
           "paragraphs": [
-            "ScreenSplitAssist itself does not receive window titles, app names, window contents, screenshots, or files from other apps. Apple Shortcuts processes visible windows locally and returns only completion status and a count."
-          ]
-        },
-        {
-          "heading": "Permissions and Network",
-          "paragraphs": [
-            "The current Mac App Store version does not request Accessibility, Screen Recording, Apple Events, camera, microphone, location, or contacts access. On first use, the user confirms adding the bundled Shortcut in Apple Shortcuts. Core features do not require network access."
-          ]
-        },
-        {
-          "heading": "Support Requests",
-          "paragraphs": [
-            "If you contact support at kibernet@sina.com, we receive only the information you choose to send. Do not send passwords, private keys, confidential files, or private content; redact screenshots if they contain private information."
-          ]
-        },
-        {
-          "heading": "Children’s Privacy",
-          "paragraphs": [
-            "ScreenSplitAssist is a general productivity utility. It is not directed to children and does not knowingly collect information from children or any other users."
-          ]
-        },
-        {
-          "heading": "Changes and Contact",
-          "paragraphs": [
-            "If this policy changes, the updated version will be posted on this page with a revised update date. Privacy questions can be sent to kibernet@sina.com."
+            "ScreenSplitAssist does not upload window titles, app lists, templates, snapshots, or other app data to a server. Copying diagnostics puts them on the clipboard. If you email support, we receive your address and what you send to help with your request. Review your message first. Email us with privacy or deletion requests.",
+            "This page remembers your language in browser storage when available. Clear this site’s data to remove the preference."
           ]
         }
       ],
       "links": [
         {
-          "label": "Support",
-          "href": "../Support/index.html"
+          "label": "kibernet@sina.com",
+          "href": "mailto:kibernet@sina.com"
         },
         {
-          "label": "Age Rating Information",
-          "href": "../AgeRating/index.html"
+          "label": "Support",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/Support/index.html"
+        },
+        {
+          "label": "Age Rating",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/AgeRating/index.html"
         }
       ]
     },
     "ja": {
       "metaTitle": "ScreenSplitAssist プライバシーポリシー",
-      "description": "個人データを収集しない自動ウインドウレイアウトApp、ScreenSplitAssistのプライバシーポリシーです。",
-      "eyebrow": "ScreenSplitAssist / 窗格大师 for Mac",
+      "description": "ScreenSplitAssist が Mac 上でウインドウを配置する仕組みと、データや権限の管理方法をご案内します。",
+      "eyebrow": "ScreenSplitAssist · Mac",
       "title": "プライバシーポリシー",
-      "updated": "最終更新日：2026年7月10日",
-      "intro": "ScreenSplitAssist は macOS 用の自動ウインドウレイアウトユーティリティです。同梱の Apple ショートカットを追加すると、手前の表示中ウインドウを自動で移動・サイズ変更できます。",
-      "notice": "概要：ScreenSplitAssist は個人データを収集せず、アカウントやネットワーク接続も不要です。アクセシビリティ、画面収録、Apple Events の権限は要求せず、ウインドウ操作は Apple ショートカットが端末内で実行します。",
+      "updated": "2027年1月1日更新",
+      "intro": "ScreenSplitAssist が Mac 上でウインドウを配置する仕組みと、データや権限の管理方法をご案内します。",
+      "notice": "個人データは収集しません。アカウントは不要です。リモートサービスを運用せず、サードパーティの追跡・分析 SDK も使用していません。",
       "sections": [
         {
-          "heading": "収集するデータ",
+          "id": "local-data",
+          "heading": "Mac に残るデータ",
           "paragraphs": [
-            "バージョン 1.0 は、開発者が運営するオンラインサービスを通じて個人データを収集、販売、共有しません。識別子、連絡先情報、使用状況分析、クラッシュ分析、ウインドウ情報、画面内容、診断情報を開発者サーバーへ送信しません。"
+            "表示中のウインドウのプレビュー、照合、移動には、アプリ名と識別子、プロセスとウインドウの ID、取得できるタイトル、ディスプレイ情報、位置とサイズを使います。画面の撮影や書類内容の読み取りは行いません。",
+            "設定、キーボードショートカット、テンプレートは Mac に保存します。ワークスペースには、タイトル、アプリ名と識別子、ディスプレイの識別子、位置が保存される場合があります。タイトルにファイル名が含まれることがあります。テンプレートとワークスペースはサイドバーから削除できます。"
           ]
         },
         {
-          "heading": "ローカルに保存されるデータ",
+          "id": "permissions",
+          "heading": "各バージョンの権限",
           "paragraphs": [
-            "次のデータはユーザーの Mac にのみ保存され、自動レイアウトの計算と再利用に使われます。"
-          ],
-          "bullets": [
-            "選択したレイアウトプリセット、カスタム分割比率、ウィンドウ間隔。",
-            "保存済みレイアウト領域、テンプレート名、ディスプレイ選択、グローバルショートカット状態、表示言語。",
-            "初期設定の完了やショートカット追加画面を開いたかどうかなどのApp状態。"
+            "Mac App Store リリース候補版 · 「ショートカット」で ScreenSplitAssist Layout の追加を確認します。検証と実行のため、Apple Events 経由で Shortcuts Events を制御する「オートメーション」の許可を求めます。ScreenSplitAssist はアクセシビリティや画面収録の許可を求めません。",
+            "検証時はプロトコルのバージョンとテスト用の印だけを送ります。配置時はアプリ名、ウインドウ数、順番、変更前後の位置とサイズを加えます。タイトルや識別子は送りません。ショートカットからは実行状況が返ります。",
+            "直接ダウンロード版 · ウインドウの確認と調整にアクセシビリティを使います。ショートカットと画面収録は不要です。「システム設定」→「プライバシーとセキュリティ」の「オートメーション」または「アクセシビリティ」で許可を取り消せます。追加したショートカットは別途削除できます。"
           ]
         },
         {
-          "heading": "アクセスしない内容",
+          "id": "contact",
+          "heading": "データの共有とサポート",
           "paragraphs": [
-            "ScreenSplitAssist 本体は、他のAppのウインドウタイトル、App名、ウインドウ内容、スクリーンショット、ファイルを受け取りません。Apple ショートカットが表示中ウインドウを端末内で処理し、完了状態と件数だけを返します。"
-          ]
-        },
-        {
-          "heading": "権限とネットワーク",
-          "paragraphs": [
-            "現在の Mac App Store 版は、アクセシビリティ、画面収録、Apple Events、カメラ、マイク、位置情報、連絡先アクセスを要求しません。初回のみ Apple ショートカットで同梱ショートカットの追加を確認します。主要機能にネットワーク接続は不要です。"
-          ]
-        },
-        {
-          "heading": "サポート依頼",
-          "paragraphs": [
-            "kibernet@sina.com に連絡した場合、受け取るのはユーザーが送信した情報のみです。パスワード、秘密鍵、機密ファイル、個人的な内容は送信しないでください。スクリーンショットに個人情報が含まれる場合は編集してください。"
-          ]
-        },
-        {
-          "heading": "子どものプライバシー",
-          "paragraphs": [
-            "ScreenSplitAssist は一般的な生産性ユーティリティであり、子ども向けではありません。子どもやその他のユーザーから意図的に情報を収集しません。"
-          ]
-        },
-        {
-          "heading": "変更と連絡先",
-          "paragraphs": [
-            "本ポリシーが変更された場合、更新日を記載した改訂版をこのページに掲載します。プライバシーに関する質問は kibernet@sina.com まで送信できます。"
+            "ウインドウのタイトル、アプリ一覧、テンプレート、スナップショットなどをサーバにアップロードしません。診断情報はクリップボードにコピーされます。お問い合わせの際は、返信のためメールアドレスとお送りいただいた内容を受け取ります。送信前にご確認ください。個人情報の照会や削除もメールで承ります。",
+            "ブラウザで許可されている場合、このページは選択した言語を端末に保存します。サイトデータを消去すると設定を削除できます。"
           ]
         }
       ],
       "links": [
         {
-          "label": "サポート",
-          "href": "../Support/index.html"
+          "label": "kibernet@sina.com",
+          "href": "mailto:kibernet@sina.com"
         },
         {
-          "label": "年齢制限情報",
-          "href": "../AgeRating/index.html"
+          "label": "サポート",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/Support/index.html"
+        },
+        {
+          "label": "年齢制限",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/AgeRating/index.html"
         }
       ]
     },
     "ko": {
       "metaTitle": "ScreenSplitAssist 개인정보 처리방침",
-      "description": "개인 데이터를 수집하지 않는 Mac 자동 창 레이아웃 앱 ScreenSplitAssist의 개인정보 처리방침입니다.",
-      "eyebrow": "ScreenSplitAssist / 窗格大师 for Mac",
+      "description": "ScreenSplitAssist가 Mac에서 윈도우를 정렬하는 방식과 데이터 및 권한 관리 방법을 알려 드립니다.",
+      "eyebrow": "ScreenSplitAssist · Mac",
       "title": "개인정보 처리방침",
-      "updated": "최종 업데이트: 2026년 7월 10일",
-      "intro": "ScreenSplitAssist는 macOS용 자동 창 레이아웃 유틸리티입니다. 번들 Apple 단축어를 추가하면 앞쪽의 보이는 창을 자동으로 이동하고 크기를 조절합니다.",
-      "notice": "요약: ScreenSplitAssist는 개인 데이터를 수집하지 않으며 계정이나 네트워크가 필요하지 않습니다. 손쉬운 사용, 화면 기록 또는 Apple Events 권한을 요청하지 않고, 창 작업은 Apple 단축어가 기기에서 로컬로 실행합니다.",
+      "updated": "2027년 1월 1일 업데이트",
+      "intro": "ScreenSplitAssist가 Mac에서 윈도우를 정렬하는 방식과 데이터 및 권한 관리 방법을 알려 드립니다.",
+      "notice": "개인 데이터를 수집하지 않으며 계정이 필요 없습니다. 원격 서비스를 운영하거나 타사 추적 및 분석 SDK를 사용하지 않습니다.",
       "sections": [
         {
-          "heading": "수집하는 데이터",
+          "id": "local-data",
+          "heading": "Mac에 남는 데이터",
           "paragraphs": [
-            "버전 1.0은 개발자가 운영하는 온라인 서비스를 통해 개인 데이터를 수집, 판매 또는 공유하지 않습니다. 식별자, 연락처 정보, 사용 분석, 충돌 분석, 창 정보, 화면 내용 또는 진단 정보를 개발자 서버로 보내지 않습니다."
+            "보이는 윈도우를 미리 보고 찾아서 옮기기 위해 앱 이름과 식별자, 프로세스 및 윈도우 ID, 확인 가능한 윈도우 제목, 디스플레이 정보, 위치와 크기를 사용합니다. 화면을 캡처하거나 문서 내용을 읽지 않습니다.",
+            "설정, 단축키, 템플릿은 Mac에 저장됩니다. 저장한 작업 공간에는 제목, 앱 이름과 식별자, 디스플레이 식별자와 위치가 포함될 수 있습니다. 제목에 파일 이름이 표시될 수 있습니다. 템플릿과 작업 공간은 사이드바에서 삭제하세요."
           ]
         },
         {
-          "heading": "로컬에 저장되는 데이터",
+          "id": "permissions",
+          "heading": "버전별 권한",
           "paragraphs": [
-            "다음 데이터는 사용자의 Mac에만 저장되며 자동 레이아웃을 계산하고 재사용하는 데 사용됩니다."
-          ],
-          "bullets": [
-            "선택한 레이아웃 프리셋, 사용자 지정 분할 비율 및 창 간격.",
-            "저장된 레이아웃 영역, 템플릿 이름, 디스플레이 선택, 전역 단축키 상태 및 인터페이스 언어.",
-            "초기 설정 완료 여부나 단축어 설치 화면을 열었는지와 같은 앱 상태."
+            "Mac App Store 출시 후보 버전 · 단축어 앱에서 ScreenSplitAssist Layout 가져오기를 직접 확인합니다. 검증 및 실행을 위해 Apple Events로 Shortcuts Events를 제어하는 자동화 권한을 요청합니다. ScreenSplitAssist는 손쉬운 사용 또는 화면 기록 권한을 요청하지 않습니다.",
+            "검증 시 프로토콜 버전과 테스트 표시만 보냅니다. 정렬 시 앱 이름과 윈도우 수, 순번, 변경 전후 위치 및 크기를 추가합니다. 제목과 식별자는 보내지 않습니다. 단축어는 실행 상태를 반환합니다.",
+            "직접 다운로드 버전 · 손쉬운 사용 권한으로 윈도우를 확인하고 조정합니다. 단축어와 화면 기록은 필요 없습니다. 시스템 설정 → 개인정보 보호 및 보안 → 자동화 또는 손쉬운 사용에서 권한을 취소하세요. 가져온 단축어는 단축어 앱에서 별도로 삭제합니다."
           ]
         },
         {
-          "heading": "앱이 접근하지 않는 내용",
+          "id": "contact",
+          "heading": "데이터 공유 및 지원",
           "paragraphs": [
-            "ScreenSplitAssist 자체는 다른 앱의 창 제목, 앱 이름, 창 내용, 스크린샷 또는 파일을 받지 않습니다. Apple 단축어가 보이는 창을 기기에서 로컬로 처리하고 완료 상태와 개수만 반환합니다."
-          ]
-        },
-        {
-          "heading": "권한 및 네트워크",
-          "paragraphs": [
-            "현재 Mac App Store 버전은 손쉬운 사용, 화면 기록, Apple Events, 카메라, 마이크, 위치 또는 연락처 접근을 요청하지 않습니다. 처음 사용할 때 Apple 단축어에서 번들 단축어 추가를 확인하며, 핵심 기능에는 네트워크가 필요하지 않습니다."
-          ]
-        },
-        {
-          "heading": "지원 요청",
-          "paragraphs": [
-            "kibernet@sina.com으로 지원을 요청하면 사용자가 보내기로 선택한 정보만 받습니다. 비밀번호, 개인 키, 기밀 파일 또는 개인 콘텐츠를 보내지 마십시오. 스크린샷에 개인정보가 포함되어 있으면 먼저 가리십시오."
-          ]
-        },
-        {
-          "heading": "아동 개인정보",
-          "paragraphs": [
-            "ScreenSplitAssist는 일반 생산성 유틸리티입니다. 아동을 대상으로 하지 않으며 아동이나 다른 사용자로부터 고의로 정보를 수집하지 않습니다."
-          ]
-        },
-        {
-          "heading": "변경 및 연락처",
-          "paragraphs": [
-            "이 정책이 변경되면 수정된 날짜와 함께 이 페이지에 게시됩니다. 개인정보 관련 질문은 kibernet@sina.com으로 보낼 수 있습니다."
+            "앱은 윈도우 제목, 앱 목록, 템플릿, 스냅샷 등 데이터를 서버에 올리지 않습니다. 복사한 진단 정보는 클립보드에 저장됩니다. 이메일 문의 시 답변을 위해 보내신 주소와 내용을 받습니다. 보내기 전에 내용을 확인하세요. 개인정보 관련 문의와 삭제 요청은 이메일로 보내 주세요.",
+            "브라우저에서 허용하는 경우 이 페이지는 선택한 언어를 로컬에 저장합니다. 이 사이트의 데이터를 지우면 언어 설정도 삭제됩니다."
           ]
         }
       ],
       "links": [
         {
-          "label": "지원",
-          "href": "../Support/index.html"
+          "label": "kibernet@sina.com",
+          "href": "mailto:kibernet@sina.com"
         },
         {
-          "label": "연령 등급 정보",
-          "href": "../AgeRating/index.html"
+          "label": "지원",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/Support/index.html"
+        },
+        {
+          "label": "연령 등급",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/AgeRating/index.html"
         }
       ]
     },
     "es": {
       "metaTitle": "Política de privacidad de ScreenSplitAssist",
-      "description": "Política de privacidad de ScreenSplitAssist, una app de organización automática de ventanas que no recopila datos personales.",
-      "eyebrow": "ScreenSplitAssist / 窗格大师 para Mac",
+      "description": "Cómo organiza ScreenSplitAssist las ventanas en tu Mac y cómo gestionar tus datos y permisos.",
+      "eyebrow": "ScreenSplitAssist · Mac",
       "title": "Política de privacidad",
-      "updated": "Última actualización: 10 de julio de 2026",
-      "intro": "ScreenSplitAssist es una utilidad de organización automática de ventanas para macOS. Tras añadir el atajo de Apple incluido, mueve y cambia el tamaño de las ventanas visibles situadas al frente.",
-      "notice": "Resumen: ScreenSplitAssist no recopila datos personales ni requiere cuenta o red. No solicita permisos de Accesibilidad, Grabación de pantalla ni Apple Events; Atajos de Apple realiza las operaciones de ventanas localmente en el dispositivo.",
+      "updated": "Actualizado el 1 de enero de 2027",
+      "intro": "Cómo organiza ScreenSplitAssist las ventanas en tu Mac y cómo gestionar tus datos y permisos.",
+      "notice": "La app no recopila datos personales ni requiere una cuenta. No operamos un servicio remoto ni integramos herramientas de rastreo o análisis de terceros.",
       "sections": [
         {
-          "heading": "Datos que recopilamos",
+          "id": "local-data",
+          "heading": "Datos en tu Mac",
           "paragraphs": [
-            "La versión 1.0 no recopila, vende ni comparte datos personales mediante servicios en línea operados por el desarrollador. La app no envía identificadores, información de contacto, analíticas de uso, informes de fallos, información de ventanas, contenido de pantalla ni diagnósticos a servidores del desarrollador."
+            "Para previsualizar, identificar y mover ventanas visibles se usan nombres e identificadores de apps, ID de procesos y ventanas, títulos disponibles, datos de pantalla, posiciones y tamaños. La app no captura la pantalla ni lee el contenido de documentos.",
+            "Los ajustes, las combinaciones de teclas y las plantillas se guardan localmente. Los espacios guardados pueden incluir títulos, nombres e identificadores de apps, identificadores de pantalla y posiciones. Los títulos pueden revelar nombres de archivos. Elimina plantillas y espacios desde la barra lateral."
           ]
         },
         {
-          "heading": "Datos almacenados localmente",
+          "id": "permissions",
+          "heading": "Permisos por edición",
           "paragraphs": [
-            "Los siguientes datos permanecen en el Mac del usuario y solo se usan para calcular y reutilizar diseños automáticos."
-          ],
-          "bullets": [
-            "Diseño seleccionado, proporciones personalizadas y separación entre ventanas.",
-            "Zonas de diseño guardadas, nombres de plantillas, pantalla seleccionada, estado de atajos globales e idioma de la interfaz.",
-            "Estado de la app, como la finalización de la configuración o la apertura de la instalación del atajo."
+            "Versión candidata de Mac App Store · Confirma la importación de ScreenSplitAssist Layout en Atajos. Para verificarlo y ejecutarlo, la app solicita permiso de Automatización para controlar Shortcuts Events mediante Apple Events. ScreenSplitAssist no pide Accesibilidad ni grabación de pantalla.",
+            "La verificación solo envía la versión del protocolo y una señal de prueba. Al organizar ventanas se añaden el nombre de la app, el número de ventanas, los índices, las posiciones y los tamaños originales y finales. El atajo devuelve un estado. No se envían títulos ni identificadores.",
+            "Descarga directa · Usa Accesibilidad para consultar y ajustar ventanas. No requiere atajos ni grabación. Revoca el acceso en Ajustes del Sistema → Privacidad y seguridad → Automatización o Accesibilidad. Elimina el atajo por separado en Atajos."
           ]
         },
         {
-          "heading": "Contenido al que la app no accede",
+          "id": "contact",
+          "heading": "Información compartida y asistencia",
           "paragraphs": [
-            "ScreenSplitAssist no recibe títulos de ventanas, nombres de apps, contenido de ventanas, capturas ni archivos de otras apps. Atajos de Apple procesa las ventanas visibles localmente y solo devuelve el estado y la cantidad completada."
-          ]
-        },
-        {
-          "heading": "Permisos y red",
-          "paragraphs": [
-            "La versión actual de Mac App Store no solicita Accesibilidad, Grabación de pantalla, Apple Events, cámara, micrófono, ubicación ni contactos. La primera vez, el usuario confirma añadir el atajo incluido en Atajos de Apple. Las funciones principales no requieren red."
-          ]
-        },
-        {
-          "heading": "Solicitudes de soporte",
-          "paragraphs": [
-            "Si contactas con soporte en kibernet@sina.com, solo recibimos la información que decidas enviar. No envíes contraseñas, claves privadas, archivos confidenciales ni contenido privado; oculta información privada en las capturas."
-          ]
-        },
-        {
-          "heading": "Privacidad infantil",
-          "paragraphs": [
-            "ScreenSplitAssist es una utilidad general de productividad. No está dirigida a niños y no recopila intencionadamente información de niños ni de otros usuarios."
-          ]
-        },
-        {
-          "heading": "Cambios y contacto",
-          "paragraphs": [
-            "Si esta política cambia, la versión actualizada se publicará en esta página con una nueva fecha. Las preguntas de privacidad pueden enviarse a kibernet@sina.com."
+            "La app no sube títulos, listas de apps, plantillas, instantáneas ni otros datos a servidores. El diagnóstico se copia al portapapeles. Si escribes al equipo de asistencia, recibimos tu dirección y el contenido para atender tu consulta. Revisa el mensaje antes de enviarlo. Escríbenos para consultas de privacidad o solicitudes de eliminación.",
+            "Si el navegador lo permite, esta página guarda tu idioma localmente. Borra los datos de este sitio para eliminar la preferencia."
           ]
         }
       ],
       "links": [
         {
-          "label": "Soporte",
-          "href": "../Support/index.html"
+          "label": "kibernet@sina.com",
+          "href": "mailto:kibernet@sina.com"
         },
         {
-          "label": "Información de edad",
-          "href": "../AgeRating/index.html"
+          "label": "Soporte",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/Support/index.html"
+        },
+        {
+          "label": "Edad",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/AgeRating/index.html"
         }
       ]
     },
     "fr": {
       "metaTitle": "Politique de confidentialité de ScreenSplitAssist",
-      "description": "Politique de confidentialité de ScreenSplitAssist, une app d’organisation automatique des fenêtres qui ne collecte pas de données personnelles.",
-      "eyebrow": "ScreenSplitAssist / 窗格大师 pour Mac",
+      "description": "Découvrez comment ScreenSplitAssist organise les fenêtres de votre Mac et comment gérer vos données et autorisations.",
+      "eyebrow": "ScreenSplitAssist · Mac",
       "title": "Politique de confidentialité",
-      "updated": "Dernière mise à jour : 10 juillet 2026",
-      "intro": "ScreenSplitAssist est un utilitaire d’organisation automatique des fenêtres pour macOS. Après l’ajout du raccourci Apple fourni, il déplace et redimensionne les fenêtres visibles au premier plan.",
-      "notice": "Résumé : ScreenSplitAssist ne collecte aucune donnée personnelle et ne nécessite ni compte ni réseau. Il ne demande pas d’autorisation Accessibilité, Enregistrement de l’écran ou Apple Events ; Raccourcis Apple effectue les opérations localement sur l’appareil.",
+      "updated": "Mise à jour le 1er janvier 2027",
+      "intro": "Découvrez comment ScreenSplitAssist organise les fenêtres de votre Mac et comment gérer vos données et autorisations.",
+      "notice": "L’app ne collecte aucune donnée personnelle et ne nécessite aucun compte. Nous ne gérons aucun service distant et n’utilisons aucun outil tiers de suivi ou d’analyse.",
       "sections": [
         {
-          "heading": "Données collectées",
+          "id": "local-data",
+          "heading": "Données sur votre Mac",
           "paragraphs": [
-            "La version 1.0 ne collecte, ne vend ni ne partage de données personnelles via des services en ligne exploités par le développeur. L’app n’envoie pas d’identifiants, coordonnées, analyses d’utilisation, rapports de plantage, informations de fenêtres, contenu d’écran ou diagnostics aux serveurs du développeur."
+            "Pour prévisualiser, identifier et déplacer les fenêtres visibles, l’app utilise les noms et identifiants des apps, les identifiants de processus et de fenêtres, les titres disponibles, les écrans, les positions et les tailles. Elle ne capture pas l’écran et ne lit pas le contenu des documents.",
+            "Les préférences, raccourcis clavier et modèles restent sur le Mac. Les espaces de travail enregistrés peuvent contenir des titres, des noms et identifiants d’apps, des identifiants d’écrans et des positions. Les titres peuvent révéler des noms de fichiers. Supprimez les modèles et espaces dans la barre latérale."
           ]
         },
         {
-          "heading": "Données stockées localement",
+          "id": "permissions",
+          "heading": "Autorisations par édition",
           "paragraphs": [
-            "Les données suivantes restent sur le Mac de l’utilisateur et servent uniquement à calculer et réutiliser les dispositions automatiques."
-          ],
-          "bullets": [
-            "Préréglage choisi, ratios personnalisés et espace entre fenêtres.",
-            "Zones de disposition enregistrées, noms de modèles, choix d’écran, état des raccourcis globaux et langue de l’interface.",
-            "État de l’app, par exemple la fin de la configuration ou l’ouverture de l’installation du raccourci."
+            "Version candidate pour le Mac App Store · Confirmez l’importation de ScreenSplitAssist Layout dans Raccourcis. Pour le vérifier et l’exécuter, l’app demande l’autorisation Automatisation pour contrôler Shortcuts Events via Apple Events. ScreenSplitAssist ne demande ni accès à l’accessibilité ni enregistrement de l’écran.",
+            "La vérification transmet uniquement la version du protocole et un indicateur de test. La disposition ajoute le nom de l’app, le nombre et les indices des fenêtres, leurs positions et tailles initiales et finales. Le raccourci renvoie un état. Aucun titre ni identifiant n’est transmis.",
+            "Téléchargement direct · L’app utilise Accessibilité pour consulter et ajuster les fenêtres, sans raccourci ni enregistrement. Révoquez l’accès dans Réglages Système → Confidentialité et sécurité → Automatisation ou Accessibilité. Supprimez le raccourci séparément dans Raccourcis."
           ]
         },
         {
-          "heading": "Contenu non consulté par l’app",
+          "id": "contact",
+          "heading": "Partage et assistance",
           "paragraphs": [
-            "ScreenSplitAssist ne reçoit pas les titres de fenêtres, noms d’apps, contenus de fenêtres, captures d’écran ou fichiers d’autres apps. Raccourcis Apple traite localement les fenêtres visibles et ne renvoie que l’état d’achèvement et un nombre."
-          ]
-        },
-        {
-          "heading": "Autorisations et réseau",
-          "paragraphs": [
-            "La version Mac App Store actuelle ne demande pas Accessibilité, Enregistrement de l’écran, Apple Events, caméra, microphone, position ou contacts. Lors de la première utilisation, l’utilisateur confirme l’ajout du raccourci fourni dans Raccourcis Apple. Le réseau n’est pas requis."
-          ]
-        },
-        {
-          "heading": "Demandes d’assistance",
-          "paragraphs": [
-            "Si vous contactez l’assistance à kibernet@sina.com, nous recevons uniquement les informations que vous choisissez d’envoyer. N’envoyez pas de mots de passe, clés privées, fichiers confidentiels ou contenu privé ; masquez les captures contenant des informations privées."
-          ]
-        },
-        {
-          "heading": "Confidentialité des enfants",
-          "paragraphs": [
-            "ScreenSplitAssist est un utilitaire général de productivité. Il ne s’adresse pas aux enfants et ne collecte pas sciemment d’informations auprès d’enfants ou d’autres utilisateurs."
-          ]
-        },
-        {
-          "heading": "Modifications et contact",
-          "paragraphs": [
-            "Si cette politique change, la version mise à jour sera publiée sur cette page avec une date révisée. Les questions de confidentialité peuvent être envoyées à kibernet@sina.com."
+            "L’app ne transfère aucun titre, liste d’apps, modèle, instantané ou autre donnée à un serveur. La copie du diagnostic utilise le presse-papiers. Si vous nous écrivez, nous recevons votre adresse et votre message pour répondre à votre demande. Vérifiez le contenu avant l’envoi. Contactez-nous par e-mail pour toute question de confidentialité ou demande de suppression.",
+            "Si le navigateur le permet, cette page mémorise votre langue localement. Effacez les données du site pour supprimer cette préférence."
           ]
         }
       ],
       "links": [
         {
-          "label": "Assistance",
-          "href": "../Support/index.html"
+          "label": "kibernet@sina.com",
+          "href": "mailto:kibernet@sina.com"
         },
         {
-          "label": "Informations d’âge",
-          "href": "../AgeRating/index.html"
+          "label": "Assistance",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/Support/index.html"
+        },
+        {
+          "label": "Âge",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/AgeRating/index.html"
         }
       ]
     },
     "de": {
       "metaTitle": "ScreenSplitAssist Datenschutzrichtlinie",
-      "description": "Datenschutzrichtlinie für ScreenSplitAssist, eine automatische Mac-Fensterlayout-App ohne Erhebung personenbezogener Daten.",
-      "eyebrow": "ScreenSplitAssist / 窗格大师 für Mac",
+      "description": "So ordnet ScreenSplitAssist Fenster auf deinem Mac an und so verwaltest du deine Daten und Berechtigungen.",
+      "eyebrow": "ScreenSplitAssist · Mac",
       "title": "Datenschutzrichtlinie",
-      "updated": "Zuletzt aktualisiert: 10. Juli 2026",
-      "intro": "ScreenSplitAssist ist ein Dienstprogramm für automatische Fensterlayouts unter macOS. Nach dem Hinzufügen des mitgelieferten Apple-Kurzbefehls verschiebt und skaliert es die vordersten sichtbaren Fenster.",
-      "notice": "Kurzfassung: ScreenSplitAssist erhebt keine personenbezogenen Daten und benötigt weder Konto noch Netzwerk. Es fordert keine Bedienungshilfen-, Bildschirmaufnahme- oder Apple-Events-Berechtigung an; Apple Kurzbefehle führt Fensteraktionen lokal auf dem Gerät aus.",
+      "updated": "Aktualisiert am 1. Januar 2027",
+      "intro": "So ordnet ScreenSplitAssist Fenster auf deinem Mac an und so verwaltest du deine Daten und Berechtigungen.",
+      "notice": "Die App erfasst keine personenbezogenen Daten und erfordert kein Konto. Wir betreiben keinen Onlinedienst und setzen keine Tracking- oder Analysewerkzeuge Dritter ein.",
       "sections": [
         {
-          "heading": "Von uns erhobene Daten",
+          "id": "local-data",
+          "heading": "Daten auf deinem Mac",
           "paragraphs": [
-            "Version 1.0 erhebt, verkauft oder teilt keine personenbezogenen Daten über vom Entwickler betriebene Onlinedienste. Die App sendet keine Kennungen, Kontaktdaten, Nutzungsanalysen, Absturzanalysen, Fensterinformationen, Bildschirminhalte oder Diagnosen an Entwicklerserver."
+            "Für die Vorschau, Zuordnung und Bewegung sichtbarer Fenster verwendet die App App-Namen und Kennungen, Prozess- und Fenster-IDs, verfügbare Fenstertitel, Displaydaten, Positionen und Größen. Sie macht keine Bildschirmaufnahmen und liest keine Dokumentinhalte.",
+            "Einstellungen, Tastaturkurzbefehle und Vorlagen bleiben lokal. Gespeicherte Arbeitsbereiche können Titel, App-Namen und Kennungen, Displaykennungen und Positionen enthalten. Titel können Dateinamen verraten. Vorlagen und Arbeitsbereiche kannst du in der Seitenleiste löschen."
           ]
         },
         {
-          "heading": "Lokal gespeicherte Daten",
+          "id": "permissions",
+          "heading": "Berechtigungen je nach Ausgabe",
           "paragraphs": [
-            "Die folgenden Daten bleiben auf dem Mac des Benutzers und dienen nur zum Berechnen und Wiederverwenden automatischer Layouts."
-          ],
-          "bullets": [
-            "Gewählte Layoutvorlage, eigene Teilungsverhältnisse und Fensterabstand.",
-            "Gespeicherte Layoutbereiche, Vorlagennamen, Displayauswahl, Status globaler Kurzbefehle und Oberflächensprache.",
-            "App-Status, etwa ob die Einrichtung abgeschlossen oder die Installation des Kurzbefehls geöffnet wurde."
+            "Vorabversion für den Mac App Store · Bestätige den Import von ScreenSplitAssist Layout in Kurzbefehle. Zum Prüfen und Ausführen bittet die App um die Berechtigung „Automation“, um Shortcuts Events über Apple Events zu steuern. ScreenSplitAssist benötigt weder Bedienungshilfen noch Bildschirmaufnahme.",
+            "Die Prüfung sendet nur die Protokollversion und eine Testkennung. Beim Anordnen kommen App-Name, Fensteranzahl, laufende Nummern sowie ursprüngliche und gewünschte Positionen und Größen hinzu. Der Kurzbefehl meldet den Status zurück. Titel und Fensterkennungen werden nicht übertragen.",
+            "Direktdownload · Die App nutzt Bedienungshilfen zum Erkennen und Anpassen von Fenstern. Kurzbefehle und Bildschirmaufnahme sind unnötig. Entziehe den Zugriff unter Systemeinstellungen → Datenschutz & Sicherheit → Automation oder Bedienungshilfen. Lösche den Kurzbefehl separat in Kurzbefehle."
           ]
         },
         {
-          "heading": "Inhalte, auf die die App nicht zugreift",
+          "id": "contact",
+          "heading": "Weitergabe und Support",
           "paragraphs": [
-            "ScreenSplitAssist selbst erhält keine Fenstertitel, App-Namen, Fensterinhalte, Bildschirmfotos oder Dateien anderer Apps. Apple Kurzbefehle verarbeitet sichtbare Fenster lokal und gibt nur Abschlussstatus und Anzahl zurück."
-          ]
-        },
-        {
-          "heading": "Berechtigungen und Netzwerk",
-          "paragraphs": [
-            "Die aktuelle Mac App Store Version fordert keine Bedienungshilfen-, Bildschirmaufnahme-, Apple-Events-, Kamera-, Mikrofon-, Standort- oder Kontakteberechtigung an. Beim ersten Start bestätigt der Benutzer den mitgelieferten Kurzbefehl in Apple Kurzbefehle. Netzwerkzugriff ist nicht erforderlich."
-          ]
-        },
-        {
-          "heading": "Supportanfragen",
-          "paragraphs": [
-            "Wenn Sie den Support unter kibernet@sina.com kontaktieren, erhalten wir nur die Informationen, die Sie senden. Senden Sie keine Passwörter, privaten Schlüssel, vertraulichen Dateien oder privaten Inhalte; schwärzen Sie Screenshots mit privaten Informationen."
-          ]
-        },
-        {
-          "heading": "Datenschutz von Kindern",
-          "paragraphs": [
-            "ScreenSplitAssist ist ein allgemeines Produktivitätswerkzeug. Es richtet sich nicht an Kinder und sammelt wissentlich keine Informationen von Kindern oder anderen Benutzern."
-          ]
-        },
-        {
-          "heading": "Änderungen und Kontakt",
-          "paragraphs": [
-            "Wenn sich diese Richtlinie ändert, wird die aktualisierte Version mit neuem Datum auf dieser Seite veröffentlicht. Datenschutzfragen können an kibernet@sina.com gesendet werden."
+            "Die App lädt weder Titel, App-Listen, Vorlagen, Momentaufnahmen noch andere Daten auf einen Server hoch. Kopierte Diagnosen liegen in der Zwischenablage. Wenn du uns schreibst, erhalten wir deine Adresse und den Inhalt zur Bearbeitung deiner Anfrage. Prüfe deine Nachricht vor dem Senden. Fragen zum Datenschutz oder Löschanfragen kannst du per E-Mail stellen.",
+            "Wenn dein Browser es erlaubt, speichert diese Seite deine Sprachwahl lokal. Lösche zum Zurücksetzen die Daten dieser Website."
           ]
         }
       ],
       "links": [
         {
-          "label": "Support",
-          "href": "../Support/index.html"
+          "label": "kibernet@sina.com",
+          "href": "mailto:kibernet@sina.com"
         },
         {
-          "label": "Altersfreigabe",
-          "href": "../AgeRating/index.html"
+          "label": "Support",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/Support/index.html"
+        },
+        {
+          "label": "Alter",
+          "href": "https://kibernet.github.io/HomePage/AppPages/ScreenSplitAssist/AgeRating/index.html"
         }
       ]
     }
   }
 }
-
   </script>
   <script>
     (() => {
       const data = JSON.parse(document.getElementById("page-data").textContent);
       const storageKey = "ScreenSplitAssist.AppPages.language";
       const supported = data.languages.map(language => language.code);
-      const alias = {"zh-cn":"zh-Hans","zh-sg":"zh-Hans","zh-hans":"zh-Hans","zh-tw":"zh-Hant","zh-hk":"zh-Hant","zh-mo":"zh-Hant","zh-hant":"zh-Hant"};
       const byCode = Object.fromEntries(data.languages.map(language => [language.code, language]));
       const normalize = value => {
-        const raw = String(value || "").toLowerCase();
-        if (alias[raw]) return alias[raw];
-        const exact = supported.find(code => code.toLowerCase() === raw);
-        if (exact) return exact;
-        const prefix = raw.split("-")[0];
-        return supported.find(code => code.toLowerCase().split("-")[0] === prefix) || data.defaultLanguage;
+        const [base, variant] = String(value || "").toLowerCase().split(/[-_]/);
+        if (base === "zh") return ["tw", "hk", "mo", "hant"].includes(variant) ? "zh-Hant" : "zh-Hans";
+        return supported.find(code => code === base);
       };
-      const preferredLanguage = () => normalize(localStorage.getItem(storageKey) || (navigator.languages && navigator.languages[0]) || navigator.language || data.defaultLanguage);
+      const preferredLanguage = () => {
+        let saved;
+        try { saved = localStorage.getItem(storageKey); } catch { /* Storage may be blocked. */ }
+        return [saved, ...(navigator.languages || []), navigator.language]
+          .map(normalize).find(Boolean) || data.defaultLanguage;
+      };
       const el = (tag, text, className) => {
         const node = document.createElement(tag);
         if (className) node.className = className;
@@ -710,11 +586,14 @@
       };
       const renderSection = section => {
         const fragment = document.createDocumentFragment();
-        fragment.appendChild(el("h2", section.heading));
+        const heading = el("h2", section.heading);
+        heading.id = section.id;
+        heading.tabIndex = -1;
+        fragment.appendChild(heading);
         (section.paragraphs || []).forEach(text => fragment.appendChild(el("p", text)));
-        if (section.bullets) {
-          const list = el("ul");
-          section.bullets.forEach(text => list.appendChild(el("li", text)));
+        if (section.steps || section.bullets) {
+          const list = el(section.steps ? "ol" : "ul");
+          (section.steps || section.bullets).forEach(text => list.appendChild(el("li", text)));
           fragment.appendChild(list);
         }
         return fragment;
@@ -734,6 +613,7 @@
         data.languages.forEach(item => {
           const option = document.createElement("option");
           option.value = item.code;
+          option.lang = item.htmlLang;
           option.textContent = item.label;
           option.selected = item.code === code;
           select.appendChild(option);
@@ -750,6 +630,14 @@
         const notice = el("div", undefined, "notice");
         notice.appendChild(el("p", content.notice));
         main.appendChild(notice);
+        const topics = el("nav", undefined, "topics");
+        topics.setAttribute("aria-label", content.title);
+        content.sections.forEach(section => {
+          const anchor = el("a", section.heading);
+          anchor.href = "#" + section.id;
+          topics.appendChild(anchor);
+        });
+        main.appendChild(topics);
         content.sections.forEach(section => main.appendChild(renderSection(section)));
         const linkRow = el("div", undefined, "link-row");
         content.links.forEach(link => {
@@ -760,11 +648,10 @@
         main.appendChild(linkRow);
       };
       const select = document.getElementById("language-select");
-      let current = preferredLanguage();
-      render(current);
+      render(preferredLanguage());
       select.addEventListener("change", event => {
-        current = normalize(event.target.value);
-        localStorage.setItem(storageKey, current);
+        const current = normalize(event.target.value) || data.defaultLanguage;
+        try { localStorage.setItem(storageKey, current); } catch { /* Apply for this visit. */ }
         render(current);
       });
     })();
